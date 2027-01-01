@@ -75,7 +75,7 @@ jobs:
                       for e in result['tree'] if e['type'] != 'tree'}
 
           metadata = api('GET', '')
-          if metadata['id'] != 1520583495 or metadata['fork']:
+          if metadata['id'] != 1520583495 or metadata['fork'] or metadata['private']:
               raise SystemExit('Unexpected repository identity.')
           if head() != expected:
               raise SystemExit('Main changed after review.')
@@ -92,8 +92,11 @@ jobs:
                   '3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a',
                   '8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813'),
           }
+          reviewed_hashes = {**program_hashes, 'packaging/build_preview.py': (
+              'd8300bb6d88147f873992cfef83e204595edeb0f3e6c1190af0089f31016249a',
+              'daccf61e2d5b23d088620e929c443adff0564e219ebc83166fe17829f81ffee3')}
           allowed_metadata = {
-              'README.md', 'PREVIEW-PROVENANCE.json', 'packaging/build_preview.py',
+              'README.md', 'AFC-2.0-Alpha-README.md', 'PREVIEW-PROVENANCE.json',
               'packaging/preview-package-manifest.json', 'packaging/README.md',
               'packaging/RELEASE-NOTES.md', 'packaging/templates/installer-README.md',
               'packaging/templates/navigation-README.md', 'packaging/templates/installer-provenance.json',
@@ -101,21 +104,21 @@ jobs:
               'modules/star-recovery/docs/AFC2-release.json',
               'modules/star-recovery/docs/PREVIEW-PROVENANCE.json',
           }
-          if not program_hashes.keys() <= set(changed):
-              raise SystemExit('Both reviewed UI text corrections are required.')
+          if not reviewed_hashes.keys() <= set(changed):
+              raise SystemExit('Both reviewed UI text corrections and their builder are required.')
           for path in changed:
-              allowed = path in program_hashes or path in allowed_metadata or (
+              allowed = path in reviewed_hashes or path in allowed_metadata or (
                   path.startswith('docs/') and path.endswith(('.md', '.pdf')))
               if not allowed or after[path][:2] != ('100644', 'blob'):
                   raise SystemExit('Change outside this correction: ' + path)
-          for path, hashes in program_hashes.items():
+          for path, hashes in reviewed_hashes.items():
               for tree, expected_hash in zip((before, after), hashes):
                   blob = api('GET', '/git/blobs/' + tree[path][2])
                   if blob['encoding'] != 'base64':
                       raise SystemExit('Unexpected blob encoding.')
                   data = base64.b64decode(blob['content'])
                   if hashlib.sha256(data).hexdigest() != expected_hash:
-                      raise SystemExit('UI source differs from the reviewed text-only correction: ' + path)
+                      raise SystemExit('Source differs from the reviewed correction: ' + path)
 
           identity = {'name': 'styxstar', 'email': '356724804+styxstar@users.noreply.github.com'}
           commit = api('POST', '/git/commits', {
