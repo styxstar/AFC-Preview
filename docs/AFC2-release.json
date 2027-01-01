@@ -1,0 +1,17 @@
+{
+  "commit": "ba2bb2f298a2bd688b9cc589dae2be6eff8d814f",
+  "name": "FC",
+  "preview": {
+    "derived": true,
+    "documentation": "Public selection and replacement documents; see PREVIEW-PROVENANCE.json",
+    "full_afc_update": false,
+    "id": "alpha52-preview.1",
+    "original_release_archive_verified": false,
+    "public_release_tag": "v2.0.0-alpha.52-preview.1",
+    "public_repository": "https://github.com/styxstar/AFC-Preview",
+    "source_kind": "pinned Git source tree"
+  },
+  "protocol": 1,
+  "tag": "v2.0.0-alpha.52",
+  "version": "0.1.81"
+}

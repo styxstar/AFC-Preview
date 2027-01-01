@@ -1,0 +1,26 @@
+{
+  "protocol": 1,
+  "type": "afc.navigation",
+  "name": "FSD Navigation",
+  "entrypoint": "EDAPGui.py",
+  "version": "0.1.81",
+  "handover_contract": "afc.checkpoint.v1",
+  "handover_modes": [
+    "IDLE",
+    "FSD"
+  ],
+  "commands": [
+    {
+      "id": "fsd.route.toggle",
+      "label": "Start / Stop FSD Route Assist"
+    },
+    {
+      "id": "flight.stop",
+      "label": "Stop all assists"
+    },
+    {
+      "id": "flight.stats.reset",
+      "label": "Reset flight statistics"
+    }
+  ]
+}

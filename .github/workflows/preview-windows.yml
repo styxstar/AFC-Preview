@@ -1,0 +1,121 @@
+name: AFC Preview · Windows validation and optional release
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the prerelease only after every Windows gate passes
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: afc-preview-alpha52-windows
+  cancel-in-progress: false
+
+env:
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PIP_NO_CACHE_DIR: '1'
+  PIP_DISABLE_PIP_VERSION_CHECK: '1'
+
+jobs:
+  preview:
+    if: github.repository == 'styxstar/AFC-Preview'
+    runs-on: windows-latest
+    timeout-minutes: 90
+    # One runner retains the tested files for the conditional release step.
+    # The token is exposed to gh only at that final step. No Actions artifact
+    # upload/download is used; a validation-only run keeps reports in its logs.
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Check out this exact public commit
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Set up Python 3.11 x64
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          architecture: x64
+
+      - name: Define isolated output directory
+        run: |
+          $build=Join-Path $env:RUNNER_TEMP 'afc-preview-build'
+          "AFC_PREVIEW_BUILD=$build" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          python -c "import sys,struct,tkinter; assert sys.version_info[:2]==(3,11) and struct.calcsize('P')==8; print(sys.version)"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Rebuild pinned program packages without manuals
+        run: |
+          python -B packaging/build_preview.py --root . --out $env:AFC_PREVIEW_BUILD
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Install minimal validator and smoke prerequisites
+        run: |
+          python -m pip install psutil==7.2.2 Pillow==12.2.0 sv_ttk==2.6.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Verify original validators, fresh slots and protected flight helpers
+        run: |
+          $stage=Join-Path $env:AFC_PREVIEW_BUILD 'AFC-Preview-Alpha52'
+          $srs=Join-Path $env:AFC_PREVIEW_BUILD 'release/AFC-SRS-0.1.21-EXPERIMENTAL.zip'
+          $report=Join-Path $env:AFC_PREVIEW_BUILD 'reports/validation.json'
+          python -B packaging/verify_preview.py --source . --staging $stage --srs $srs --report $report
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Compile production EXE and separate original smoke installer
+        run: ./packaging/Invoke-WindowsChecks.ps1 -Stage Compile -BuildRoot $env:AFC_PREVIEW_BUILD
+
+      - name: Check fresh native setup, refusal and uninstall data preservation
+        run: ./packaging/Invoke-WindowsChecks.ps1 -Stage Smoke -BuildRoot $env:AFC_PREVIEW_BUILD
+
+      - name: Run original production bootstrap without launching AFC
+        run: ./packaging/Invoke-WindowsChecks.ps1 -Stage Runtime -BuildRoot $env:AFC_PREVIEW_BUILD
+
+      - name: Seal fresh Windows validation and release checksums
+        run: |
+          python -B packaging/finalize_release.py --build-root $env:AFC_PREVIEW_BUILD
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Publish explicitly requested prerelease
+        if: success() && inputs.publish == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AFC_PREVIEW_PUBLISH: 'true'
+        run: |
+          python -B packaging/publish_release.py --build-root $env:AFC_PREVIEW_BUILD --notes packaging/RELEASE-NOTES.md
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Print reports and preserve the result in the job summary
+        if: always()
+        run: |
+          "## AFC Preview validation" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "Public commit: $env:GITHUB_SHA" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "Requested publication: ${{ inputs.publish }}" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "No Actions artifacts are uploaded. Report contents are printed in the log; production assets are retained only if publication succeeds." | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          if ($env:AFC_PREVIEW_BUILD) {
+            $reports=Join-Path $env:AFC_PREVIEW_BUILD 'reports'
+            if (Test-Path $reports) {
+              foreach ($file in Get-ChildItem -LiteralPath $reports -Filter '*.json' -File | Sort-Object Name) {
+                Write-Host $file.Name
+                Get-Content -LiteralPath $file.FullName
+                "- Report generated: $($file.Name)" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+              }
+              foreach ($log in Get-ChildItem -LiteralPath $reports -Filter '*.log' -File | Sort-Object Name) {
+                Write-Host $log.Name
+                Get-Content -LiteralPath $log.FullName -Tail 100
+              }
+            }
+          }

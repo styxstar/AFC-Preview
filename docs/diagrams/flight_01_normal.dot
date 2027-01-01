@@ -1,0 +1,32 @@
+// Presentation-only layout; the visible flight decisions and guards match the accepted baseline.
+digraph AFC_Flow {
+  graph [layout=neato, bgcolor="transparent", pad=0.15, margin=0, splines=polyline, overlap=true, fontname="DejaVu Sans", outputorder=edgesfirst];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=14, penwidth=1.25, margin="0.16,0.11"];
+  edge [fontname="DejaVu Sans", fontsize=12, fontcolor="#334155", color="#63768D", penwidth=1.15, arrowsize=0.75];
+  start [pos="2.2,8.5!", pin=true, label="Start vorbereiten", shape=box, fillcolor="#DDF1EC", color="#518D80", fontcolor="#164F45"];
+  target [pos="2.2,7.25!", pin=true, label="Sprungziel?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  flight [pos="2.2,5.9!", pin=true, label="Ausrichten → springen\nZusatzpfade: Tafel 2/3", shape=box, fillcolor="#EAF3FF", color="#648CC4", fontcolor="#183B61"];
+  transfer [pos="2.2,4.5!", pin=true, label="Bestätigte Ankunft\n+ Übergabe bereit?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  post [pos="2.2,3!", pin=true, label="Honk · Sternpassage\nTanken bei Bedarf · Position", shape=box, fillcolor="#EAF3FF", color="#648CC4", fontcolor="#183B61"];
+  low [pos="2.2,1.7!", pin=true, label="Treibstoff\nzu niedrig?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  stop [pos="2.2,0.3!", pin=true, label="Route beenden", shape=box, fillcolor="#FDECEC", color="#C77575", fontcolor="#713A3A"];
+  dest [pos="6.6,7.25!", pin=true, label="Ziel im\nSystem?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  sc [pos="5.5,5.9!", pin=true, label="SC Assist", shape=box, fillcolor="#EAF3FF", color="#648CC4", fontcolor="#183B61"];
+  end [pos="7.7,5.9!", pin=true, label="Abgeschlossen", shape=box, fillcolor="#E4F4ED", color="#5B9B7D", fontcolor="#245840"];
+  handover [pos="6.6,4.5!", pin=true, label="Anderer FC übernimmt", shape=box, fillcolor="#EAF3FF", color="#648CC4", fontcolor="#183B61"];
+  route_top [pos="-0.1,7.25!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  route_bottom [pos="-0.1,1.7!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  start -> target;
+  target -> flight [label="ja"];
+  target:e -> dest:w [label="nein"];
+  flight -> transfer;
+  transfer:e -> handover:w [label="ja"];
+  transfer -> post [label="nein"];
+  post -> low;
+  low -> stop [label="ja"];
+  dest -> sc [label="ja"];
+  dest -> end [label="nein"];
+  low:w -> route_bottom:e [arrowhead=none];
+  route_bottom:n -> route_top:s [label="nein", arrowhead=none];
+  route_top:e -> target:w;
+}

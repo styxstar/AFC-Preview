@@ -1,0 +1,35 @@
+// Presentation-only layout; the visible flight decisions and guards match the accepted baseline.
+digraph AFC_Flow {
+  graph [layout=neato, bgcolor="transparent", pad=0.15, margin=0, splines=polyline, overlap=true, fontname="DejaVu Sans", outputorder=edgesfirst];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=14, penwidth=1.25, margin="0.16,0.11"];
+  edge [fontname="DejaVu Sans", fontsize=12, fontcolor="#334155", color="#63768D", penwidth=1.15, arrowsize=0.75];
+  start [pos="2.4,8.2!", pin=true, label="Laufender Sprungversuch", shape=box, fillcolor="#DDF1EC", color="#518D80", fontcolor="#164F45"];
+  due [pos="2.4,7!", pin=true, label="Watchdog scharf\n+ Frist um?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  guard [pos="2.4,5.55!", pin=true, label="FSD frei +\nStatus/Ziel gültig?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  request [pos="2.4,4.25!", pin=true, label="Einmal FSD anfordern\nBestätigung abwarten", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  transition [pos="2.4,3!", pin=true, label="Sprungübergang?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  light [pos="2.4,1.65!", pin=true, label="Lighthouse aktiv\noder zulässig?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  recovery [pos="1.0,0.25!", pin=true, label="Geprüfte\nNeuausrichtung", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  lighthouse [pos="4.1,0.25!", pin=true, label="Exklusive Bildsuche\nBegrenzte Einzelversuche", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  regular [pos="6.45,7!", pin=true, label="Regulärer Flug\noder Warten", shape=box, fillcolor="#EAF3FF", color="#648CC4", fontcolor="#183B61"];
+  hold [pos="6.45,5.55!", pin=true, label="Keine neue FSD-Taste\nPause / Fehler", shape=box, fillcolor="#EAF3FF", color="#648CC4", fontcolor="#183B61"];
+  arrival [pos="6.45,3!", pin=true, label="Ankunft prüfen\nRückkehr / Fehler", shape=box, fillcolor="#E4F4ED", color="#5B9B7D", fontcolor="#245840"];
+  repeat [pos="2.4,-0.65!", pin=true, label="", shape=point, width=0.06, height=0.06, color="#63768D", fillcolor="#63768D"];
+  route_bottom [pos="-0.55,-0.65!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  route_top [pos="-0.55,3!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  start -> due;
+  due:e -> regular:w [label="nein"];
+  due -> guard [label="ja"];
+  guard:e -> hold:w [label="nein"];
+  guard -> request [label="ja"];
+  request -> transition [label="bestätigt"];
+  transition:e -> arrival:w [label="ja"];
+  transition -> light [label="nein"];
+  light -> recovery [label="nein"];
+  light -> lighthouse [label="ja"];
+  recovery -> repeat [arrowhead=none];
+  lighthouse -> repeat [arrowhead=none];
+  repeat:w -> route_bottom:e [arrowhead=none];
+  route_bottom:n -> route_top:s [arrowhead=none];
+  route_top:e -> transition:w;
+}

@@ -1,0 +1,42 @@
+flowchart TD
+    %% Repeated end fields, if present, denote the same outcome.
+    start("`Current jump attempt`"):::start
+    due{"`Watchdog armed
++ time up?`"}:::decision
+    guard{"`FSD unowned;
+state/target valid?`"}:::decision
+    request("`Request FSD once
+Await confirmation`"):::intervention
+    transition{"`Jump transition?`"}:::decision
+    light{"`Lighthouse active
+or permitted?`"}:::decision
+    recovery("`Guarded
+realignment`"):::intervention
+    lighthouse("`Exclusive visual search
+Bounded individual trials`"):::intervention
+    regular("`Normal flight
+or waiting`"):::normal
+    hold("`No new FSD keypress
+Pause / error`"):::normal
+    arrival("`Verify arrival
+Return / error`"):::success
+    start --> due
+    due -->|"no"| regular
+    due -->|"yes"| guard
+    guard -->|"no"| hold
+    guard -->|"yes"| request
+    request -->|"confirmed"| transition
+    transition -->|"yes"| arrival
+    transition -->|"no"| light
+    light -->|"no"| recovery
+    light -->|"yes"| lighthouse
+    recovery --> transition
+    lighthouse --> transition
+    classDef normal fill:#EAF3FF,stroke:#648CC4,color:#183B61,stroke-width:1.5px;
+    classDef decision fill:#FFF5D9,stroke:#C5A65A,color:#654E1D,stroke-width:1.5px;
+    classDef start fill:#DDF1EC,stroke:#518D80,color:#164F45,stroke-width:1.5px;
+    classDef success fill:#E4F4ED,stroke:#5B9B7D,color:#245840,stroke-width:1.5px;
+    classDef failure fill:#FDECEC,stroke:#C77575,color:#713A3A,stroke-width:1.5px;
+    classDef optional fill:#F2EAFE,stroke:#9B7DC3,color:#593A7D,stroke-width:1.5px;
+    classDef intervention fill:#EAEFFD,stroke:#7B8FC6,color:#344F87,stroke-width:1.5px;
+    linkStyle default stroke:#63768D,stroke-width:1.5px;

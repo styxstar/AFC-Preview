@@ -1,0 +1,37 @@
+flowchart TD
+    %% Repeated end fields, if present, denote the same outcome.
+    start("`Prepare route start`"):::start
+    target{"`Jump target?`"}:::decision
+    flight("`Align → jump
+Additional paths: Figs. 2/3`"):::normal
+    transfer{"`Arrival confirmed
++ handover ready?`"}:::decision
+    post("`Honk · Pass the star
+Refuel if needed · Position`"):::normal
+    low{"`Fuel
+too low?`"}:::decision
+    stop("`End the route`"):::failure
+    dest{"`In-system
+target?`"}:::decision
+    sc("`SC Assist`"):::normal
+    done("`Complete`"):::success
+    handover("`Another FC takes over`"):::normal
+    start --> target
+    target -->|"yes"| flight
+    target -->|"no"| dest
+    flight --> transfer
+    transfer -->|"yes"| handover
+    transfer -->|"no"| post
+    post --> low
+    low -->|"yes"| stop
+    low -->|"no"| target
+    dest -->|"yes"| sc
+    dest -->|"no"| done
+    classDef normal fill:#EAF3FF,stroke:#648CC4,color:#183B61,stroke-width:1.5px;
+    classDef decision fill:#FFF5D9,stroke:#C5A65A,color:#654E1D,stroke-width:1.5px;
+    classDef start fill:#DDF1EC,stroke:#518D80,color:#164F45,stroke-width:1.5px;
+    classDef success fill:#E4F4ED,stroke:#5B9B7D,color:#245840,stroke-width:1.5px;
+    classDef failure fill:#FDECEC,stroke:#C77575,color:#713A3A,stroke-width:1.5px;
+    classDef optional fill:#F2EAFE,stroke:#9B7DC3,color:#593A7D,stroke-width:1.5px;
+    classDef intervention fill:#EAEFFD,stroke:#7B8FC6,color:#344F87,stroke-width:1.5px;
+    linkStyle default stroke:#63768D,stroke-width:1.5px;

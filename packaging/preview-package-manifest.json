@@ -1,0 +1,2816 @@
+{
+  "archive_format": "ZIP_STORED; sorted UTF-8 paths; fixed DOS time 1980-01-01; create_system=0; external_attr=32",
+  "documents": [],
+  "installer": [
+    {
+      "path": "AFC-2.0-Alpha-README.md",
+      "sha256": "5b01df2b343fd6d158f5cad6db64a1ef5f228d074c70ee86afd36434d5fb796b",
+      "size": 7529,
+      "source": "packaging/templates/installer-README.md"
+    },
+    {
+      "path": "AFC-Desktop-0.1.0.ico",
+      "sha256": "c48258408fe64d459c769f3570a32c47597fd08dcf1193e8d75c3c35c3802d12",
+      "size": 70068,
+      "source": "AFC-Desktop-0.1.0.ico"
+    },
+    {
+      "path": "AFC2-Upgrade.ps1",
+      "sha256": "deb46c0eb099519112d2cbb8693d3c46f6b0e46a778181627fb62b8f6da032d6",
+      "size": 2917,
+      "source": "AFC2-Upgrade.ps1"
+    },
+    {
+      "path": "AFC2ArrivalRecovery.py",
+      "sha256": "af409e9900d0d05ee59d445b2342794b94b009aa816679636c3568f3e9771395",
+      "size": 22329,
+      "source": "AFC2ArrivalRecovery.py"
+    },
+    {
+      "path": "AFC2Config.py",
+      "sha256": "f2bf4ddd28ffd27ae44f6973a4470435bc393f9142889b70a77454ac40a159ad",
+      "size": 38515,
+      "source": "AFC2Config.py"
+    },
+    {
+      "path": "AFC2ConfigView.py",
+      "sha256": "94537d5c97be81db67056417e5b40ee907c0179328061e1d4c0d6024a3a08fbf",
+      "size": 54597,
+      "source": "AFC2ConfigView.py"
+    },
+    {
+      "path": "AFC2Control.py",
+      "sha256": "25d4f56752cfa92c843aafc7f78bec1c6df2a97c1b8ba22ec7de4350abd71e4a",
+      "size": 33076,
+      "source": "AFC2Control.py"
+    },
+    {
+      "path": "AFC2Diagnostics.py",
+      "sha256": "1e41506cd3a49551a193ca81078361d1169b36fe6c4206ed4f4a297859a3c82b",
+      "size": 8567,
+      "source": "AFC2Diagnostics.py"
+    },
+    {
+      "path": "AFC2Logs.py",
+      "sha256": "91a487766335c8661558bd0cf5d6a62bb7c54fe1643dc7bd1fdb2663597394a7",
+      "size": 14333,
+      "source": "AFC2Logs.py"
+    },
+    {
+      "path": "AFC2NativeUI.py",
+      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
+      "size": 41808,
+      "source": "AFC2NativeUI.py"
+    },
+    {
+      "path": "AFC2OSD.py",
+      "sha256": "680ef9867aa823ad1a9d9485db22d863cc8ae662398efce7756449c4e44e47f2",
+      "size": 17409,
+      "source": "AFC2OSD.py"
+    },
+    {
+      "path": "AFC2Observation.py",
+      "sha256": "117e0c34115eeb0f2a91f521b4dbdf66c55d1069a81434dd4b9a91317e48a1dd",
+      "size": 11801,
+      "source": "AFC2Observation.py"
+    },
+    {
+      "path": "AFC2Packages.py",
+      "sha256": "c7cc91299fcdee79fee840bfea34d63ab04f77643c1aec5fc0d9a94d203c349f",
+      "size": 6393,
+      "source": "AFC2Packages.py"
+    },
+    {
+      "path": "AFC2Portable.py",
+      "sha256": "0c9c312d1659f09c6af949dc6e4556aeba76165913a96494fd7de35dc36c0c0d",
+      "size": 9942,
+      "source": "AFC2Portable.py"
+    },
+    {
+      "path": "AFC2RecoveryPolicy.py",
+      "sha256": "b91474ae8933f7e8f673ab7a9017a72fb01db97612da19035b9124021289af24",
+      "size": 5460,
+      "source": "AFC2RecoveryPolicy.py"
+    },
+    {
+      "path": "AFC2Registry.py",
+      "sha256": "7c4ae2dc86579426905ff8e2083d7abe0ebb5915bbbfcf68473d185b9e5e5731",
+      "size": 9515,
+      "source": "AFC2Registry.py"
+    },
+    {
+      "path": "AFC2SRS.py",
+      "sha256": "00e99446061e4dde3cbb8ada951a9083ed5382dda1e9ba667f502de677fc8c8f",
+      "size": 18319,
+      "source": "AFC2SRS.py"
+    },
+    {
+      "path": "AFC2SetupPrepare.py",
+      "sha256": "c4d99279e13a58b5810121a47669c2e8340f7d9d025a367817968d7eda092c9c",
+      "size": 1421,
+      "source": "AFC2SetupPrepare.py"
+    },
+    {
+      "path": "AFC2SubMode.py",
+      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
+      "size": 5764,
+      "source": "AFC2SubMode.py"
+    },
+    {
+      "path": "AFC2Survey.py",
+      "sha256": "e872b0e243ab4bbd015a3870ef18b338fd498d46473b91ec274af2296c713b4b",
+      "size": 16110,
+      "source": "AFC2Survey.py"
+    },
+    {
+      "path": "AFC2SurveyCoordinator.py",
+      "sha256": "52c4fdfe806dd39c3da85c468a6bd832016f9ae1ed75ecdbd3f3d16f614b34b4",
+      "size": 53639,
+      "source": "AFC2SurveyCoordinator.py"
+    },
+    {
+      "path": "AFC2SurveyDeadline.py",
+      "sha256": "16e46760345f433b9159247d3895bbaaf61196fd634e283cec01c146765e55bb",
+      "size": 1290,
+      "source": "AFC2SurveyDeadline.py"
+    },
+    {
+      "path": "AFC2SurveyFlight.py",
+      "sha256": "c37c6567e251093ba5d2bcd62dcb413ab42cac574ac91646c9b17675980a85ff",
+      "size": 29224,
+      "source": "AFC2SurveyFlight.py"
+    },
+    {
+      "path": "AFC2SurveyGate.py",
+      "sha256": "7cd76b8a96304ef258ad11441246a6169e5e5342364b5abf7da8e85c0f7ae888",
+      "size": 8691,
+      "source": "AFC2SurveyGate.py"
+    },
+    {
+      "path": "AFC2SurveyPanel.py",
+      "sha256": "a4399fade0f98b332e40294ab395e50eb8856ab44082e72d189f8276037655cf",
+      "size": 15025,
+      "source": "AFC2SurveyPanel.py"
+    },
+    {
+      "path": "AFC2SurveyStats.py",
+      "sha256": "e85b4bc38952a17f1cbdfbcd725a11807b788a14c46bbb445b53de85af55afea",
+      "size": 12178,
+      "source": "AFC2SurveyStats.py"
+    },
+    {
+      "path": "AFC2TimerView.py",
+      "sha256": "98883a0b0daaf1d5afb0862fcb1978a55a2b6621be07b9abfab60a06b3ed85f6",
+      "size": 23729,
+      "source": "AFC2TimerView.py"
+    },
+    {
+      "path": "AFC2UiBridge.py",
+      "sha256": "3ace2ef0903754a18fa82e9b8c6d7a5f3ceaf59b727c8ef4fdcb1b27786c7a65",
+      "size": 26718,
+      "source": "AFC2UiBridge.py"
+    },
+    {
+      "path": "AFC2Upgrade.py",
+      "sha256": "a2174415d423b9af21ee49bc25c6838695524143d655bfca696e2ea202b1013b",
+      "size": 36524,
+      "source": "AFC2Upgrade.py"
+    },
+    {
+      "path": "AFC2VSSRuntime.py",
+      "sha256": "6a276d3dc0e2532efa910ef08857c132c3507c71988b2a740abb362eca6dff36",
+      "size": 4868,
+      "source": "AFC2VSSRuntime.py"
+    },
+    {
+      "path": "AFC2Web.py",
+      "sha256": "af0e5cf1b6cc8cb886f1d2bb5df98ba47f892cd415457186235a88e77d2b6469",
+      "size": 33042,
+      "source": "AFC2Web.py"
+    },
+    {
+      "path": "AFCAlphaChild.py",
+      "sha256": "62d030ab783a66ba26cfce2b77ad93b4aed0e29f77c7085f491ef377f479f464",
+      "size": 4089,
+      "source": "AFCAlphaChild.py"
+    },
+    {
+      "path": "AFCAlphaSupervisor.py",
+      "sha256": "2c04e4a8c8f6a8c4a95fca497e10557a05e4e0a3f3ffd637725239d2ecff249b",
+      "size": 125765,
+      "source": "AFCAlphaSupervisor.py"
+    },
+    {
+      "path": "EDAPDiagnosticFiles.py",
+      "sha256": "3f2a9f96b5afc45a3df3b8bd55dd4d6faf254560798f619386f31314dfba475b",
+      "size": 6132,
+      "source": "EDAPDiagnosticFiles.py"
+    },
+    {
+      "path": "EDAPFlightStats.py",
+      "sha256": "23419be358acfa6bbfae0cf4baafeabd53548366c9685d3245067d66fb48375d",
+      "size": 5937,
+      "source": "EDAPFlightStats.py"
+    },
+    {
+      "path": "EDAPProgramSettings.py",
+      "sha256": "e54f29543f1e94bec8ea36419697b3b7d54852c9f2ad8112695cf9102f5fed61",
+      "size": 26092,
+      "source": "EDAPProgramSettings.py"
+    },
+    {
+      "path": "EDAPUpdater.py",
+      "sha256": "cb5dee8d8639f2bfae29fbd673b8f5b69f40a932498c66028a41d18bcc5ebf10",
+      "size": 20142,
+      "source": "EDAPUpdater.py"
+    },
+    {
+      "path": "EDAPWebDesktop.py",
+      "sha256": "e3e922017a6f0ebfd0fbee4240f0d9ab6ff5d64724c816256dd6c55e60485e8f",
+      "size": 35113,
+      "source": "EDAPWebDesktop.py"
+    },
+    {
+      "path": "EDAPWebMirror.py",
+      "sha256": "6060578f4a226e27e9fea5204dc1819bab1bdde414cfaac4452f45402409ee6c",
+      "size": 35328,
+      "source": "EDAPWebMirror.py"
+    },
+    {
+      "path": "Install-AFC2-Runtime.ps1",
+      "sha256": "7cfc77687420c6beaad0c06365852b6656bf9e0790ec40503ddfbb4405b4ae67",
+      "size": 8229,
+      "source": "Install-AFC2-Runtime.ps1"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "870cac8b2f1adc644f113d37518056f22ac73c61a0decaac0d52523c5a0a8085",
+      "size": 1062,
+      "source": "LICENSE"
+    },
+    {
+      "path": "PREVIEW-PROVENANCE.json",
+      "sha256": "c31bacf76d3834861a3af5803c2d7d2863765487f6cf3a67ca49994e511c999e",
+      "size": 111953,
+      "source": "packaging/templates/installer-provenance.json"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5b01df2b343fd6d158f5cad6db64a1ef5f228d074c70ee86afd36434d5fb796b",
+      "size": 7529,
+      "source": "packaging/templates/installer-README.md"
+    },
+    {
+      "path": "Start-AFC-2.0-Alpha.bat",
+      "sha256": "85174c6078032c4690006e66448b842bad774b5ccdbaed86c06612211f9c91e5",
+      "size": 2092,
+      "source": "Start-AFC-2.0-Alpha.bat"
+    },
+    {
+      "path": "directinput.py",
+      "sha256": "aab914a8cc1ca39a6cf94ea7e9a4e3ad80c08db6329f5d67dc9c3f189bb8a8d5",
+      "size": 6947,
+      "source": "directinput.py"
+    },
+    {
+      "path": "licenses/sv_ttk/LICENSE.txt",
+      "sha256": "6fc0609def4962a47186fb314cdb6a11599e3f53ed3cbd07f0d9ef84e618bccd",
+      "size": 1079,
+      "source": "sv_ttk/LICENSE.txt"
+    },
+    {
+      "path": "licenses/sv_ttk/LICENSE_MODIFICATIONS.txt",
+      "sha256": "5cf5f975f5515e4674df9c0f94d3b667b97bb8f452437e759857978911946603",
+      "size": 1418,
+      "source": "sv_ttk/LICENSE_MODIFICATIONS.txt"
+    }
+  ],
+  "navigation": [
+    {
+      "path": "AFC-2.0-Alpha-README.md",
+      "sha256": "4b459eba31d8f65ffccc06915823ab1bd3ecfbd4664e9bd0dd29754282804ab5",
+      "size": 7453,
+      "source": "packaging/templates/navigation-README.md"
+    },
+    {
+      "path": "AFC-Desktop-0.1.0.ico",
+      "sha256": "c48258408fe64d459c769f3570a32c47597fd08dcf1193e8d75c3c35c3802d12",
+      "size": 70068,
+      "source": "AFC-Desktop-0.1.0.ico"
+    },
+    {
+      "path": "AFC-Selftest.py",
+      "sha256": "c297d6e3d3e614ecce4b4470612b36614461251123dc4160c58779714da11828",
+      "size": 76414,
+      "source": "AFC-Selftest.py"
+    },
+    {
+      "path": "AFC-Start.ps1",
+      "sha256": "68c52a9bd60e59c3019aaaa8e30e1e41c2f9a9e867dc742dc0143863ef6e7cfb",
+      "size": 1329,
+      "source": "AFC-Start.ps1"
+    },
+    {
+      "path": "AFC-Start.vbs",
+      "sha256": "40bd196012654bfaae89ad29886eff22b751a6492fdab5a179582ccba9aeb402",
+      "size": 547,
+      "source": "AFC-Start.vbs"
+    },
+    {
+      "path": "AFC2-Upgrade.ps1",
+      "sha256": "deb46c0eb099519112d2cbb8693d3c46f6b0e46a778181627fb62b8f6da032d6",
+      "size": 2917,
+      "source": "AFC2-Upgrade.ps1"
+    },
+    {
+      "path": "AFC2ArrivalRecovery.py",
+      "sha256": "af409e9900d0d05ee59d445b2342794b94b009aa816679636c3568f3e9771395",
+      "size": 22329,
+      "source": "AFC2ArrivalRecovery.py"
+    },
+    {
+      "path": "AFC2CaptureReady.py",
+      "sha256": "56920f63c6247dd133ca5db4c4d6d234525484f7893467bd692121fca72561e1",
+      "size": 14332,
+      "source": "AFC2CaptureReady.py"
+    },
+    {
+      "path": "AFC2Config.py",
+      "sha256": "f2bf4ddd28ffd27ae44f6973a4470435bc393f9142889b70a77454ac40a159ad",
+      "size": 38515,
+      "source": "AFC2Config.py"
+    },
+    {
+      "path": "AFC2ConfigView.py",
+      "sha256": "94537d5c97be81db67056417e5b40ee907c0179328061e1d4c0d6024a3a08fbf",
+      "size": 54597,
+      "source": "AFC2ConfigView.py"
+    },
+    {
+      "path": "AFC2Control.py",
+      "sha256": "25d4f56752cfa92c843aafc7f78bec1c6df2a97c1b8ba22ec7de4350abd71e4a",
+      "size": 33076,
+      "source": "AFC2Control.py"
+    },
+    {
+      "path": "AFC2Diagnostics.py",
+      "sha256": "1e41506cd3a49551a193ca81078361d1169b36fe6c4206ed4f4a297859a3c82b",
+      "size": 8567,
+      "source": "AFC2Diagnostics.py"
+    },
+    {
+      "path": "AFC2Logs.py",
+      "sha256": "91a487766335c8661558bd0cf5d6a62bb7c54fe1643dc7bd1fdb2663597394a7",
+      "size": 14333,
+      "source": "AFC2Logs.py"
+    },
+    {
+      "path": "AFC2Mission.py",
+      "sha256": "750de66ead9b01f82b68457f2a3cf7625d9f3e7111fe804d6b0194239b183280",
+      "size": 7540,
+      "source": "AFC2Mission.py"
+    },
+    {
+      "path": "AFC2NativeUI.py",
+      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
+      "size": 41808,
+      "source": "AFC2NativeUI.py"
+    },
+    {
+      "path": "AFC2OSD.py",
+      "sha256": "680ef9867aa823ad1a9d9485db22d863cc8ae662398efce7756449c4e44e47f2",
+      "size": 17409,
+      "source": "AFC2OSD.py"
+    },
+    {
+      "path": "AFC2Observation.py",
+      "sha256": "117e0c34115eeb0f2a91f521b4dbdf66c55d1069a81434dd4b9a91317e48a1dd",
+      "size": 11801,
+      "source": "AFC2Observation.py"
+    },
+    {
+      "path": "AFC2Packages.py",
+      "sha256": "c7cc91299fcdee79fee840bfea34d63ab04f77643c1aec5fc0d9a94d203c349f",
+      "size": 6393,
+      "source": "AFC2Packages.py"
+    },
+    {
+      "path": "AFC2Portable.py",
+      "sha256": "0c9c312d1659f09c6af949dc6e4556aeba76165913a96494fd7de35dc36c0c0d",
+      "size": 9942,
+      "source": "AFC2Portable.py"
+    },
+    {
+      "path": "AFC2RecoveryPolicy.py",
+      "sha256": "b91474ae8933f7e8f673ab7a9017a72fb01db97612da19035b9124021289af24",
+      "size": 5460,
+      "source": "AFC2RecoveryPolicy.py"
+    },
+    {
+      "path": "AFC2Registry.py",
+      "sha256": "7c4ae2dc86579426905ff8e2083d7abe0ebb5915bbbfcf68473d185b9e5e5731",
+      "size": 9515,
+      "source": "AFC2Registry.py"
+    },
+    {
+      "path": "AFC2SRS.py",
+      "sha256": "00e99446061e4dde3cbb8ada951a9083ed5382dda1e9ba667f502de677fc8c8f",
+      "size": 18319,
+      "source": "AFC2SRS.py"
+    },
+    {
+      "path": "AFC2SetupPrepare.py",
+      "sha256": "c4d99279e13a58b5810121a47669c2e8340f7d9d025a367817968d7eda092c9c",
+      "size": 1421,
+      "source": "AFC2SetupPrepare.py"
+    },
+    {
+      "path": "AFC2Standby.py",
+      "sha256": "caf240c975b241d038dc58b4a96e35e31a9c84c55f24d2ee769dff0e980c5311",
+      "size": 6345,
+      "source": "AFC2Standby.py"
+    },
+    {
+      "path": "AFC2SubMode.py",
+      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
+      "size": 5764,
+      "source": "AFC2SubMode.py"
+    },
+    {
+      "path": "AFC2Survey.py",
+      "sha256": "e872b0e243ab4bbd015a3870ef18b338fd498d46473b91ec274af2296c713b4b",
+      "size": 16110,
+      "source": "AFC2Survey.py"
+    },
+    {
+      "path": "AFC2SurveyCoordinator.py",
+      "sha256": "52c4fdfe806dd39c3da85c468a6bd832016f9ae1ed75ecdbd3f3d16f614b34b4",
+      "size": 53639,
+      "source": "AFC2SurveyCoordinator.py"
+    },
+    {
+      "path": "AFC2SurveyDeadline.py",
+      "sha256": "16e46760345f433b9159247d3895bbaaf61196fd634e283cec01c146765e55bb",
+      "size": 1290,
+      "source": "AFC2SurveyDeadline.py"
+    },
+    {
+      "path": "AFC2SurveyFlight.py",
+      "sha256": "c37c6567e251093ba5d2bcd62dcb413ab42cac574ac91646c9b17675980a85ff",
+      "size": 29224,
+      "source": "AFC2SurveyFlight.py"
+    },
+    {
+      "path": "AFC2SurveyGate.py",
+      "sha256": "7cd76b8a96304ef258ad11441246a6169e5e5342364b5abf7da8e85c0f7ae888",
+      "size": 8691,
+      "source": "AFC2SurveyGate.py"
+    },
+    {
+      "path": "AFC2SurveyPanel.py",
+      "sha256": "a4399fade0f98b332e40294ab395e50eb8856ab44082e72d189f8276037655cf",
+      "size": 15025,
+      "source": "AFC2SurveyPanel.py"
+    },
+    {
+      "path": "AFC2SurveyStats.py",
+      "sha256": "e85b4bc38952a17f1cbdfbcd725a11807b788a14c46bbb445b53de85af55afea",
+      "size": 12178,
+      "source": "AFC2SurveyStats.py"
+    },
+    {
+      "path": "AFC2TimerView.py",
+      "sha256": "98883a0b0daaf1d5afb0862fcb1978a55a2b6621be07b9abfab60a06b3ed85f6",
+      "size": 23729,
+      "source": "AFC2TimerView.py"
+    },
+    {
+      "path": "AFC2UiBridge.py",
+      "sha256": "3ace2ef0903754a18fa82e9b8c6d7a5f3ceaf59b727c8ef4fdcb1b27786c7a65",
+      "size": 26718,
+      "source": "AFC2UiBridge.py"
+    },
+    {
+      "path": "AFC2Upgrade.py",
+      "sha256": "a2174415d423b9af21ee49bc25c6838695524143d655bfca696e2ea202b1013b",
+      "size": 36524,
+      "source": "AFC2Upgrade.py"
+    },
+    {
+      "path": "AFC2VSSRuntime.py",
+      "sha256": "6a276d3dc0e2532efa910ef08857c132c3507c71988b2a740abb362eca6dff36",
+      "size": 4868,
+      "source": "AFC2VSSRuntime.py"
+    },
+    {
+      "path": "AFC2Web.py",
+      "sha256": "af0e5cf1b6cc8cb886f1d2bb5df98ba47f892cd415457186235a88e77d2b6469",
+      "size": 33042,
+      "source": "AFC2Web.py"
+    },
+    {
+      "path": "AFCAlphaChild.py",
+      "sha256": "62d030ab783a66ba26cfce2b77ad93b4aed0e29f77c7085f491ef377f479f464",
+      "size": 4089,
+      "source": "AFCAlphaChild.py"
+    },
+    {
+      "path": "AFCAlphaSupervisor.py",
+      "sha256": "2c04e4a8c8f6a8c4a95fca497e10557a05e4e0a3f3ffd637725239d2ecff249b",
+      "size": 125765,
+      "source": "AFCAlphaSupervisor.py"
+    },
+    {
+      "path": "AFCRollShadow.py",
+      "sha256": "53c4fce8e7c4154efc0c5896833c0c58026dfffc6ec03d57955871a266ce8141",
+      "size": 7515,
+      "source": "AFCRollShadow.py"
+    },
+    {
+      "path": "CargoParser.py",
+      "sha256": "fbccb48fc6d9bbbd685e52cb050445e5ccd94be87e3b4bad03cb10740de92ab9",
+      "size": 5103,
+      "source": "CargoParser.py"
+    },
+    {
+      "path": "EDAPAFC.py",
+      "sha256": "d410697d8347433d72507d086e213ca6f9a5b4663bc812b3cd8d3c3cdc11c8f8",
+      "size": 46360,
+      "source": "EDAPAFC.py"
+    },
+    {
+      "path": "EDAPAHC.py",
+      "sha256": "99fb08513f8e47c82a860293dc08b13f77951962e5ae695cc0949d0b6c8e2e07",
+      "size": 4164,
+      "source": "EDAPAHC.py"
+    },
+    {
+      "path": "EDAPAdaptiveVision.py",
+      "sha256": "8e147035840fb9af060a68dd625deac390c3162c3febd8188b053614a473ef74",
+      "size": 15555,
+      "source": "EDAPAdaptiveVision.py"
+    },
+    {
+      "path": "EDAPCalibration.py",
+      "sha256": "366a7234f75c09ffbde33fd42d9c9722684e5e4c698e8a2e3a1b8f1d98378a74",
+      "size": 28648,
+      "source": "EDAPCalibration.py"
+    },
+    {
+      "path": "EDAPCapture.py",
+      "sha256": "618fb382c96ae250e09d4bfff6b90e65d7fe05c436a26604a6231f9a0cd8d792",
+      "size": 21802,
+      "source": "EDAPCapture.py"
+    },
+    {
+      "path": "EDAPColonizeEditor.py",
+      "sha256": "ceee4a17db264036f41049642ccaf32070192cd18652f4902a659521b8e3cdd2",
+      "size": 19648,
+      "source": "EDAPColonizeEditor.py"
+    },
+    {
+      "path": "EDAPDeparturePhotos.py",
+      "sha256": "5640510aa089da075845395573d9216e0940503227aeb3c41e90013ae915f483",
+      "size": 10095,
+      "source": "EDAPDeparturePhotos.py"
+    },
+    {
+      "path": "EDAPDiagnosticFiles.py",
+      "sha256": "3f2a9f96b5afc45a3df3b8bd55dd4d6faf254560798f619386f31314dfba475b",
+      "size": 6132,
+      "source": "EDAPDiagnosticFiles.py"
+    },
+    {
+      "path": "EDAPEarlyFSD.py",
+      "sha256": "7091e8a3ebe077fa5ec87880dd6fe368d499f513bfe1fa8066b67c188eb3c805",
+      "size": 92332,
+      "source": "EDAPEarlyFSD.py"
+    },
+    {
+      "path": "EDAPFaultTest.py",
+      "sha256": "89cb51e212acd5512364087285ddcb59b6d153b023a6680d259329929495edb2",
+      "size": 2595,
+      "source": "EDAPFaultTest.py"
+    },
+    {
+      "path": "EDAPFlightDisplay.py",
+      "sha256": "b6314d3d1225eadea39b264fb6c7af2bd1b5a642b3141e3b257dd870d9c11d63",
+      "size": 3347,
+      "source": "EDAPFlightDisplay.py"
+    },
+    {
+      "path": "EDAPFlightStats.py",
+      "sha256": "23419be358acfa6bbfae0cf4baafeabd53548366c9685d3245067d66fb48375d",
+      "size": 5937,
+      "source": "EDAPFlightStats.py"
+    },
+    {
+      "path": "EDAPGui.py",
+      "sha256": "9a90bbad41282e66f18baae249f80f874ce1b44bab476e1f0e570200abb84521",
+      "size": 101446,
+      "source": "EDAPGui.py"
+    },
+    {
+      "path": "EDAPHealth.py",
+      "sha256": "e4aee37f6b218e65fef730b905c83c1dac508617aeb48e437b06728ff5dd045b",
+      "size": 9176,
+      "source": "EDAPHealth.py"
+    },
+    {
+      "path": "EDAPInitialCalibration.py",
+      "sha256": "cb2c14b821a831d2c1d00a73c8a2cd67d96f987baebb56fed4ca31ffe948cebf",
+      "size": 22606,
+      "source": "EDAPInitialCalibration.py"
+    },
+    {
+      "path": "EDAPInstallManifest.py",
+      "sha256": "eb4b9935798899c4d7a2bf9a187cbbb3c4bdcff4059722d03c9e75cf7a4b81d1",
+      "size": 3999,
+      "source": "EDAPInstallManifest.py"
+    },
+    {
+      "path": "EDAPLearningTab.py",
+      "sha256": "5a7f8a79ca844267f614c8b1c892440a592a316e49c50f3fb83b5cc679733060",
+      "size": 7434,
+      "source": "EDAPLearningTab.py"
+    },
+    {
+      "path": "EDAPLighthouse.py",
+      "sha256": "fd17c24b5e49d99160b63fd89c353be038ca960752d12a6825cf9c6802b7643e",
+      "size": 37447,
+      "source": "EDAPLighthouse.py"
+    },
+    {
+      "path": "EDAPLighthouseGuided.py",
+      "sha256": "795cef09bd63f308fe2af3d11f767391924f3978114e87246b747d8aa0c7a05a",
+      "size": 13698,
+      "source": "EDAPLighthouseGuided.py"
+    },
+    {
+      "path": "EDAPLighthouseMonitor.py",
+      "sha256": "ae84e340579a32dd1a9d591f4360ebef04cd58b380f0db34acf734d9cac223bf",
+      "size": 11569,
+      "source": "EDAPLighthouseMonitor.py"
+    },
+    {
+      "path": "EDAPLighthouseSearch.py",
+      "sha256": "81ac650e5a358cc1bdf6a5b86ed024486cf708b0a02feceaf67688aaf54d1136",
+      "size": 40570,
+      "source": "EDAPLighthouseSearch.py"
+    },
+    {
+      "path": "EDAPLiveVision.py",
+      "sha256": "ac5c60140e2f14b6dcf53009b363cfef9c3584206a3a0376cf09a0690b03e67b",
+      "size": 75335,
+      "source": "EDAPLiveVision.py"
+    },
+    {
+      "path": "EDAPLogs.py",
+      "sha256": "b4f9be912fdcaa06936f4d0daa233dcc301c8667275f7ea08f8dae8b29a2054d",
+      "size": 6990,
+      "source": "EDAPLogs.py"
+    },
+    {
+      "path": "EDAPMainViewport.py",
+      "sha256": "1cae3b1e2c341bcc4372c565ec21598cf9aadeed9a32b03bb778be2a10f8467f",
+      "size": 11725,
+      "source": "EDAPMainViewport.py"
+    },
+    {
+      "path": "EDAPOptics.py",
+      "sha256": "8778a2205aa09476d0dfbc4705dd50e5510586370566ebbf43d6a025f7cf1ef7",
+      "size": 6159,
+      "source": "EDAPOptics.py"
+    },
+    {
+      "path": "EDAPPerformance.py",
+      "sha256": "c8f4dab39f3952bfe1ded3f8f82d45a6a0a69116ed5a05b4b9b4467745804a2a",
+      "size": 12761,
+      "source": "EDAPPerformance.py"
+    },
+    {
+      "path": "EDAPProgramSettings.py",
+      "sha256": "e54f29543f1e94bec8ea36419697b3b7d54852c9f2ad8112695cf9102f5fed61",
+      "size": 26092,
+      "source": "EDAPProgramSettings.py"
+    },
+    {
+      "path": "EDAPRefuel.py",
+      "sha256": "045f853d7c72fe31be989a4b9bcb29797d90038e8db58c781ebebc3b2f7b0abb",
+      "size": 1880,
+      "source": "EDAPRefuel.py"
+    },
+    {
+      "path": "EDAPRemote.py",
+      "sha256": "ef50163ccb3c2fb1b2b901ae69cba0e4719a4e64b363801edd2210c2966205e3",
+      "size": 36831,
+      "source": "EDAPRemote.py"
+    },
+    {
+      "path": "EDAPRestart.py",
+      "sha256": "0136756dbefbb1a38db6642e1df01d45fdd694c91ff1b99776c4aa841dccedd8",
+      "size": 865,
+      "source": "EDAPRestart.py"
+    },
+    {
+      "path": "EDAPShortcut.py",
+      "sha256": "97329866b3f74a266538ab4648a81126ab81fed88c030552ec00819a198b85e6",
+      "size": 1209,
+      "source": "EDAPShortcut.py"
+    },
+    {
+      "path": "EDAPStarRecovery.py",
+      "sha256": "6cfc6dc0c322aae8a9d73c94360ecaa8efc7be98929a8509f89874825fb74fe0",
+      "size": 1818,
+      "source": "EDAPStarRecovery.py"
+    },
+    {
+      "path": "EDAPStarReference.py",
+      "sha256": "e5bc2e6660ac262b82035ad2f20ed37eff802ed471f44f77caf1455883775777",
+      "size": 10788,
+      "source": "EDAPStarReference.py"
+    },
+    {
+      "path": "EDAPTray.py",
+      "sha256": "d3c41e437f05fc3a4da96a5e455c7a1cf0c2bbd5e1cb05aba9d2b32e4649d3ed",
+      "size": 6273,
+      "source": "EDAPTray.py"
+    },
+    {
+      "path": "EDAPUpdater.py",
+      "sha256": "cb5dee8d8639f2bfae29fbd673b8f5b69f40a932498c66028a41d18bcc5ebf10",
+      "size": 20142,
+      "source": "EDAPUpdater.py"
+    },
+    {
+      "path": "EDAPVersion.py",
+      "sha256": "9f868c2574931333fd46698a55524e887d06d09c444d3c2ad4f0f637d7fbd518",
+      "size": 424,
+      "source": "EDAPVersion.py"
+    },
+    {
+      "path": "EDAPVisionLab.py",
+      "sha256": "3908249b5e6d4d56da92c5e64f1983c08bf7f50a39f8a07e763b6d3bf7c7ccce",
+      "size": 18009,
+      "source": "EDAPVisionLab.py"
+    },
+    {
+      "path": "EDAPWaypointEditor.py",
+      "sha256": "4d9eb4409e9386204806e2d14bf76575c7cd0bd132b1b13982d06d168decfa29",
+      "size": 60246,
+      "source": "EDAPWaypointEditor.py"
+    },
+    {
+      "path": "EDAPWebAdvanced.py",
+      "sha256": "471759104115b7df55833b9b72419ad283e67fb3b3555e00aed2f5f59cc4b460",
+      "size": 7736,
+      "source": "EDAPWebAdvanced.py"
+    },
+    {
+      "path": "EDAPWebDesktop.py",
+      "sha256": "e3e922017a6f0ebfd0fbee4240f0d9ab6ff5d64724c816256dd6c55e60485e8f",
+      "size": 35113,
+      "source": "EDAPWebDesktop.py"
+    },
+    {
+      "path": "EDAPWebMirror.py",
+      "sha256": "6060578f4a226e27e9fea5204dc1819bab1bdde414cfaac4452f45402409ee6c",
+      "size": 35328,
+      "source": "EDAPWebMirror.py"
+    },
+    {
+      "path": "EDAPWebUI.py",
+      "sha256": "70fa350023d023927b78c9d9a1f9940cd04c1f4dbc9f3d7122b5a36c7eb6b0e8",
+      "size": 9080,
+      "source": "EDAPWebUI.py"
+    },
+    {
+      "path": "EDAP_EDMesg_Client.py",
+      "sha256": "627ef6ed948a8ac10bf0c7da4d4d3c389bf78ebf8b270ca8aceb7a0f00cefa4f",
+      "size": 2573,
+      "source": "EDAP_EDMesg_Client.py"
+    },
+    {
+      "path": "EDAP_EDMesg_Interface.py",
+      "sha256": "6993049b7fc1a3a84da0724e1de5957bc09dd73444c7e702d1f1478128ba9d35",
+      "size": 1873,
+      "source": "EDAP_EDMesg_Interface.py"
+    },
+    {
+      "path": "EDAP_EDMesg_Server.py",
+      "sha256": "79f98852b71076b7163c2345c5aead11d5e08f4f20cbb3f9c4829fbc671beb17",
+      "size": 7389,
+      "source": "EDAP_EDMesg_Server.py"
+    },
+    {
+      "path": "EDAP_data.py",
+      "sha256": "fca852e39765970443311955beb7b28746fa00025d6bd9370002de71021ad516",
+      "size": 26785,
+      "source": "EDAP_data.py"
+    },
+    {
+      "path": "EDFSS.py",
+      "sha256": "412cf4c68b06748a330a0cc02f2b7987ad4620ff9e6c2aa86a3a02c9905aa739",
+      "size": 1197,
+      "source": "EDFSS.py"
+    },
+    {
+      "path": "EDGalaxyMap.py",
+      "sha256": "b058396fc6764000375997133f16a790c90d92e767595570c66bef810c66e564",
+      "size": 10479,
+      "source": "EDGalaxyMap.py"
+    },
+    {
+      "path": "EDGraphicsSettings.py",
+      "sha256": "c1a0d2d26996eaefbc78e792b60c754084e374d6f92360a06115fab6c2668a5d",
+      "size": 4018,
+      "source": "EDGraphicsSettings.py"
+    },
+    {
+      "path": "EDInternalStatusPanel.py",
+      "sha256": "27c05b1b99dfa629fc2fed622492e85fb8f34a8cc55e94ea807d7d3fd2cb8045",
+      "size": 15297,
+      "source": "EDInternalStatusPanel.py"
+    },
+    {
+      "path": "EDJournal.py",
+      "sha256": "f513ee8f3a8ab30aa8dae8c7b3a5085760484a1415f6af8495ad258ba82aa5aa",
+      "size": 37690,
+      "source": "EDJournal.py"
+    },
+    {
+      "path": "EDKeys.py",
+      "sha256": "8d803af1e191b3358399bb336e4dd3813fba44dbe267a531fa8ffe055b2e1ddb",
+      "size": 18977,
+      "source": "EDKeys.py"
+    },
+    {
+      "path": "EDMesg/EDMesgBase.py",
+      "sha256": "ac5e15ef1b534816c73a84ab431a5b16fa86e9c011082ed8c1796e0d0062fc92",
+      "size": 293,
+      "source": "EDMesg/EDMesgBase.py"
+    },
+    {
+      "path": "EDMesg/EDMesgClient.py",
+      "sha256": "d2820a3ae9f27d973044326c21060ec3ae3321892e7a8f4ae2f095d988230444",
+      "size": 3234,
+      "source": "EDMesg/EDMesgClient.py"
+    },
+    {
+      "path": "EDMesg/EDMesgProvider.py",
+      "sha256": "3f20ffb445e0e0f2d60ecc7af4bc4f6e92ad4d1810af83681ad64f40625a67d1",
+      "size": 4362,
+      "source": "EDMesg/EDMesgProvider.py"
+    },
+    {
+      "path": "EDMesg/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "source": "EDMesg/__init__.py"
+    },
+    {
+      "path": "EDNavigationPanel.py",
+      "sha256": "3d24c15737455eccbce9e3bbb9b3b2421f857cd9ade7980b385b5922d914f996",
+      "size": 23437,
+      "source": "EDNavigationPanel.py"
+    },
+    {
+      "path": "EDPlayerSettings.py",
+      "sha256": "cdc47d75569589b0fb4ce7e0b604e161947a881f6874cc7f135931a59d419b55",
+      "size": 4644,
+      "source": "EDPlayerSettings.py"
+    },
+    {
+      "path": "EDShipControl.py",
+      "sha256": "0111d5ce530b4dfd87f4b18fb957f140041012dcf6de5ce8bdd48a26eea85a58",
+      "size": 30657,
+      "source": "EDShipControl.py"
+    },
+    {
+      "path": "EDStationServicesInShip.py",
+      "sha256": "fcf25028819ced9f194ce194b99e9c1a4418e9beeb657e1896fe706982bf367e",
+      "size": 20694,
+      "source": "EDStationServicesInShip.py"
+    },
+    {
+      "path": "EDSystemMap.py",
+      "sha256": "d0ca650f12141666a2e4e2ec59adc56b76d3b5f97e191dfc7222b935baf842ad",
+      "size": 5397,
+      "source": "EDSystemMap.py"
+    },
+    {
+      "path": "EDWayPoint.py",
+      "sha256": "3c1c6f96fd89d11758624f150330625a5e72f1d60295710d24ff002b6ad2405a",
+      "size": 35271,
+      "source": "EDWayPoint.py"
+    },
+    {
+      "path": "ED_AP.py",
+      "sha256": "5278fccc0fa5d9db13281ae14a2fe06467c52d81679acf80b531a6488c808993",
+      "size": 201987,
+      "source": "ED_AP.py"
+    },
+    {
+      "path": "EDafk_combat.py",
+      "sha256": "8059f30ad176cacbcf12462a5e0bfcea60164b2e94e7e7e4b82f8dc7e0a52795",
+      "size": 6299,
+      "source": "EDafk_combat.py"
+    },
+    {
+      "path": "EDlogger.py",
+      "sha256": "09eda6e676dc953c91c2004f41d857b2bc68e8d132a9f0b68ad4ec860bd681f3",
+      "size": 1245,
+      "source": "EDlogger.py"
+    },
+    {
+      "path": "Extract-AFC.py",
+      "sha256": "b8e0560c9548e1245bf6d0cc182d321c86bae9f45b2d4e7303d1074d704cc346",
+      "size": 1949,
+      "source": "Extract-AFC.py"
+    },
+    {
+      "path": "FleetCarrierMonitorDataParser.py",
+      "sha256": "025f4ff69166b236c56d3278a0be8b523e212263349dd7e357ab993217801593",
+      "size": 6684,
+      "source": "FleetCarrierMonitorDataParser.py"
+    },
+    {
+      "path": "Image_Templates.py",
+      "sha256": "4d97cb5287412d8208940c9b93f03722fb870ff536b53ac440b3326553cd0c86",
+      "size": 3088,
+      "source": "Image_Templates.py"
+    },
+    {
+      "path": "Install-AFC-0.1.15.bat",
+      "sha256": "020a8f16e06fbeb11d33b64f9a1898cc6d4d841512b619582b94e6768c1cd471",
+      "size": 871,
+      "source": "Install-AFC-0.1.15.bat"
+    },
+    {
+      "path": "Install-AFC-Portable.bat",
+      "sha256": "3306f3196649bedc5d230d20d61dd4fd53d3fb88714299921ff1442a95b0a93b",
+      "size": 162,
+      "source": "Install-AFC-Portable.bat"
+    },
+    {
+      "path": "Install-AFC-Portable.ps1",
+      "sha256": "405994375a054929da17261a7c664fa55a99dadc010c7acbc10baa81194f8aa3",
+      "size": 11853,
+      "source": "Install-AFC-Portable.ps1"
+    },
+    {
+      "path": "Install-AFC.py",
+      "sha256": "bb2c6d8a55abd6586c45f1636b7d198f194ada42a2e5b8e329dcbee6f7510860",
+      "size": 1859,
+      "source": "Install-AFC.py"
+    },
+    {
+      "path": "Install-AFC2-Runtime.ps1",
+      "sha256": "7cfc77687420c6beaad0c06365852b6656bf9e0790ec40503ddfbb4405b4ae67",
+      "size": 8229,
+      "source": "Install-AFC2-Runtime.ps1"
+    },
+    {
+      "path": "Install-AFC2-Smoke.ps1",
+      "sha256": "d36df92bff24269af4ea614c3cd441e48a9e81971bf8f73f8a965a278336a238",
+      "size": 715,
+      "source": "Install-AFC2-Smoke.ps1"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "870cac8b2f1adc644f113d37518056f22ac73c61a0decaac0d52523c5a0a8085",
+      "size": 1062,
+      "source": "LICENSE"
+    },
+    {
+      "path": "MachineLearning.py",
+      "sha256": "97cac7efe0c429b148d3639ffc89cc3cbeb9abf7c12157ca397ec5cdbaf096b8",
+      "size": 2678,
+      "source": "MachineLearning.py"
+    },
+    {
+      "path": "MarketParser.py",
+      "sha256": "0a559f7852fc9ab67b18b34c74dc909e5c28f1c373b87a5f38ddc1312fdf3a28",
+      "size": 10420,
+      "source": "MarketParser.py"
+    },
+    {
+      "path": "MousePt.py",
+      "sha256": "160736a4a04f5f472f993548bdba775484d63ac8be7c1bdd9a74235ecbbedf19",
+      "size": 2115,
+      "source": "MousePt.py"
+    },
+    {
+      "path": "NavRouteParser.py",
+      "sha256": "fd8108fc82e6134456ffb7558d4e2ce73ceacfa0acbcb19f3762dcb5d934094e",
+      "size": 4907,
+      "source": "NavRouteParser.py"
+    },
+    {
+      "path": "OCR.py",
+      "sha256": "a1b33e9f499afa697880a5723c81d4173d082eb2c9bb32c195abaa1c39364ba4",
+      "size": 25738,
+      "source": "OCR.py"
+    },
+    {
+      "path": "Overlay.py",
+      "sha256": "0773fa9bd2d8cb5359aa0668de67e5b35aceaf73e483de7561bc4e88b4fe497a",
+      "size": 23648,
+      "source": "Overlay.py"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4b459eba31d8f65ffccc06915823ab1bd3ecfbd4664e9bd0dd29754282804ab5",
+      "size": 7453,
+      "source": "packaging/templates/navigation-README.md"
+    },
+    {
+      "path": "RPYLineEditor.py",
+      "sha256": "f1ff893b48a2441a7ff5fe8cf1f4a741c2ccb8c0f47ef444aef380709a0da484",
+      "size": 12123,
+      "source": "RPYLineEditor.py"
+    },
+    {
+      "path": "Robigo.py",
+      "sha256": "133a2fc329136a0b5ea66b530c6baaa87d8456c0cbc35fb702c03da5756e7c52",
+      "size": 19161,
+      "source": "Robigo.py"
+    },
+    {
+      "path": "Rollback-AFC.bat",
+      "sha256": "b51c254ea8c3cd79529ffae8b471a66346e5cad650b2416318257f730120308d",
+      "size": 663,
+      "source": "Rollback-AFC.bat"
+    },
+    {
+      "path": "Screen.py",
+      "sha256": "179a12b83122ac65799a12a1b73b63d06a63e4ad37ec644e663c3fc3aeefb997",
+      "size": 16590,
+      "source": "Screen.py"
+    },
+    {
+      "path": "Screen_Regions.py",
+      "sha256": "e7b7c55f05edc157aaee11e7df688c14b42c63976cd32794bad21230fbd7c43c",
+      "size": 35006,
+      "source": "Screen_Regions.py"
+    },
+    {
+      "path": "Start-AFC-2.0-Alpha.bat",
+      "sha256": "85174c6078032c4690006e66448b842bad774b5ccdbaed86c06612211f9c91e5",
+      "size": 2092,
+      "source": "Start-AFC-2.0-Alpha.bat"
+    },
+    {
+      "path": "Start-AFC-Diagnose.bat",
+      "sha256": "3d62f23c5296ff595d673e2c6bc2efe4c0bb9893afd1a8701936011ee3d335a1",
+      "size": 147,
+      "source": "Start-AFC-Diagnose.bat"
+    },
+    {
+      "path": "Start-AFC-Legacy.bat",
+      "sha256": "6c7bf4c3835755608c89c50303625eec55cd3bce7ed9711ecedf91d2266e7b20",
+      "size": 64,
+      "source": "Start-AFC-Legacy.bat"
+    },
+    {
+      "path": "Start-AFC-Ohne-Mauswidget.bat",
+      "sha256": "de0d5e0f1330cafa420161a1091ed596d8820342fb1fc8d4fdbb22eeb17b6c84",
+      "size": 67,
+      "source": "Start-AFC-Ohne-Mauswidget.bat"
+    },
+    {
+      "path": "Start-AFC.bat",
+      "sha256": "83485f3f39f27196ed8269d7d688401b9dbabcfdb3531ab3eec087861ac5247a",
+      "size": 66,
+      "source": "Start-AFC.bat"
+    },
+    {
+      "path": "StatusParser.py",
+      "sha256": "8b777ab9bb6fddff29bbfa55b802ac60ccb2224d2dffb8d15c6d456f2c948557",
+      "size": 20449,
+      "source": "StatusParser.py"
+    },
+    {
+      "path": "TCE_Integration.py",
+      "sha256": "d8425546557f31fdf2124de98db6cf09065ffa34962a090719f27b2404a0043b",
+      "size": 10525,
+      "source": "TCE_Integration.py"
+    },
+    {
+      "path": "Uninstall-AFC.bat",
+      "sha256": "376e49b33d6b2e3a7acad844c0ba0bf98924ff6e05ae7a4a9a3283efd6fc58a0",
+      "size": 83,
+      "source": "Uninstall-AFC.bat"
+    },
+    {
+      "path": "Voice.py",
+      "sha256": "d882bed7fd12009bd4e363503232cc38de566db3db8df9eb58feab5cb2a731eb",
+      "size": 2351,
+      "source": "Voice.py"
+    },
+    {
+      "path": "WindowsKnownPaths.py",
+      "sha256": "03d102179c081774234f200beb086223bb928e89f14301265a21584c14bcabee",
+      "size": 9582,
+      "source": "WindowsKnownPaths.py"
+    },
+    {
+      "path": "Yolo/compass-model/weights/best.onnx",
+      "sha256": "e248eefa0fdd0596ca146840f9d0d9e7a161f5a7e09076d5594690bc35a3e98a",
+      "size": 10605728,
+      "source": "Yolo/compass-model/weights/best.onnx"
+    },
+    {
+      "path": "Yolo/compass-model/weights/best.pt",
+      "sha256": "c94faf8d656e9cb4eff166f84ea866c07efab26cd4a2cba0794b10206d7e8a12",
+      "size": 5474010,
+      "source": "Yolo/compass-model/weights/best.pt"
+    },
+    {
+      "path": "Yolo/target-model/weights/best.onnx",
+      "sha256": "0e2e29338bce848dd8f2b1fc41b5b56ffb0c05944a7167bca6768bc56d948433",
+      "size": 10605722,
+      "source": "Yolo/target-model/weights/best.onnx"
+    },
+    {
+      "path": "Yolo/target-model/weights/best.pt",
+      "sha256": "790ac8e6e4d78ec027b42fedc92b708ffb965cde30bd1145fb7b628d28a2e6a4",
+      "size": 5476634,
+      "source": "Yolo/target-model/weights/best.pt"
+    },
+    {
+      "path": "directinput.py",
+      "sha256": "aab914a8cc1ca39a6cf94ea7e9a4e3ad80c08db6329f5d67dc9c3f189bb8a8d5",
+      "size": 6947,
+      "source": "directinput.py"
+    },
+    {
+      "path": "docs/AFC-module.json",
+      "sha256": "f742694e7228ab59b10d16f51f1c425782d214d86249e18312a6254043b874bc",
+      "size": 496,
+      "source": "docs/AFC-module.json"
+    },
+    {
+      "path": "docs/AFC-settings-schema.json",
+      "sha256": "1c9815cff4cfec076a8c9b6723052d518912a3c34256f39633fc15b3a9b50c22",
+      "size": 18396,
+      "source": "docs/AFC-settings-schema.json"
+    },
+    {
+      "path": "docs/AFC2-release.json",
+      "sha256": "b87df89da3a7f7b482c0389f399ae4564317e9b85252398b633ba4c528781481",
+      "size": 556,
+      "source": "docs/AFC2-release.json"
+    },
+    {
+      "path": "docs/Calibration.md",
+      "sha256": "69f4055e261bcfb0b450f1e7fd02193f15a9feadc1de9cbb3a6a6fe5739fe63d",
+      "size": 7465,
+      "source": "docs/Calibration.md"
+    },
+    {
+      "path": "docs/PREVIEW-PROVENANCE.json",
+      "sha256": "0ded8d2c409e7619f7989c2e8271c2512a8dbcc87f89c36b421c6b79de4524b6",
+      "size": 110619,
+      "source": "docs/PREVIEW-PROVENANCE.json"
+    },
+    {
+      "path": "docs/RollPitchYaw.md",
+      "sha256": "839a82312a7844ae9db92e633a39c12a1542b6c26a5c81d212335d7401411fdb",
+      "size": 3850,
+      "source": "docs/RollPitchYaw.md"
+    },
+    {
+      "path": "install_requirements.bat",
+      "sha256": "e3ac30bfee5443ecbe12da5f643c9fed87303306aa5037379ea6feb572c002ad",
+      "size": 1632,
+      "source": "install_requirements.bat"
+    },
+    {
+      "path": "locales/de.json",
+      "sha256": "df03129953565f543a1f816b3168c11f8b0d1bc848022cd72b5d0d831b149afe",
+      "size": 435,
+      "source": "locales/de.json"
+    },
+    {
+      "path": "locales/en.json",
+      "sha256": "113867a474faf193c31e031fc3d93654c2516837a3923af7868e1db171bfbb93",
+      "size": 540,
+      "source": "locales/en.json"
+    },
+    {
+      "path": "locales/es.json",
+      "sha256": "df03129953565f543a1f816b3168c11f8b0d1bc848022cd72b5d0d831b149afe",
+      "size": 435,
+      "source": "locales/es.json"
+    },
+    {
+      "path": "locales/fr.json",
+      "sha256": "df03129953565f543a1f816b3168c11f8b0d1bc848022cd72b5d0d831b149afe",
+      "size": 435,
+      "source": "locales/fr.json"
+    },
+    {
+      "path": "locales/ru.json",
+      "sha256": "6b8a672a0f759cd35c5f3f3fcd77397f4fcc8a62f7baf6aa48dca454aeef8bfd",
+      "size": 659,
+      "source": "locales/ru.json"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "d9bc78105601a1f147f251a4918e940fcf9480db85399002f3a506c55de1f047",
+      "size": 4482,
+      "source": "requirements.txt"
+    },
+    {
+      "path": "screen/Calibration.png",
+      "sha256": "8eb7ae6648704614465a0d402dd50d25bcc21a04f2dbec6c5f8430f17fd6f053",
+      "size": 61198,
+      "source": "screen/Calibration.png"
+    },
+    {
+      "path": "screen/CalibrationCodex.png",
+      "sha256": "eee383c74462910d2758e770517116a4153890ca94cd3e8a76581208eaa2fa19",
+      "size": 219619,
+      "source": "screen/CalibrationCodex.png"
+    },
+    {
+      "path": "screen/CalibrationCompassAndTarget.png",
+      "sha256": "073b3f9ebfe6ce125a3cbcfc8c986b8b1ef860a54070842c4332b98887af7527",
+      "size": 5221,
+      "source": "screen/CalibrationCompassAndTarget.png"
+    },
+    {
+      "path": "screen/CalibrationGalaxyMap.png",
+      "sha256": "e4fc5e94beddd32ac2c145767e29b0dc04f5aec19e6f4390d0e95f1143e18903",
+      "size": 887023,
+      "source": "screen/CalibrationGalaxyMap.png"
+    },
+    {
+      "path": "screen/CalibrationNavPanel1.png",
+      "sha256": "64aef3d67daf6e6132ae22ca1bbdc82b2ed0c24cdacfb6bd2e5e45aef8967412",
+      "size": 389018,
+      "source": "screen/CalibrationNavPanel1.png"
+    },
+    {
+      "path": "screen/CalibrationNavPanel2.png",
+      "sha256": "7c78b1e2a247607bd8d3866c9927d3d688315f1023f6fc0351cad5db0e268524",
+      "size": 490312,
+      "source": "screen/CalibrationNavPanel2.png"
+    },
+    {
+      "path": "screen/CalibrationRegionCalibration.png",
+      "sha256": "53f41c764fdf20458fc951181e55749456dffc12037328b6c4616aa554c46d22",
+      "size": 36421,
+      "source": "screen/CalibrationRegionCalibration.png"
+    },
+    {
+      "path": "screen/CalibrationStationServices.png",
+      "sha256": "a3a3077d9415a47ef7b3744294431dcbf4d8beb92a8575837e3ddd807646ca9c",
+      "size": 152918,
+      "source": "screen/CalibrationStationServices.png"
+    },
+    {
+      "path": "screen/CalibrationStsPanel1.png",
+      "sha256": "19022d633860d32454455055aa8571f4c886f78025bea39e3ceef486a9955cef",
+      "size": 511888,
+      "source": "screen/CalibrationStsPanel1.png"
+    },
+    {
+      "path": "screen/CalibrationStsPanel2.png",
+      "sha256": "2e21b44d6ea78c3593381d1c0a6fa26fa24294e4731322dc08701234e407f98c",
+      "size": 394735,
+      "source": "screen/CalibrationStsPanel2.png"
+    },
+    {
+      "path": "screen/CalibrationSystemMap.png",
+      "sha256": "1510cbcef362c7167232f92dd3f10959b27e7cea84668158cb93139acf8f7d99",
+      "size": 122439,
+      "source": "screen/CalibrationSystemMap.png"
+    },
+    {
+      "path": "screen/ColonizationEditor.png",
+      "sha256": "685a0ce40b86237ae5ae48123f416c3c7e24b58a15e471f3988caac4a617b4ce",
+      "size": 37764,
+      "source": "screen/ColonizationEditor.png"
+    },
+    {
+      "path": "screen/ColonizationEditorCommoditiesList.png",
+      "sha256": "973fce035c6a0b83452d8c0fce19419c43a1915599273c0a9bb96a3d39334311",
+      "size": 16534,
+      "source": "screen/ColonizationEditorCommoditiesList.png"
+    },
+    {
+      "path": "screen/ColonizationEditorConstructionsList.png",
+      "sha256": "648846e733078b2a9d5c00db662086022a79aa93580f3c50f1595f4f486865b3",
+      "size": 9967,
+      "source": "screen/ColonizationEditorConstructionsList.png"
+    },
+    {
+      "path": "screen/DebugTest.png",
+      "sha256": "56a94446a57a0fd07064d6957bc698ffe36fa6c633d7ba548c7e164c9b295382",
+      "size": 53091,
+      "source": "screen/DebugTest.png"
+    },
+    {
+      "path": "screen/EDAPGui-calibrate.png",
+      "sha256": "45cf275e90810abf2cba5c944bcbe5d6f1fa44efe594ae314bd35069baaacf29",
+      "size": 12836,
+      "source": "screen/EDAPGui-calibrate.png"
+    },
+    {
+      "path": "screen/InaraTradeRoute.png",
+      "sha256": "66dea4210e2555c57bde25001c53d0d8ed591c950e41e42c7bbfbb6cc13c5f98",
+      "size": 96750,
+      "source": "screen/InaraTradeRoute.png"
+    },
+    {
+      "path": "screen/Main.png",
+      "sha256": "7ed06c8ced7a20684468e0f8627fa33ea4467f815ba08411e38fca7dc885f1a5",
+      "size": 74975,
+      "source": "screen/Main.png"
+    },
+    {
+      "path": "screen/RPYTuning.png",
+      "sha256": "e25291f2b5bd5b946d9549f00052d77ad948b0f1e108dc4a2741a2fa16902191",
+      "size": 22847,
+      "source": "screen/RPYTuning.png"
+    },
+    {
+      "path": "screen/Settings.png",
+      "sha256": "18515485e4fde964d89e3e289687948792db9126ad2e4de6245552968936baad",
+      "size": 67493,
+      "source": "screen/Settings.png"
+    },
+    {
+      "path": "screen/TCE.png",
+      "sha256": "4e9577f3520eccab58aced5eef816bdc88255e2f128f6f5836c60b8d800951df",
+      "size": 45551,
+      "source": "screen/TCE.png"
+    },
+    {
+      "path": "screen/WaypointEditorShoppingList.png",
+      "sha256": "8371d2b60b6b9508e1f40b5bf5a291973680c2cdb32f08a95055a03dd1ff9299",
+      "size": 30877,
+      "source": "screen/WaypointEditorShoppingList.png"
+    },
+    {
+      "path": "screen/WaypointEditorShoppingList1.png",
+      "sha256": "b27fa9d460dc8c72a73033b2ea88c56deefd8f4270ae50a38075865b8eab158b",
+      "size": 3513,
+      "source": "screen/WaypointEditorShoppingList1.png"
+    },
+    {
+      "path": "screen/WaypointEditorShoppingList2.png",
+      "sha256": "d439a761cec5128f0aae1f4b3076c377307baeede6abc55bb58e1a6282526a99",
+      "size": 5631,
+      "source": "screen/WaypointEditorShoppingList2.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints.png",
+      "sha256": "6acdfb6fa4c8f8cd040357cb4ba92a231d68458c0eb44050f9a8d1b7f1d34277",
+      "size": 59868,
+      "source": "screen/WaypointEditorWaypoints.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints1.png",
+      "sha256": "6705b18d194ea7199f303b25665aa2befc7d0a793715d2e88c9c3b4bde1875c5",
+      "size": 14725,
+      "source": "screen/WaypointEditorWaypoints1.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints2.png",
+      "sha256": "8b818c0e6b59eb297e159a17ab0457e69f719a98149a78250e27df3bc18c7367",
+      "size": 5893,
+      "source": "screen/WaypointEditorWaypoints2.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints3.png",
+      "sha256": "8382aed2998f868e44b5a5d7ed6e250b7b443f5991b4ca7028855654e9156cbe",
+      "size": 6482,
+      "source": "screen/WaypointEditorWaypoints3.png"
+    },
+    {
+      "path": "screen/edap.ico",
+      "sha256": "9b20a4cb1d8a79b4b451eb736c1d51e3e1a50c2149cd61a7d672b7c2be9ef98d",
+      "size": 219752,
+      "source": "screen/edap.ico"
+    },
+    {
+      "path": "screen/screen-cap-calibrate.png",
+      "sha256": "46bd7aa62954e8e7d1948620240099858093244c77340009654d5cf16b5fe49b",
+      "size": 249773,
+      "source": "screen/screen-cap-calibrate.png"
+    },
+    {
+      "path": "screen/screen_cap_debug.png",
+      "sha256": "d6fc841cf6c7f81639b47bdfdf9c9134d26de8aa26c00408806a8e2d2f7666da",
+      "size": 50476,
+      "source": "screen/screen_cap_debug.png"
+    },
+    {
+      "path": "screen/screen_cap_main.png",
+      "sha256": "49ba8c03ea3bbc0b650c959e41aad2cce968f4bed7a7d1af6e886558b3321c40",
+      "size": 82936,
+      "source": "screen/screen_cap_main.png"
+    },
+    {
+      "path": "screen/screen_cap_settings.png",
+      "sha256": "543ecf3fa26276b6beb8620ec89987d10a9459a4abcd6bc5189cbe4825861e82",
+      "size": 62813,
+      "source": "screen/screen_cap_settings.png"
+    },
+    {
+      "path": "simple_localization/__init__.py",
+      "sha256": "b71263aab1c04cd36c77d16dbfe8d96e4d33ae8b139140129644ba8052d9b79f",
+      "size": 46,
+      "source": "simple_localization/__init__.py"
+    },
+    {
+      "path": "simple_localization/localization.py",
+      "sha256": "9a551b7128f2d23d9e376e3b665521d3e774a934986a1927dab672979ee03f9e",
+      "size": 3286,
+      "source": "simple_localization/localization.py"
+    },
+    {
+      "path": "start_ed_ap.bat",
+      "sha256": "0b2134bbf7c7d39dcd2f909689e2d45176608cc07de53cccfb6cb944dfa7bf69",
+      "size": 147,
+      "source": "start_ed_ap.bat"
+    },
+    {
+      "path": "sv_ttk/LICENSE.txt",
+      "sha256": "6fc0609def4962a47186fb314cdb6a11599e3f53ed3cbd07f0d9ef84e618bccd",
+      "size": 1079,
+      "source": "sv_ttk/LICENSE.txt"
+    },
+    {
+      "path": "sv_ttk/LICENSE_MODIFICATIONS.txt",
+      "sha256": "5cf5f975f5515e4674df9c0f94d3b667b97bb8f452437e759857978911946603",
+      "size": 1418,
+      "source": "sv_ttk/LICENSE_MODIFICATIONS.txt"
+    },
+    {
+      "path": "sv_ttk/__init__.py",
+      "sha256": "88eb18a4d95517755c64a26388db38478c1e941b4e9974d4533f33a712694e04",
+      "size": 2754,
+      "source": "sv_ttk/__init__.py"
+    },
+    {
+      "path": "sv_ttk/example.py",
+      "sha256": "8cad413310e4b855afe4decc033a631785e61425616a098223f153d309e60a63",
+      "size": 20697,
+      "source": "sv_ttk/example.py"
+    },
+    {
+      "path": "sv_ttk/sv.tcl",
+      "sha256": "f76d4c87581f7800f325929623793fbf422e4f264374391a3af5f5ba4dd2c12b",
+      "size": 5039,
+      "source": "sv_ttk/sv.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/dark.tcl",
+      "sha256": "81d6eb5fcc0afe5b1bd10adc2f538f03037f64fcd705ff40394cfae55a11a4bf",
+      "size": 16172,
+      "source": "sv_ttk/theme/dark.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/light.tcl",
+      "sha256": "35d99a61bd018486a1d1a2e546b0c9cda87da8c5391269453c1e0ea015e99e59",
+      "size": 16295,
+      "source": "sv_ttk/theme/light.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/sprites_dark.tcl",
+      "sha256": "5c9e1a15c1de2a6111cfffdcbe8e9c70ce32cbb74a85848ec61121add03ca0bf",
+      "size": 3046,
+      "source": "sv_ttk/theme/sprites_dark.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/sprites_light.tcl",
+      "sha256": "5c9e1a15c1de2a6111cfffdcbe8e9c70ce32cbb74a85848ec61121add03ca0bf",
+      "size": 3046,
+      "source": "sv_ttk/theme/sprites_light.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/spritesheet_dark.png",
+      "sha256": "7b54668175faf7a50a3714fc512c437623c3e7fc5631b06c274d3d4b501209ef",
+      "size": 18065,
+      "source": "sv_ttk/theme/spritesheet_dark.png"
+    },
+    {
+      "path": "sv_ttk/theme/spritesheet_light.png",
+      "sha256": "4c63b03d099249177a1f53f6196ba2c3bbec0b34e892c4fcc963fd98fd8a3c07",
+      "size": 17156,
+      "source": "sv_ttk/theme/spritesheet_light.png"
+    },
+    {
+      "path": "templates/compass.png",
+      "sha256": "3bf9b0c1e06d825f6411d013d1147f5fd30c4fd4b9d587621d9f9999ab70d768",
+      "size": 8818,
+      "source": "templates/compass.png"
+    },
+    {
+      "path": "templates/completed-missions.png",
+      "sha256": "f5fb9b35a9d88e466c3b333f4f2d25d6cede7f2108c9cea3ab25d3fe29aff48a",
+      "size": 4275,
+      "source": "templates/completed-missions.png"
+    },
+    {
+      "path": "templates/dest-sirius-atmos-HL.png",
+      "sha256": "d22c7d0dab6091d3cc3b946eb42880d7a6853efdbe91aea4db843d9730f10867",
+      "size": 7383,
+      "source": "templates/dest-sirius-atmos-HL.png"
+    },
+    {
+      "path": "templates/destination.png",
+      "sha256": "952efbcac79a38622e18cd16bbcb7c948aec038804d0c718ddb13605dc7bfd41",
+      "size": 1283,
+      "source": "templates/destination.png"
+    },
+    {
+      "path": "templates/elw-sig-template.png",
+      "sha256": "90a79ed2cd27876bd078d4243c0c48978ba8aa8c02b5778e5df02afe33db1701",
+      "size": 160,
+      "source": "templates/elw-sig-template.png"
+    },
+    {
+      "path": "templates/elw-template.png",
+      "sha256": "564a4003c13da1b8f59ef64203b0177c32e72415498332da43d4de0da7a29581",
+      "size": 604,
+      "source": "templates/elw-template.png"
+    },
+    {
+      "path": "templates/interdicted.png",
+      "sha256": "17c94e44ce200cc58be1f21e110b561d58e1a74c4ce427548e51e8d190587dec",
+      "size": 3703,
+      "source": "templates/interdicted.png"
+    },
+    {
+      "path": "templates/navpoint-behind.png",
+      "sha256": "fd319080f2dfd856fe7d36528984d81e50ab6e9bc84ea00d77388d9256f35597",
+      "size": 714,
+      "source": "templates/navpoint-behind.png"
+    },
+    {
+      "path": "templates/navpoint.png",
+      "sha256": "303c97e552a3204f9b6d1040a2987e820577018bca6904a890ca431835198081",
+      "size": 556,
+      "source": "templates/navpoint.png"
+    },
+    {
+      "path": "templates/robigo-mines-selected.png",
+      "sha256": "f6012eed391ac37bd0f6929102693eef50788297bbfdcf1525120fdf59122752",
+      "size": 16431,
+      "source": "templates/robigo-mines-selected.png"
+    },
+    {
+      "path": "templates/sc-disengage.png",
+      "sha256": "8c77c1136a1194d3247ab1a4e6a052c454db45c35cadf2ff31f5dfd9ad0f04cb",
+      "size": 9815,
+      "source": "templates/sc-disengage.png"
+    },
+    {
+      "path": "templates/sc-overcharge.png",
+      "sha256": "6c7d99ff17a6f2b0ead7c2daec1011462b51f9da4454afbdf9c1b60d42e52c65",
+      "size": 9540,
+      "source": "templates/sc-overcharge.png"
+    },
+    {
+      "path": "templates/sirius-atmos-selected.png",
+      "sha256": "e93f350a31d0cb253e6cc09a3b2585659a342a80096a6b6752be4dc162b2a866",
+      "size": 15970,
+      "source": "templates/sirius-atmos-selected.png"
+    },
+    {
+      "path": "templates/target_occluded.png",
+      "sha256": "8bf5c1749edcbbfec6ef6b5f14b281af2df30187777e774b4d089a57e6b7b64a",
+      "size": 1522,
+      "source": "templates/target_occluded.png"
+    }
+  ],
+  "navigation_version": "0.1.81",
+  "protocol": 1,
+  "repository": "styxstar/AFC-Preview",
+  "source_commit": "ba2bb2f298a2bd688b9cc589dae2be6eff8d814f",
+  "source_repository": "styxstar/EDAPGui-AFC-2",
+  "srs": [
+    {
+      "path": "AFC2ArrivalRecovery.py",
+      "sha256": "af409e9900d0d05ee59d445b2342794b94b009aa816679636c3568f3e9771395",
+      "size": 22329,
+      "source": "AFC2ArrivalRecovery.py"
+    },
+    {
+      "path": "AFC2CaptureReady.py",
+      "sha256": "56920f63c6247dd133ca5db4c4d6d234525484f7893467bd692121fca72561e1",
+      "size": 14332,
+      "source": "AFC2CaptureReady.py"
+    },
+    {
+      "path": "AFC2Config.py",
+      "sha256": "f2bf4ddd28ffd27ae44f6973a4470435bc393f9142889b70a77454ac40a159ad",
+      "size": 38515,
+      "source": "AFC2Config.py"
+    },
+    {
+      "path": "AFC2ConfigView.py",
+      "sha256": "94537d5c97be81db67056417e5b40ee907c0179328061e1d4c0d6024a3a08fbf",
+      "size": 54597,
+      "source": "AFC2ConfigView.py"
+    },
+    {
+      "path": "AFC2Control.py",
+      "sha256": "25d4f56752cfa92c843aafc7f78bec1c6df2a97c1b8ba22ec7de4350abd71e4a",
+      "size": 33076,
+      "source": "AFC2Control.py"
+    },
+    {
+      "path": "AFC2Diagnostics.py",
+      "sha256": "1e41506cd3a49551a193ca81078361d1169b36fe6c4206ed4f4a297859a3c82b",
+      "size": 8567,
+      "source": "AFC2Diagnostics.py"
+    },
+    {
+      "path": "AFC2Logs.py",
+      "sha256": "91a487766335c8661558bd0cf5d6a62bb7c54fe1643dc7bd1fdb2663597394a7",
+      "size": 14333,
+      "source": "AFC2Logs.py"
+    },
+    {
+      "path": "AFC2Mission.py",
+      "sha256": "750de66ead9b01f82b68457f2a3cf7625d9f3e7111fe804d6b0194239b183280",
+      "size": 7540,
+      "source": "AFC2Mission.py"
+    },
+    {
+      "path": "AFC2NativeUI.py",
+      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
+      "size": 41808,
+      "source": "AFC2NativeUI.py"
+    },
+    {
+      "path": "AFC2OSD.py",
+      "sha256": "680ef9867aa823ad1a9d9485db22d863cc8ae662398efce7756449c4e44e47f2",
+      "size": 17409,
+      "source": "AFC2OSD.py"
+    },
+    {
+      "path": "AFC2Observation.py",
+      "sha256": "117e0c34115eeb0f2a91f521b4dbdf66c55d1069a81434dd4b9a91317e48a1dd",
+      "size": 11801,
+      "source": "AFC2Observation.py"
+    },
+    {
+      "path": "AFC2Packages.py",
+      "sha256": "c7cc91299fcdee79fee840bfea34d63ab04f77643c1aec5fc0d9a94d203c349f",
+      "size": 6393,
+      "source": "AFC2Packages.py"
+    },
+    {
+      "path": "AFC2Portable.py",
+      "sha256": "0c9c312d1659f09c6af949dc6e4556aeba76165913a96494fd7de35dc36c0c0d",
+      "size": 9942,
+      "source": "AFC2Portable.py"
+    },
+    {
+      "path": "AFC2RecoveryPolicy.py",
+      "sha256": "b91474ae8933f7e8f673ab7a9017a72fb01db97612da19035b9124021289af24",
+      "size": 5460,
+      "source": "AFC2RecoveryPolicy.py"
+    },
+    {
+      "path": "AFC2Registry.py",
+      "sha256": "7c4ae2dc86579426905ff8e2083d7abe0ebb5915bbbfcf68473d185b9e5e5731",
+      "size": 9515,
+      "source": "AFC2Registry.py"
+    },
+    {
+      "path": "AFC2SRS.py",
+      "sha256": "00e99446061e4dde3cbb8ada951a9083ed5382dda1e9ba667f502de677fc8c8f",
+      "size": 18319,
+      "source": "AFC2SRS.py"
+    },
+    {
+      "path": "AFC2SetupPrepare.py",
+      "sha256": "c4d99279e13a58b5810121a47669c2e8340f7d9d025a367817968d7eda092c9c",
+      "size": 1421,
+      "source": "AFC2SetupPrepare.py"
+    },
+    {
+      "path": "AFC2Standby.py",
+      "sha256": "caf240c975b241d038dc58b4a96e35e31a9c84c55f24d2ee769dff0e980c5311",
+      "size": 6345,
+      "source": "AFC2Standby.py"
+    },
+    {
+      "path": "AFC2SubMode.py",
+      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
+      "size": 5764,
+      "source": "AFC2SubMode.py"
+    },
+    {
+      "path": "AFC2Survey.py",
+      "sha256": "e872b0e243ab4bbd015a3870ef18b338fd498d46473b91ec274af2296c713b4b",
+      "size": 16110,
+      "source": "AFC2Survey.py"
+    },
+    {
+      "path": "AFC2SurveyCoordinator.py",
+      "sha256": "52c4fdfe806dd39c3da85c468a6bd832016f9ae1ed75ecdbd3f3d16f614b34b4",
+      "size": 53639,
+      "source": "AFC2SurveyCoordinator.py"
+    },
+    {
+      "path": "AFC2SurveyDeadline.py",
+      "sha256": "16e46760345f433b9159247d3895bbaaf61196fd634e283cec01c146765e55bb",
+      "size": 1290,
+      "source": "AFC2SurveyDeadline.py"
+    },
+    {
+      "path": "AFC2SurveyFlight.py",
+      "sha256": "c37c6567e251093ba5d2bcd62dcb413ab42cac574ac91646c9b17675980a85ff",
+      "size": 29224,
+      "source": "AFC2SurveyFlight.py"
+    },
+    {
+      "path": "AFC2SurveyGate.py",
+      "sha256": "7cd76b8a96304ef258ad11441246a6169e5e5342364b5abf7da8e85c0f7ae888",
+      "size": 8691,
+      "source": "AFC2SurveyGate.py"
+    },
+    {
+      "path": "AFC2SurveyPanel.py",
+      "sha256": "a4399fade0f98b332e40294ab395e50eb8856ab44082e72d189f8276037655cf",
+      "size": 15025,
+      "source": "AFC2SurveyPanel.py"
+    },
+    {
+      "path": "AFC2SurveyStats.py",
+      "sha256": "e85b4bc38952a17f1cbdfbcd725a11807b788a14c46bbb445b53de85af55afea",
+      "size": 12178,
+      "source": "AFC2SurveyStats.py"
+    },
+    {
+      "path": "AFC2TimerView.py",
+      "sha256": "98883a0b0daaf1d5afb0862fcb1978a55a2b6621be07b9abfab60a06b3ed85f6",
+      "size": 23729,
+      "source": "AFC2TimerView.py"
+    },
+    {
+      "path": "AFC2UiBridge.py",
+      "sha256": "3ace2ef0903754a18fa82e9b8c6d7a5f3ceaf59b727c8ef4fdcb1b27786c7a65",
+      "size": 26718,
+      "source": "AFC2UiBridge.py"
+    },
+    {
+      "path": "AFC2Upgrade.py",
+      "sha256": "a2174415d423b9af21ee49bc25c6838695524143d655bfca696e2ea202b1013b",
+      "size": 36524,
+      "source": "AFC2Upgrade.py"
+    },
+    {
+      "path": "AFC2VSSRuntime.py",
+      "sha256": "6a276d3dc0e2532efa910ef08857c132c3507c71988b2a740abb362eca6dff36",
+      "size": 4868,
+      "source": "AFC2VSSRuntime.py"
+    },
+    {
+      "path": "AFC2Web.py",
+      "sha256": "af0e5cf1b6cc8cb886f1d2bb5df98ba47f892cd415457186235a88e77d2b6469",
+      "size": 33042,
+      "source": "AFC2Web.py"
+    },
+    {
+      "path": "AFCRollShadow.py",
+      "sha256": "53c4fce8e7c4154efc0c5896833c0c58026dfffc6ec03d57955871a266ce8141",
+      "size": 7515,
+      "source": "AFCRollShadow.py"
+    },
+    {
+      "path": "CargoParser.py",
+      "sha256": "fbccb48fc6d9bbbd685e52cb050445e5ccd94be87e3b4bad03cb10740de92ab9",
+      "size": 5103,
+      "source": "CargoParser.py"
+    },
+    {
+      "path": "EDAPAFC.py",
+      "sha256": "d410697d8347433d72507d086e213ca6f9a5b4663bc812b3cd8d3c3cdc11c8f8",
+      "size": 46360,
+      "source": "EDAPAFC.py"
+    },
+    {
+      "path": "EDAPAHC.py",
+      "sha256": "99fb08513f8e47c82a860293dc08b13f77951962e5ae695cc0949d0b6c8e2e07",
+      "size": 4164,
+      "source": "EDAPAHC.py"
+    },
+    {
+      "path": "EDAPAdaptiveVision.py",
+      "sha256": "8e147035840fb9af060a68dd625deac390c3162c3febd8188b053614a473ef74",
+      "size": 15555,
+      "source": "EDAPAdaptiveVision.py"
+    },
+    {
+      "path": "EDAPCalibration.py",
+      "sha256": "366a7234f75c09ffbde33fd42d9c9722684e5e4c698e8a2e3a1b8f1d98378a74",
+      "size": 28648,
+      "source": "EDAPCalibration.py"
+    },
+    {
+      "path": "EDAPCapture.py",
+      "sha256": "618fb382c96ae250e09d4bfff6b90e65d7fe05c436a26604a6231f9a0cd8d792",
+      "size": 21802,
+      "source": "EDAPCapture.py"
+    },
+    {
+      "path": "EDAPColonizeEditor.py",
+      "sha256": "ceee4a17db264036f41049642ccaf32070192cd18652f4902a659521b8e3cdd2",
+      "size": 19648,
+      "source": "EDAPColonizeEditor.py"
+    },
+    {
+      "path": "EDAPDeparturePhotos.py",
+      "sha256": "5640510aa089da075845395573d9216e0940503227aeb3c41e90013ae915f483",
+      "size": 10095,
+      "source": "EDAPDeparturePhotos.py"
+    },
+    {
+      "path": "EDAPDiagnosticFiles.py",
+      "sha256": "3f2a9f96b5afc45a3df3b8bd55dd4d6faf254560798f619386f31314dfba475b",
+      "size": 6132,
+      "source": "EDAPDiagnosticFiles.py"
+    },
+    {
+      "path": "EDAPEarlyFSD.py",
+      "sha256": "7091e8a3ebe077fa5ec87880dd6fe368d499f513bfe1fa8066b67c188eb3c805",
+      "size": 92332,
+      "source": "EDAPEarlyFSD.py"
+    },
+    {
+      "path": "EDAPFaultTest.py",
+      "sha256": "89cb51e212acd5512364087285ddcb59b6d153b023a6680d259329929495edb2",
+      "size": 2595,
+      "source": "EDAPFaultTest.py"
+    },
+    {
+      "path": "EDAPFlightDisplay.py",
+      "sha256": "b6314d3d1225eadea39b264fb6c7af2bd1b5a642b3141e3b257dd870d9c11d63",
+      "size": 3347,
+      "source": "EDAPFlightDisplay.py"
+    },
+    {
+      "path": "EDAPFlightStats.py",
+      "sha256": "23419be358acfa6bbfae0cf4baafeabd53548366c9685d3245067d66fb48375d",
+      "size": 5937,
+      "source": "EDAPFlightStats.py"
+    },
+    {
+      "path": "EDAPHealth.py",
+      "sha256": "e4aee37f6b218e65fef730b905c83c1dac508617aeb48e437b06728ff5dd045b",
+      "size": 9176,
+      "source": "EDAPHealth.py"
+    },
+    {
+      "path": "EDAPInitialCalibration.py",
+      "sha256": "cb2c14b821a831d2c1d00a73c8a2cd67d96f987baebb56fed4ca31ffe948cebf",
+      "size": 22606,
+      "source": "EDAPInitialCalibration.py"
+    },
+    {
+      "path": "EDAPInstallManifest.py",
+      "sha256": "eb4b9935798899c4d7a2bf9a187cbbb3c4bdcff4059722d03c9e75cf7a4b81d1",
+      "size": 3999,
+      "source": "EDAPInstallManifest.py"
+    },
+    {
+      "path": "EDAPLearningTab.py",
+      "sha256": "5a7f8a79ca844267f614c8b1c892440a592a316e49c50f3fb83b5cc679733060",
+      "size": 7434,
+      "source": "EDAPLearningTab.py"
+    },
+    {
+      "path": "EDAPLighthouse.py",
+      "sha256": "fd17c24b5e49d99160b63fd89c353be038ca960752d12a6825cf9c6802b7643e",
+      "size": 37447,
+      "source": "EDAPLighthouse.py"
+    },
+    {
+      "path": "EDAPLighthouseGuided.py",
+      "sha256": "795cef09bd63f308fe2af3d11f767391924f3978114e87246b747d8aa0c7a05a",
+      "size": 13698,
+      "source": "EDAPLighthouseGuided.py"
+    },
+    {
+      "path": "EDAPLighthouseMonitor.py",
+      "sha256": "ae84e340579a32dd1a9d591f4360ebef04cd58b380f0db34acf734d9cac223bf",
+      "size": 11569,
+      "source": "EDAPLighthouseMonitor.py"
+    },
+    {
+      "path": "EDAPLighthouseSearch.py",
+      "sha256": "81ac650e5a358cc1bdf6a5b86ed024486cf708b0a02feceaf67688aaf54d1136",
+      "size": 40570,
+      "source": "EDAPLighthouseSearch.py"
+    },
+    {
+      "path": "EDAPLiveVision.py",
+      "sha256": "ac5c60140e2f14b6dcf53009b363cfef9c3584206a3a0376cf09a0690b03e67b",
+      "size": 75335,
+      "source": "EDAPLiveVision.py"
+    },
+    {
+      "path": "EDAPLogs.py",
+      "sha256": "b4f9be912fdcaa06936f4d0daa233dcc301c8667275f7ea08f8dae8b29a2054d",
+      "size": 6990,
+      "source": "EDAPLogs.py"
+    },
+    {
+      "path": "EDAPMainViewport.py",
+      "sha256": "1cae3b1e2c341bcc4372c565ec21598cf9aadeed9a32b03bb778be2a10f8467f",
+      "size": 11725,
+      "source": "EDAPMainViewport.py"
+    },
+    {
+      "path": "EDAPOptics.py",
+      "sha256": "8778a2205aa09476d0dfbc4705dd50e5510586370566ebbf43d6a025f7cf1ef7",
+      "size": 6159,
+      "source": "EDAPOptics.py"
+    },
+    {
+      "path": "EDAPPerformance.py",
+      "sha256": "c8f4dab39f3952bfe1ded3f8f82d45a6a0a69116ed5a05b4b9b4467745804a2a",
+      "size": 12761,
+      "source": "EDAPPerformance.py"
+    },
+    {
+      "path": "EDAPProgramSettings.py",
+      "sha256": "e54f29543f1e94bec8ea36419697b3b7d54852c9f2ad8112695cf9102f5fed61",
+      "size": 26092,
+      "source": "EDAPProgramSettings.py"
+    },
+    {
+      "path": "EDAPRefuel.py",
+      "sha256": "045f853d7c72fe31be989a4b9bcb29797d90038e8db58c781ebebc3b2f7b0abb",
+      "size": 1880,
+      "source": "EDAPRefuel.py"
+    },
+    {
+      "path": "EDAPRemote.py",
+      "sha256": "ef50163ccb3c2fb1b2b901ae69cba0e4719a4e64b363801edd2210c2966205e3",
+      "size": 36831,
+      "source": "EDAPRemote.py"
+    },
+    {
+      "path": "EDAPRestart.py",
+      "sha256": "0136756dbefbb1a38db6642e1df01d45fdd694c91ff1b99776c4aa841dccedd8",
+      "size": 865,
+      "source": "EDAPRestart.py"
+    },
+    {
+      "path": "EDAPShortcut.py",
+      "sha256": "97329866b3f74a266538ab4648a81126ab81fed88c030552ec00819a198b85e6",
+      "size": 1209,
+      "source": "EDAPShortcut.py"
+    },
+    {
+      "path": "EDAPStarRecovery.py",
+      "sha256": "6cfc6dc0c322aae8a9d73c94360ecaa8efc7be98929a8509f89874825fb74fe0",
+      "size": 1818,
+      "source": "EDAPStarRecovery.py"
+    },
+    {
+      "path": "EDAPStarReference.py",
+      "sha256": "e5bc2e6660ac262b82035ad2f20ed37eff802ed471f44f77caf1455883775777",
+      "size": 10788,
+      "source": "EDAPStarReference.py"
+    },
+    {
+      "path": "EDAPTray.py",
+      "sha256": "d3c41e437f05fc3a4da96a5e455c7a1cf0c2bbd5e1cb05aba9d2b32e4649d3ed",
+      "size": 6273,
+      "source": "EDAPTray.py"
+    },
+    {
+      "path": "EDAPUpdater.py",
+      "sha256": "cb5dee8d8639f2bfae29fbd673b8f5b69f40a932498c66028a41d18bcc5ebf10",
+      "size": 20142,
+      "source": "EDAPUpdater.py"
+    },
+    {
+      "path": "EDAPVersion.py",
+      "sha256": "9f868c2574931333fd46698a55524e887d06d09c444d3c2ad4f0f637d7fbd518",
+      "size": 424,
+      "source": "EDAPVersion.py"
+    },
+    {
+      "path": "EDAPVisionLab.py",
+      "sha256": "3908249b5e6d4d56da92c5e64f1983c08bf7f50a39f8a07e763b6d3bf7c7ccce",
+      "size": 18009,
+      "source": "EDAPVisionLab.py"
+    },
+    {
+      "path": "EDAPWaypointEditor.py",
+      "sha256": "4d9eb4409e9386204806e2d14bf76575c7cd0bd132b1b13982d06d168decfa29",
+      "size": 60246,
+      "source": "EDAPWaypointEditor.py"
+    },
+    {
+      "path": "EDAPWebAdvanced.py",
+      "sha256": "471759104115b7df55833b9b72419ad283e67fb3b3555e00aed2f5f59cc4b460",
+      "size": 7736,
+      "source": "EDAPWebAdvanced.py"
+    },
+    {
+      "path": "EDAPWebDesktop.py",
+      "sha256": "e3e922017a6f0ebfd0fbee4240f0d9ab6ff5d64724c816256dd6c55e60485e8f",
+      "size": 35113,
+      "source": "EDAPWebDesktop.py"
+    },
+    {
+      "path": "EDAPWebMirror.py",
+      "sha256": "6060578f4a226e27e9fea5204dc1819bab1bdde414cfaac4452f45402409ee6c",
+      "size": 35328,
+      "source": "EDAPWebMirror.py"
+    },
+    {
+      "path": "EDAPWebUI.py",
+      "sha256": "70fa350023d023927b78c9d9a1f9940cd04c1f4dbc9f3d7122b5a36c7eb6b0e8",
+      "size": 9080,
+      "source": "EDAPWebUI.py"
+    },
+    {
+      "path": "EDAP_EDMesg_Client.py",
+      "sha256": "627ef6ed948a8ac10bf0c7da4d4d3c389bf78ebf8b270ca8aceb7a0f00cefa4f",
+      "size": 2573,
+      "source": "EDAP_EDMesg_Client.py"
+    },
+    {
+      "path": "EDAP_EDMesg_Interface.py",
+      "sha256": "6993049b7fc1a3a84da0724e1de5957bc09dd73444c7e702d1f1478128ba9d35",
+      "size": 1873,
+      "source": "EDAP_EDMesg_Interface.py"
+    },
+    {
+      "path": "EDAP_EDMesg_Server.py",
+      "sha256": "79f98852b71076b7163c2345c5aead11d5e08f4f20cbb3f9c4829fbc671beb17",
+      "size": 7389,
+      "source": "EDAP_EDMesg_Server.py"
+    },
+    {
+      "path": "EDAP_data.py",
+      "sha256": "fca852e39765970443311955beb7b28746fa00025d6bd9370002de71021ad516",
+      "size": 26785,
+      "source": "EDAP_data.py"
+    },
+    {
+      "path": "EDFSS.py",
+      "sha256": "412cf4c68b06748a330a0cc02f2b7987ad4620ff9e6c2aa86a3a02c9905aa739",
+      "size": 1197,
+      "source": "EDFSS.py"
+    },
+    {
+      "path": "EDGalaxyMap.py",
+      "sha256": "b058396fc6764000375997133f16a790c90d92e767595570c66bef810c66e564",
+      "size": 10479,
+      "source": "EDGalaxyMap.py"
+    },
+    {
+      "path": "EDGraphicsSettings.py",
+      "sha256": "c1a0d2d26996eaefbc78e792b60c754084e374d6f92360a06115fab6c2668a5d",
+      "size": 4018,
+      "source": "EDGraphicsSettings.py"
+    },
+    {
+      "path": "EDInternalStatusPanel.py",
+      "sha256": "27c05b1b99dfa629fc2fed622492e85fb8f34a8cc55e94ea807d7d3fd2cb8045",
+      "size": 15297,
+      "source": "EDInternalStatusPanel.py"
+    },
+    {
+      "path": "EDJournal.py",
+      "sha256": "f513ee8f3a8ab30aa8dae8c7b3a5085760484a1415f6af8495ad258ba82aa5aa",
+      "size": 37690,
+      "source": "EDJournal.py"
+    },
+    {
+      "path": "EDKeys.py",
+      "sha256": "8d803af1e191b3358399bb336e4dd3813fba44dbe267a531fa8ffe055b2e1ddb",
+      "size": 18977,
+      "source": "EDKeys.py"
+    },
+    {
+      "path": "EDMesg/EDMesgBase.py",
+      "sha256": "ac5e15ef1b534816c73a84ab431a5b16fa86e9c011082ed8c1796e0d0062fc92",
+      "size": 293,
+      "source": "EDMesg/EDMesgBase.py"
+    },
+    {
+      "path": "EDMesg/EDMesgClient.py",
+      "sha256": "d2820a3ae9f27d973044326c21060ec3ae3321892e7a8f4ae2f095d988230444",
+      "size": 3234,
+      "source": "EDMesg/EDMesgClient.py"
+    },
+    {
+      "path": "EDMesg/EDMesgProvider.py",
+      "sha256": "3f20ffb445e0e0f2d60ecc7af4bc4f6e92ad4d1810af83681ad64f40625a67d1",
+      "size": 4362,
+      "source": "EDMesg/EDMesgProvider.py"
+    },
+    {
+      "path": "EDMesg/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "source": "EDMesg/__init__.py"
+    },
+    {
+      "path": "EDNavigationPanel.py",
+      "sha256": "3d24c15737455eccbce9e3bbb9b3b2421f857cd9ade7980b385b5922d914f996",
+      "size": 23437,
+      "source": "EDNavigationPanel.py"
+    },
+    {
+      "path": "EDPlayerSettings.py",
+      "sha256": "cdc47d75569589b0fb4ce7e0b604e161947a881f6874cc7f135931a59d419b55",
+      "size": 4644,
+      "source": "EDPlayerSettings.py"
+    },
+    {
+      "path": "EDShipControl.py",
+      "sha256": "0111d5ce530b4dfd87f4b18fb957f140041012dcf6de5ce8bdd48a26eea85a58",
+      "size": 30657,
+      "source": "EDShipControl.py"
+    },
+    {
+      "path": "EDStationServicesInShip.py",
+      "sha256": "fcf25028819ced9f194ce194b99e9c1a4418e9beeb657e1896fe706982bf367e",
+      "size": 20694,
+      "source": "EDStationServicesInShip.py"
+    },
+    {
+      "path": "EDSystemMap.py",
+      "sha256": "d0ca650f12141666a2e4e2ec59adc56b76d3b5f97e191dfc7222b935baf842ad",
+      "size": 5397,
+      "source": "EDSystemMap.py"
+    },
+    {
+      "path": "EDWayPoint.py",
+      "sha256": "3c1c6f96fd89d11758624f150330625a5e72f1d60295710d24ff002b6ad2405a",
+      "size": 35271,
+      "source": "EDWayPoint.py"
+    },
+    {
+      "path": "ED_AP.py",
+      "sha256": "5278fccc0fa5d9db13281ae14a2fe06467c52d81679acf80b531a6488c808993",
+      "size": 201987,
+      "source": "ED_AP.py"
+    },
+    {
+      "path": "EDafk_combat.py",
+      "sha256": "8059f30ad176cacbcf12462a5e0bfcea60164b2e94e7e7e4b82f8dc7e0a52795",
+      "size": 6299,
+      "source": "EDafk_combat.py"
+    },
+    {
+      "path": "EDlogger.py",
+      "sha256": "09eda6e676dc953c91c2004f41d857b2bc68e8d132a9f0b68ad4ec860bd681f3",
+      "size": 1245,
+      "source": "EDlogger.py"
+    },
+    {
+      "path": "FleetCarrierMonitorDataParser.py",
+      "sha256": "025f4ff69166b236c56d3278a0be8b523e212263349dd7e357ab993217801593",
+      "size": 6684,
+      "source": "FleetCarrierMonitorDataParser.py"
+    },
+    {
+      "path": "Image_Templates.py",
+      "sha256": "4d97cb5287412d8208940c9b93f03722fb870ff536b53ac440b3326553cd0c86",
+      "size": 3088,
+      "source": "Image_Templates.py"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "870cac8b2f1adc644f113d37518056f22ac73c61a0decaac0d52523c5a0a8085",
+      "size": 1062,
+      "source": "LICENSE"
+    },
+    {
+      "path": "MachineLearning.py",
+      "sha256": "97cac7efe0c429b148d3639ffc89cc3cbeb9abf7c12157ca397ec5cdbaf096b8",
+      "size": 2678,
+      "source": "MachineLearning.py"
+    },
+    {
+      "path": "MarketParser.py",
+      "sha256": "0a559f7852fc9ab67b18b34c74dc909e5c28f1c373b87a5f38ddc1312fdf3a28",
+      "size": 10420,
+      "source": "MarketParser.py"
+    },
+    {
+      "path": "MousePt.py",
+      "sha256": "160736a4a04f5f472f993548bdba775484d63ac8be7c1bdd9a74235ecbbedf19",
+      "size": 2115,
+      "source": "MousePt.py"
+    },
+    {
+      "path": "NavRouteParser.py",
+      "sha256": "fd8108fc82e6134456ffb7558d4e2ce73ceacfa0acbcb19f3762dcb5d934094e",
+      "size": 4907,
+      "source": "NavRouteParser.py"
+    },
+    {
+      "path": "OCR.py",
+      "sha256": "a1b33e9f499afa697880a5723c81d4173d082eb2c9bb32c195abaa1c39364ba4",
+      "size": 25738,
+      "source": "OCR.py"
+    },
+    {
+      "path": "OriginalRecoveryNavigation.py",
+      "sha256": "6f9c31d5ebc148fb881484c71853d7fe152362ec2e94395ced35230d5f24e1be",
+      "size": 18175,
+      "source": "modules/star-recovery/OriginalRecoveryNavigation.py"
+    },
+    {
+      "path": "Overlay.py",
+      "sha256": "0773fa9bd2d8cb5359aa0668de67e5b35aceaf73e483de7561bc4e88b4fe497a",
+      "size": 23648,
+      "source": "Overlay.py"
+    },
+    {
+      "path": "RPYLineEditor.py",
+      "sha256": "f1ff893b48a2441a7ff5fe8cf1f4a741c2ccb8c0f47ef444aef380709a0da484",
+      "size": 12123,
+      "source": "RPYLineEditor.py"
+    },
+    {
+      "path": "Robigo.py",
+      "sha256": "133a2fc329136a0b5ea66b530c6baaa87d8456c0cbc35fb702c03da5756e7c52",
+      "size": 19161,
+      "source": "Robigo.py"
+    },
+    {
+      "path": "Screen.py",
+      "sha256": "179a12b83122ac65799a12a1b73b63d06a63e4ad37ec644e663c3fc3aeefb997",
+      "size": 16590,
+      "source": "Screen.py"
+    },
+    {
+      "path": "Screen_Regions.py",
+      "sha256": "e7b7c55f05edc157aaee11e7df688c14b42c63976cd32794bad21230fbd7c43c",
+      "size": 35006,
+      "source": "Screen_Regions.py"
+    },
+    {
+      "path": "StarRecoveryCapture.py",
+      "sha256": "2d5894e3b45773efaf3d0890b7fff8b27fa0de7929da6636667109d2a6db2b6e",
+      "size": 16925,
+      "source": "modules/star-recovery/StarRecoveryCapture.py"
+    },
+    {
+      "path": "StarRecoveryCore.py",
+      "sha256": "bd7026a96a0e4aa70a2dcd8706ff9b9be3325c7b7172cfdaffd3465fdd0b3a94",
+      "size": 16480,
+      "source": "modules/star-recovery/StarRecoveryCore.py"
+    },
+    {
+      "path": "StarRecoveryDpi.py",
+      "sha256": "0dabed624a43a2ed45bc83c659310348b9741441852fc35662f66d0baa2a1619",
+      "size": 4013,
+      "source": "modules/star-recovery/StarRecoveryDpi.py"
+    },
+    {
+      "path": "StarRecoveryLearning.py",
+      "sha256": "c4910dac2812756efaa2ddf767f073b42284bb2214de108cbe163a8bb2519e93",
+      "size": 3866,
+      "source": "modules/star-recovery/StarRecoveryLearning.py"
+    },
+    {
+      "path": "StarRecoveryModule.py",
+      "sha256": "af1ffad889237ced8741262306690b4340449684237830fc3025b3ef4d8052e3",
+      "size": 66319,
+      "source": "modules/star-recovery/StarRecoveryModule.py"
+    },
+    {
+      "path": "StarRecoveryPerformance.py",
+      "sha256": "0ccc4a3efe05d6f82c195119fbb6ce1ba260f7228e459b569c15d7ba0a0755a4",
+      "size": 5688,
+      "source": "modules/star-recovery/StarRecoveryPerformance.py"
+    },
+    {
+      "path": "StarRecoveryRetention.py",
+      "sha256": "c8536ef7b1248292bf69d2f8198038a5870a9853e40a2f6bbebfe37c6230a24a",
+      "size": 9248,
+      "source": "modules/star-recovery/StarRecoveryRetention.py"
+    },
+    {
+      "path": "StarRecoveryVision.py",
+      "sha256": "96bae04f6a18bf039a97f1bf5d0fe0718533cfaade6509c048932abccbda74b0",
+      "size": 4675,
+      "source": "modules/star-recovery/StarRecoveryVision.py"
+    },
+    {
+      "path": "StatusParser.py",
+      "sha256": "8b777ab9bb6fddff29bbfa55b802ac60ccb2224d2dffb8d15c6d456f2c948557",
+      "size": 20449,
+      "source": "StatusParser.py"
+    },
+    {
+      "path": "TCE_Integration.py",
+      "sha256": "d8425546557f31fdf2124de98db6cf09065ffa34962a090719f27b2404a0043b",
+      "size": 10525,
+      "source": "TCE_Integration.py"
+    },
+    {
+      "path": "Voice.py",
+      "sha256": "d882bed7fd12009bd4e363503232cc38de566db3db8df9eb58feab5cb2a731eb",
+      "size": 2351,
+      "source": "Voice.py"
+    },
+    {
+      "path": "WindowsKnownPaths.py",
+      "sha256": "03d102179c081774234f200beb086223bb928e89f14301265a21584c14bcabee",
+      "size": 9582,
+      "source": "WindowsKnownPaths.py"
+    },
+    {
+      "path": "Yolo/compass-model/weights/best.onnx",
+      "sha256": "e248eefa0fdd0596ca146840f9d0d9e7a161f5a7e09076d5594690bc35a3e98a",
+      "size": 10605728,
+      "source": "Yolo/compass-model/weights/best.onnx"
+    },
+    {
+      "path": "Yolo/compass-model/weights/best.pt",
+      "sha256": "c94faf8d656e9cb4eff166f84ea866c07efab26cd4a2cba0794b10206d7e8a12",
+      "size": 5474010,
+      "source": "Yolo/compass-model/weights/best.pt"
+    },
+    {
+      "path": "Yolo/target-model/weights/best.onnx",
+      "sha256": "0e2e29338bce848dd8f2b1fc41b5b56ffb0c05944a7167bca6768bc56d948433",
+      "size": 10605722,
+      "source": "Yolo/target-model/weights/best.onnx"
+    },
+    {
+      "path": "Yolo/target-model/weights/best.pt",
+      "sha256": "790ac8e6e4d78ec027b42fedc92b708ffb965cde30bd1145fb7b628d28a2e6a4",
+      "size": 5476634,
+      "source": "Yolo/target-model/weights/best.pt"
+    },
+    {
+      "path": "directinput.py",
+      "sha256": "aab914a8cc1ca39a6cf94ea7e9a4e3ad80c08db6329f5d67dc9c3f189bb8a8d5",
+      "size": 6947,
+      "source": "directinput.py"
+    },
+    {
+      "path": "docs/AFC-module.json",
+      "sha256": "5e1676a3620a02ca48c068a2ccb621d5c6540cd8199b00c8c0f67a318d35a8a9",
+      "size": 362,
+      "source": "modules/star-recovery/docs/AFC-module.json"
+    },
+    {
+      "path": "docs/AFC-settings-schema.json",
+      "sha256": "79d69d968e3a629964b1127ba87dd1427548c38508cdaf98e6c523a816010490",
+      "size": 73,
+      "source": "modules/star-recovery/docs/AFC-settings-schema.json"
+    },
+    {
+      "path": "docs/AFC2-release.json",
+      "sha256": "9e2455a2ad716492591dea071a8c60b3df6da6fbe89e5698778a720bc2a39b8a",
+      "size": 557,
+      "source": "modules/star-recovery/docs/AFC2-release.json"
+    },
+    {
+      "path": "docs/PREVIEW-PROVENANCE.json",
+      "sha256": "940e7a140c27ee7b5233fb16e79b6c50c10111efdab9afc2116f9e278b6c3ead",
+      "size": 100069,
+      "source": "modules/star-recovery/docs/PREVIEW-PROVENANCE.json"
+    },
+    {
+      "path": "docs/SRS-ORIGINALS.txt",
+      "sha256": "d9477c68af700066edcafef8250e768daf706a045d66921ab89a58b46a47a11f",
+      "size": 16226,
+      "source": "modules/star-recovery/docs/SRS-ORIGINALS.txt"
+    },
+    {
+      "path": "docs/SRS.md",
+      "sha256": "d5b31e974228df70ce49ce5a275aff841f7ad3b2db23e54988102d4f48064802",
+      "size": 971,
+      "source": "modules/star-recovery/docs/SRS.md"
+    },
+    {
+      "path": "locales/de.json",
+      "sha256": "df03129953565f543a1f816b3168c11f8b0d1bc848022cd72b5d0d831b149afe",
+      "size": 435,
+      "source": "locales/de.json"
+    },
+    {
+      "path": "locales/en.json",
+      "sha256": "113867a474faf193c31e031fc3d93654c2516837a3923af7868e1db171bfbb93",
+      "size": 540,
+      "source": "locales/en.json"
+    },
+    {
+      "path": "locales/es.json",
+      "sha256": "df03129953565f543a1f816b3168c11f8b0d1bc848022cd72b5d0d831b149afe",
+      "size": 435,
+      "source": "locales/es.json"
+    },
+    {
+      "path": "locales/fr.json",
+      "sha256": "df03129953565f543a1f816b3168c11f8b0d1bc848022cd72b5d0d831b149afe",
+      "size": 435,
+      "source": "locales/fr.json"
+    },
+    {
+      "path": "locales/ru.json",
+      "sha256": "6b8a672a0f759cd35c5f3f3fcd77397f4fcc8a62f7baf6aa48dca454aeef8bfd",
+      "size": 659,
+      "source": "locales/ru.json"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "d9bc78105601a1f147f251a4918e940fcf9480db85399002f3a506c55de1f047",
+      "size": 4482,
+      "source": "requirements.txt"
+    },
+    {
+      "path": "screen/Calibration.png",
+      "sha256": "8eb7ae6648704614465a0d402dd50d25bcc21a04f2dbec6c5f8430f17fd6f053",
+      "size": 61198,
+      "source": "screen/Calibration.png"
+    },
+    {
+      "path": "screen/CalibrationCodex.png",
+      "sha256": "eee383c74462910d2758e770517116a4153890ca94cd3e8a76581208eaa2fa19",
+      "size": 219619,
+      "source": "screen/CalibrationCodex.png"
+    },
+    {
+      "path": "screen/CalibrationCompassAndTarget.png",
+      "sha256": "073b3f9ebfe6ce125a3cbcfc8c986b8b1ef860a54070842c4332b98887af7527",
+      "size": 5221,
+      "source": "screen/CalibrationCompassAndTarget.png"
+    },
+    {
+      "path": "screen/CalibrationGalaxyMap.png",
+      "sha256": "e4fc5e94beddd32ac2c145767e29b0dc04f5aec19e6f4390d0e95f1143e18903",
+      "size": 887023,
+      "source": "screen/CalibrationGalaxyMap.png"
+    },
+    {
+      "path": "screen/CalibrationNavPanel1.png",
+      "sha256": "64aef3d67daf6e6132ae22ca1bbdc82b2ed0c24cdacfb6bd2e5e45aef8967412",
+      "size": 389018,
+      "source": "screen/CalibrationNavPanel1.png"
+    },
+    {
+      "path": "screen/CalibrationNavPanel2.png",
+      "sha256": "7c78b1e2a247607bd8d3866c9927d3d688315f1023f6fc0351cad5db0e268524",
+      "size": 490312,
+      "source": "screen/CalibrationNavPanel2.png"
+    },
+    {
+      "path": "screen/CalibrationRegionCalibration.png",
+      "sha256": "53f41c764fdf20458fc951181e55749456dffc12037328b6c4616aa554c46d22",
+      "size": 36421,
+      "source": "screen/CalibrationRegionCalibration.png"
+    },
+    {
+      "path": "screen/CalibrationStationServices.png",
+      "sha256": "a3a3077d9415a47ef7b3744294431dcbf4d8beb92a8575837e3ddd807646ca9c",
+      "size": 152918,
+      "source": "screen/CalibrationStationServices.png"
+    },
+    {
+      "path": "screen/CalibrationStsPanel1.png",
+      "sha256": "19022d633860d32454455055aa8571f4c886f78025bea39e3ceef486a9955cef",
+      "size": 511888,
+      "source": "screen/CalibrationStsPanel1.png"
+    },
+    {
+      "path": "screen/CalibrationStsPanel2.png",
+      "sha256": "2e21b44d6ea78c3593381d1c0a6fa26fa24294e4731322dc08701234e407f98c",
+      "size": 394735,
+      "source": "screen/CalibrationStsPanel2.png"
+    },
+    {
+      "path": "screen/CalibrationSystemMap.png",
+      "sha256": "1510cbcef362c7167232f92dd3f10959b27e7cea84668158cb93139acf8f7d99",
+      "size": 122439,
+      "source": "screen/CalibrationSystemMap.png"
+    },
+    {
+      "path": "screen/ColonizationEditor.png",
+      "sha256": "685a0ce40b86237ae5ae48123f416c3c7e24b58a15e471f3988caac4a617b4ce",
+      "size": 37764,
+      "source": "screen/ColonizationEditor.png"
+    },
+    {
+      "path": "screen/ColonizationEditorCommoditiesList.png",
+      "sha256": "973fce035c6a0b83452d8c0fce19419c43a1915599273c0a9bb96a3d39334311",
+      "size": 16534,
+      "source": "screen/ColonizationEditorCommoditiesList.png"
+    },
+    {
+      "path": "screen/ColonizationEditorConstructionsList.png",
+      "sha256": "648846e733078b2a9d5c00db662086022a79aa93580f3c50f1595f4f486865b3",
+      "size": 9967,
+      "source": "screen/ColonizationEditorConstructionsList.png"
+    },
+    {
+      "path": "screen/DebugTest.png",
+      "sha256": "56a94446a57a0fd07064d6957bc698ffe36fa6c633d7ba548c7e164c9b295382",
+      "size": 53091,
+      "source": "screen/DebugTest.png"
+    },
+    {
+      "path": "screen/EDAPGui-calibrate.png",
+      "sha256": "45cf275e90810abf2cba5c944bcbe5d6f1fa44efe594ae314bd35069baaacf29",
+      "size": 12836,
+      "source": "screen/EDAPGui-calibrate.png"
+    },
+    {
+      "path": "screen/InaraTradeRoute.png",
+      "sha256": "66dea4210e2555c57bde25001c53d0d8ed591c950e41e42c7bbfbb6cc13c5f98",
+      "size": 96750,
+      "source": "screen/InaraTradeRoute.png"
+    },
+    {
+      "path": "screen/Main.png",
+      "sha256": "7ed06c8ced7a20684468e0f8627fa33ea4467f815ba08411e38fca7dc885f1a5",
+      "size": 74975,
+      "source": "screen/Main.png"
+    },
+    {
+      "path": "screen/RPYTuning.png",
+      "sha256": "e25291f2b5bd5b946d9549f00052d77ad948b0f1e108dc4a2741a2fa16902191",
+      "size": 22847,
+      "source": "screen/RPYTuning.png"
+    },
+    {
+      "path": "screen/Settings.png",
+      "sha256": "18515485e4fde964d89e3e289687948792db9126ad2e4de6245552968936baad",
+      "size": 67493,
+      "source": "screen/Settings.png"
+    },
+    {
+      "path": "screen/TCE.png",
+      "sha256": "4e9577f3520eccab58aced5eef816bdc88255e2f128f6f5836c60b8d800951df",
+      "size": 45551,
+      "source": "screen/TCE.png"
+    },
+    {
+      "path": "screen/WaypointEditorShoppingList.png",
+      "sha256": "8371d2b60b6b9508e1f40b5bf5a291973680c2cdb32f08a95055a03dd1ff9299",
+      "size": 30877,
+      "source": "screen/WaypointEditorShoppingList.png"
+    },
+    {
+      "path": "screen/WaypointEditorShoppingList1.png",
+      "sha256": "b27fa9d460dc8c72a73033b2ea88c56deefd8f4270ae50a38075865b8eab158b",
+      "size": 3513,
+      "source": "screen/WaypointEditorShoppingList1.png"
+    },
+    {
+      "path": "screen/WaypointEditorShoppingList2.png",
+      "sha256": "d439a761cec5128f0aae1f4b3076c377307baeede6abc55bb58e1a6282526a99",
+      "size": 5631,
+      "source": "screen/WaypointEditorShoppingList2.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints.png",
+      "sha256": "6acdfb6fa4c8f8cd040357cb4ba92a231d68458c0eb44050f9a8d1b7f1d34277",
+      "size": 59868,
+      "source": "screen/WaypointEditorWaypoints.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints1.png",
+      "sha256": "6705b18d194ea7199f303b25665aa2befc7d0a793715d2e88c9c3b4bde1875c5",
+      "size": 14725,
+      "source": "screen/WaypointEditorWaypoints1.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints2.png",
+      "sha256": "8b818c0e6b59eb297e159a17ab0457e69f719a98149a78250e27df3bc18c7367",
+      "size": 5893,
+      "source": "screen/WaypointEditorWaypoints2.png"
+    },
+    {
+      "path": "screen/WaypointEditorWaypoints3.png",
+      "sha256": "8382aed2998f868e44b5a5d7ed6e250b7b443f5991b4ca7028855654e9156cbe",
+      "size": 6482,
+      "source": "screen/WaypointEditorWaypoints3.png"
+    },
+    {
+      "path": "screen/edap.ico",
+      "sha256": "9b20a4cb1d8a79b4b451eb736c1d51e3e1a50c2149cd61a7d672b7c2be9ef98d",
+      "size": 219752,
+      "source": "screen/edap.ico"
+    },
+    {
+      "path": "screen/screen-cap-calibrate.png",
+      "sha256": "46bd7aa62954e8e7d1948620240099858093244c77340009654d5cf16b5fe49b",
+      "size": 249773,
+      "source": "screen/screen-cap-calibrate.png"
+    },
+    {
+      "path": "screen/screen_cap_debug.png",
+      "sha256": "d6fc841cf6c7f81639b47bdfdf9c9134d26de8aa26c00408806a8e2d2f7666da",
+      "size": 50476,
+      "source": "screen/screen_cap_debug.png"
+    },
+    {
+      "path": "screen/screen_cap_main.png",
+      "sha256": "49ba8c03ea3bbc0b650c959e41aad2cce968f4bed7a7d1af6e886558b3321c40",
+      "size": 82936,
+      "source": "screen/screen_cap_main.png"
+    },
+    {
+      "path": "screen/screen_cap_settings.png",
+      "sha256": "543ecf3fa26276b6beb8620ec89987d10a9459a4abcd6bc5189cbe4825861e82",
+      "size": 62813,
+      "source": "screen/screen_cap_settings.png"
+    },
+    {
+      "path": "simple_localization/__init__.py",
+      "sha256": "b71263aab1c04cd36c77d16dbfe8d96e4d33ae8b139140129644ba8052d9b79f",
+      "size": 46,
+      "source": "simple_localization/__init__.py"
+    },
+    {
+      "path": "simple_localization/localization.py",
+      "sha256": "9a551b7128f2d23d9e376e3b665521d3e774a934986a1927dab672979ee03f9e",
+      "size": 3286,
+      "source": "simple_localization/localization.py"
+    },
+    {
+      "path": "sv_ttk/LICENSE.txt",
+      "sha256": "6fc0609def4962a47186fb314cdb6a11599e3f53ed3cbd07f0d9ef84e618bccd",
+      "size": 1079,
+      "source": "sv_ttk/LICENSE.txt"
+    },
+    {
+      "path": "sv_ttk/LICENSE_MODIFICATIONS.txt",
+      "sha256": "5cf5f975f5515e4674df9c0f94d3b667b97bb8f452437e759857978911946603",
+      "size": 1418,
+      "source": "sv_ttk/LICENSE_MODIFICATIONS.txt"
+    },
+    {
+      "path": "sv_ttk/__init__.py",
+      "sha256": "88eb18a4d95517755c64a26388db38478c1e941b4e9974d4533f33a712694e04",
+      "size": 2754,
+      "source": "sv_ttk/__init__.py"
+    },
+    {
+      "path": "sv_ttk/example.py",
+      "sha256": "8cad413310e4b855afe4decc033a631785e61425616a098223f153d309e60a63",
+      "size": 20697,
+      "source": "sv_ttk/example.py"
+    },
+    {
+      "path": "sv_ttk/sv.tcl",
+      "sha256": "f76d4c87581f7800f325929623793fbf422e4f264374391a3af5f5ba4dd2c12b",
+      "size": 5039,
+      "source": "sv_ttk/sv.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/dark.tcl",
+      "sha256": "81d6eb5fcc0afe5b1bd10adc2f538f03037f64fcd705ff40394cfae55a11a4bf",
+      "size": 16172,
+      "source": "sv_ttk/theme/dark.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/light.tcl",
+      "sha256": "35d99a61bd018486a1d1a2e546b0c9cda87da8c5391269453c1e0ea015e99e59",
+      "size": 16295,
+      "source": "sv_ttk/theme/light.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/sprites_dark.tcl",
+      "sha256": "5c9e1a15c1de2a6111cfffdcbe8e9c70ce32cbb74a85848ec61121add03ca0bf",
+      "size": 3046,
+      "source": "sv_ttk/theme/sprites_dark.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/sprites_light.tcl",
+      "sha256": "5c9e1a15c1de2a6111cfffdcbe8e9c70ce32cbb74a85848ec61121add03ca0bf",
+      "size": 3046,
+      "source": "sv_ttk/theme/sprites_light.tcl"
+    },
+    {
+      "path": "sv_ttk/theme/spritesheet_dark.png",
+      "sha256": "7b54668175faf7a50a3714fc512c437623c3e7fc5631b06c274d3d4b501209ef",
+      "size": 18065,
+      "source": "sv_ttk/theme/spritesheet_dark.png"
+    },
+    {
+      "path": "sv_ttk/theme/spritesheet_light.png",
+      "sha256": "4c63b03d099249177a1f53f6196ba2c3bbec0b34e892c4fcc963fd98fd8a3c07",
+      "size": 17156,
+      "source": "sv_ttk/theme/spritesheet_light.png"
+    },
+    {
+      "path": "templates/compass.png",
+      "sha256": "3bf9b0c1e06d825f6411d013d1147f5fd30c4fd4b9d587621d9f9999ab70d768",
+      "size": 8818,
+      "source": "templates/compass.png"
+    },
+    {
+      "path": "templates/completed-missions.png",
+      "sha256": "f5fb9b35a9d88e466c3b333f4f2d25d6cede7f2108c9cea3ab25d3fe29aff48a",
+      "size": 4275,
+      "source": "templates/completed-missions.png"
+    },
+    {
+      "path": "templates/dest-sirius-atmos-HL.png",
+      "sha256": "d22c7d0dab6091d3cc3b946eb42880d7a6853efdbe91aea4db843d9730f10867",
+      "size": 7383,
+      "source": "templates/dest-sirius-atmos-HL.png"
+    },
+    {
+      "path": "templates/destination.png",
+      "sha256": "952efbcac79a38622e18cd16bbcb7c948aec038804d0c718ddb13605dc7bfd41",
+      "size": 1283,
+      "source": "templates/destination.png"
+    },
+    {
+      "path": "templates/elw-sig-template.png",
+      "sha256": "90a79ed2cd27876bd078d4243c0c48978ba8aa8c02b5778e5df02afe33db1701",
+      "size": 160,
+      "source": "templates/elw-sig-template.png"
+    },
+    {
+      "path": "templates/elw-template.png",
+      "sha256": "564a4003c13da1b8f59ef64203b0177c32e72415498332da43d4de0da7a29581",
+      "size": 604,
+      "source": "templates/elw-template.png"
+    },
+    {
+      "path": "templates/interdicted.png",
+      "sha256": "17c94e44ce200cc58be1f21e110b561d58e1a74c4ce427548e51e8d190587dec",
+      "size": 3703,
+      "source": "templates/interdicted.png"
+    },
+    {
+      "path": "templates/navpoint-behind.png",
+      "sha256": "fd319080f2dfd856fe7d36528984d81e50ab6e9bc84ea00d77388d9256f35597",
+      "size": 714,
+      "source": "templates/navpoint-behind.png"
+    },
+    {
+      "path": "templates/navpoint.png",
+      "sha256": "303c97e552a3204f9b6d1040a2987e820577018bca6904a890ca431835198081",
+      "size": 556,
+      "source": "templates/navpoint.png"
+    },
+    {
+      "path": "templates/robigo-mines-selected.png",
+      "sha256": "f6012eed391ac37bd0f6929102693eef50788297bbfdcf1525120fdf59122752",
+      "size": 16431,
+      "source": "templates/robigo-mines-selected.png"
+    },
+    {
+      "path": "templates/sc-disengage.png",
+      "sha256": "8c77c1136a1194d3247ab1a4e6a052c454db45c35cadf2ff31f5dfd9ad0f04cb",
+      "size": 9815,
+      "source": "templates/sc-disengage.png"
+    },
+    {
+      "path": "templates/sc-overcharge.png",
+      "sha256": "6c7d99ff17a6f2b0ead7c2daec1011462b51f9da4454afbdf9c1b60d42e52c65",
+      "size": 9540,
+      "source": "templates/sc-overcharge.png"
+    },
+    {
+      "path": "templates/sirius-atmos-selected.png",
+      "sha256": "e93f350a31d0cb253e6cc09a3b2585659a342a80096a6b6752be4dc162b2a866",
+      "size": 15970,
+      "source": "templates/sirius-atmos-selected.png"
+    },
+    {
+      "path": "templates/target_occluded.png",
+      "sha256": "8bf5c1749edcbbfec6ef6b5f14b281af2df30187777e774b4d089a57e6b7b64a",
+      "size": 1522,
+      "source": "templates/target_occluded.png"
+    }
+  ],
+  "srs_version": "0.1.21",
+  "supervisor": "2.0.0-alpha.52",
+  "tag": "v2.0.0-alpha.52-preview.1",
+  "verification_helpers": [
+    {
+      "path": "test_afc51_flight.py",
+      "sha256": "c7e329a30124592e448d35f3ece1b4a82ae8d82a811277ba11cbcb98f09ce3ec",
+      "size": 6019,
+      "source": "test_afc51_flight.py"
+    },
+    {
+      "path": "test_afc52_flight.py",
+      "sha256": "2eab778702a8302b8ab48b71aa199c3a91ca4d5f860421037ec876faf5976a5b",
+      "size": 1817,
+      "source": "test_afc52_flight.py"
+    }
+  ]
+}

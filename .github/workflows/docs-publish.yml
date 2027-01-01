@@ -1,0 +1,118 @@
+name: Publish documentation only
+
+# Publishes an already prepared documentation tree. It never builds or installs AFC.
+# Explicit public identity keeps personal email addresses out of commit metadata.
+on:
+  workflow_dispatch:
+    inputs:
+      prepared_tree:
+        description: Prepared Git tree SHA containing reviewed documentation
+        required: true
+        type: string
+      expected_head:
+        description: Exact main commit reviewed before publication
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: afc-preview-documentation
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'styxstar/AFC-Preview' && github.actor == 'styxstar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Validate documentation-only changes and publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DOC_TREE: ${{ inputs.prepared_tree }}
+          DOC_BASE: ${{ inputs.expected_head }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import urllib.request
+
+          repo = "styxstar/AFC-Preview"
+          endpoint = os.environ["GITHUB_API_URL"].rstrip("/") + "/repos/" + repo
+          prepared = os.environ["DOC_TREE"]
+          expected = os.environ["DOC_BASE"]
+          for value in (prepared, expected):
+              if not re.fullmatch(r"[0-9a-f]{40}", value):
+                  raise SystemExit("A complete lowercase Git SHA is required.")
+          if expected != os.environ["GITHUB_SHA"]:
+              raise SystemExit("The workflow revision differs from the reviewed main commit.")
+
+          def api(method, path, body=None):
+              headers = {
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "X-GitHub-Api-Version": "2022-11-28",
+              }
+              data = None
+              if body is not None:
+                  headers["Content-Type"] = "application/json"
+                  data = json.dumps(body).encode("utf-8")
+              request = urllib.request.Request(endpoint + path, data=data, headers=headers, method=method)
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return json.load(response)
+
+          def head():
+              return api("GET", "/git/ref/heads/main")["object"]["sha"]
+
+          def entries(tree):
+              result = api("GET", "/git/trees/" + tree + "?recursive=1")
+              if result.get("truncated"):
+                  raise SystemExit("Refusing an incomplete tree listing.")
+              return {
+                  item["path"]: (item["mode"], item["type"], item["sha"])
+                  for item in result["tree"] if item["type"] != "tree"
+              }
+
+          if head() != expected:
+              raise SystemExit("Main changed after review; prepare a new documentation tree.")
+          current = api("GET", "/git/commits/" + expected)
+          before = entries(current["tree"]["sha"])
+          after = entries(prepared)
+          changed = sorted(path for path in before.keys() | after.keys() if before.get(path) != after.get(path))
+          if not changed:
+              raise SystemExit("There are no documentation changes to publish.")
+          for path in changed:
+              allowed = path in {"README.md", "packaging/RELEASE-NOTES.md"} or (
+                  path.startswith("docs/") and path.endswith((".md", ".mmd", ".dot", ".svg", ".pdf"))
+              )
+              if not allowed or path not in after or after[path][:2] != ("100644", "blob"):
+                  raise SystemExit("Refusing a non-documentation change or deletion: " + path)
+
+          identity = {"name": "styxstar", "email": "356724804+styxstar@users.noreply.github.com"}
+          commit = api("POST", "/git/commits", {
+              "message": "docs: clarify research tools and publish English-first illustrated guides",
+              "tree": prepared,
+              "parents": [expected],
+              "author": identity,
+              "committer": identity,
+          })
+          for role in ("author", "committer"):
+              if any(commit[role].get(key) != value for key, value in identity.items()):
+                  raise SystemExit("Unexpected commit identity; main was not changed.")
+          if head() != expected:
+              raise SystemExit("Main changed during preparation; main was not changed by this job.")
+          api("PATCH", "/git/refs/heads/main", {"sha": commit["sha"], "force": False})
+          if head() != commit["sha"]:
+              raise SystemExit("The final branch head could not be confirmed.")
+          print("Published documentation commit " + commit["sha"])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("## Documentation published\n\n")
+              summary.write(f"Updated {len(changed)} documentation files. Program files, tags and release assets were not changed.\n\n")
+              summary.write(f"[Review commit](https://github.com/{repo}/commit/{commit['sha']})\n\n")
+              summary.write("\n".join("- `" + path + "`" for path in changed) + "\n")
+          PY

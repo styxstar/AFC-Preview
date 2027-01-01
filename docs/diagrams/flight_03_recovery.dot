@@ -1,0 +1,47 @@
+// Presentation-only layout; the visible flight decisions and guards match the accepted baseline.
+digraph AFC_Flow {
+  graph [layout=neato, bgcolor="transparent", pad=0.15, margin=0, splines=polyline, overlap=true, fontname="DejaVu Sans", outputorder=edgesfirst];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=14, penwidth=1.25, margin="0.16,0.11"];
+  edge [fontname="DejaVu Sans", fontsize=12, fontcolor="#334155", color="#63768D", penwidth=1.15, arrowsize=0.75];
+  start [pos="4.5,7.45!", pin=true, label="Technischer Fehler", shape=box, fillcolor="#DDF1EC", color="#518D80", fontcolor="#164F45"];
+  choose [pos="4.5,6.25!", pin=true, label="Welcher Pfad\nist zulässig?", shape=diamond, fillcolor="#FFF5D9", color="#C5A65A", fontcolor="#654E1D"];
+  stop_none [pos="7.5,6.25!", pin=true, label="Route bleibt\nbeendet", shape=box, fillcolor="#FDECEC", color="#C77575", fontcolor="#713A3A"];
+  auto [pos="1.5,4.7!", pin=true, label="Auto Recovery\nCapture-Fehler /\nRecoveryTimeout", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  a [pos="1.5,3.15!", pin=true, label="Begrenzt neu starten\nKontext prüfen", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  resume_a [pos="1.5,1.65!", pin=true, label="FSD Route Assist\nfortsetzen", shape=box, fillcolor="#E4F4ED", color="#5B9B7D", fontcolor="#245840"];
+  stop_a [pos="1.5,0.2!", pin=true, label="Route bleibt\nbeendet", shape=box, fillcolor="#FDECEC", color="#C77575", fontcolor="#713A3A"];
+  route_a_top [pos="2.85,3.15!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  route_a_bottom [pos="2.85,0.2!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  arrival [pos="4.5,4.7!", pin=true, label="Arrival Recovery\nExakter Fehler,\nAnkunftskandidat", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  b [pos="4.5,3.15!", pin=true, label="Passiv warten\nAnkunft verifizieren", shape=box, fillcolor="#EAEFFD", color="#7B8FC6", fontcolor="#344F87"];
+  resume_b [pos="4.5,1.65!", pin=true, label="FSD Route Assist\nfortsetzen", shape=box, fillcolor="#E4F4ED", color="#5B9B7D", fontcolor="#245840"];
+  stop_b [pos="4.5,0.2!", pin=true, label="Route bleibt\nbeendet", shape=box, fillcolor="#FDECEC", color="#C77575", fontcolor="#713A3A"];
+  route_b_top [pos="5.85,3.15!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  route_b_bottom [pos="5.85,0.2!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  srs [pos="7.5,4.7!", pin=true, label="SRS · experimentell\nStarDrop + aktiviert\nDienst bereit", shape=box, fillcolor="#F2EAFE", color="#9B7DC3", fontcolor="#593A7D"];
+  c [pos="7.5,3.15!", pin=true, label="Exklusiv übergeben\nRückgabe prüfen", shape=box, fillcolor="#F2EAFE", color="#9B7DC3", fontcolor="#593A7D"];
+  resume_c [pos="7.5,1.65!", pin=true, label="FSD Route Assist\nfortsetzen", shape=box, fillcolor="#E4F4ED", color="#5B9B7D", fontcolor="#245840"];
+  stop_c [pos="7.5,0.2!", pin=true, label="Route bleibt\nbeendet", shape=box, fillcolor="#FDECEC", color="#C77575", fontcolor="#713A3A"];
+  route_c_top [pos="8.85,3.15!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  route_c_bottom [pos="8.85,0.2!", pin=true, label="", shape=point, width=0.01, height=0.01, style=invis];
+  start -> choose;
+  choose:e -> stop_none:w [label="keiner", color="#BA7474"];
+  choose -> auto;
+  auto -> a;
+  a -> resume_a [label="gelungen", color="#5B9B7D"];
+  a:e -> route_a_top:w [color="#BA7474", arrowhead=none];
+  route_a_top:s -> route_a_bottom:n [label="sonst", color="#BA7474", arrowhead=none];
+  route_a_bottom:w -> stop_a:e [color="#BA7474"];
+  choose -> arrival;
+  arrival -> b;
+  b -> resume_b [label="verifiziert", color="#5B9B7D"];
+  b:e -> route_b_top:w [color="#BA7474", arrowhead=none];
+  route_b_top:s -> route_b_bottom:n [label="sonst", color="#BA7474", arrowhead=none];
+  route_b_bottom:w -> stop_b:e [color="#BA7474"];
+  choose -> srs [style=dashed];
+  srs -> c [style=dashed];
+  c -> resume_c [label="verifiziert", style=dashed, color="#5B9B7D"];
+  c:e -> route_c_top:w [style=dashed, color="#BA7474", arrowhead=none];
+  route_c_top:s -> route_c_bottom:n [label="sonst", style=dashed, color="#BA7474", arrowhead=none];
+  route_c_bottom:w -> stop_c:e [style=dashed, color="#BA7474"];
+}

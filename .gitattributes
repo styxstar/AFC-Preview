@@ -1,0 +1,2 @@
+# Preserve reviewed program and resource bytes on every checkout.
+* -text

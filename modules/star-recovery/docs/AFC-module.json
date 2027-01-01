@@ -1,0 +1,16 @@
+{
+  "protocol": 1,
+  "type": "afc.star-recovery-test",
+  "name": "SRS – Star Recovery System",
+  "entrypoint": "StarRecoveryModule.py",
+  "version": "0.1.21",
+  "handover_contract": "afc.star-recovery-test.v1",
+  "handover_modes": [],
+  "commands": [
+    {
+      "id": "flight.stop",
+      "label": "Stop current SRS recovery"
+    }
+  ],
+  "srs_protocol": 1
+}
