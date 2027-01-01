@@ -38,7 +38,7 @@ Quellen: Paketabgrenzung und Installationsprüfung; `Install-AFC2-Runtime.ps1` L
 
 Starte Elite Dangerous, lade deinen Commander ins Cockpit und verwende für den ersten Test ein bekanntes Schiff. Stelle die **Standard-HUD-Farben**, gut erkennbare Instrumente und eine feste Auflösung/FOV ein; randloser Betrieb ist die dokumentierte Ausgangskonfiguration. Die HUD-Helligkeit lässt sich im rechten Schiffsmenü unter **SHIP → INTERFACE BRIGHTNESS** erhöhen. Ändere Auflösung, Fenstergröße oder FOV nicht während des Tests.
 
-Wähle im Supervisor **Main → Start FC-A**. **ACTIVE** bedeutet, dass FC-A die Steuerberechtigung besitzt; **IDLE** bedeutet, dass noch kein Assist läuft. FC-B kann für diesen Kurztest offline bleiben. Unter **FC-A → Sub Mode** bleiben **SRS – Star Recovery System** und **VSS – Automatische Systemerkundung** ausgeschaltet.
+Wähle im Supervisor **Main → Start FC-A**. **ACTIVE** bedeutet, dass FC-A die Steuerberechtigung besitzt; **IDLE** bedeutet, dass noch kein Assist läuft. FC-B kann für diesen Kurztest offline bleiben. Unter **FC-A → Sub Mode** bleiben **SRS – Star Recovery System** und **VSS – Automatic System Exploration** ausgeschaltet.
 
 ## Elite-Tasten und AFC-Hotkeys sind zwei verschiedene Dinge
 
@@ -121,7 +121,7 @@ Bildbereiche, Messwerte und Logs helfen, Fehler und Verbesserungen zu untersuche
 1. Lade `AFC-SRS-0.1.21-EXPERIMENTAL.zip` mit seiner passenden `.zip.sha256`-Datei aus dem öffentlichen Preview-Release. Beide Dateien im selben Ordner behalten und nicht umbenennen.
 2. Stoppe Assists und übernimm manuell. Fahre **alle FC-/Modulprozesse** geordnet herunter; lasse den Supervisor offen.
 3. Wähle lokal **Configuration → Flight Computer Modules → Add module ZIP** und das SRS-ZIP. Bestätige die Vertrauensabfrage nur für das gewünschte veröffentlichte Paket: Es enthält ausführbaren Modulcode. Diese Funktion ist im Webinterface nicht verfügbar.
-4. Prüfe die Modulversion. **Installiert**, **Prozess**, **Bereit**, **Aktiviert** und **Steuerung** unterscheiden sich: Installation oder Prozessstart allein aktivieren keine Rettung. Einen SRS-Versuch erst nach der Erklärung im Handbuch planen.
+4. Prüfe die Modulversion. **Installed**, **Process**, **Ready**, **Enabled** und **Control** sind getrennte Zustände (Werte: **yes/no**). Installation oder Prozessstart allein aktivieren keine Rettung. Einen SRS-Versuch erst nach der Erklärung im Handbuch planen.
 
 **Developer Options** sind keine notwendigen Erstinstallationsschritte.
 

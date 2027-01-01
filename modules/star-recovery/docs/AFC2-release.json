@@ -3,13 +3,22 @@
   "name": "SRS",
   "preview": {
     "derived": true,
-    "documentation": "Public selection and replacement documents; see PREVIEW-PROVENANCE.json",
+    "documentation": "Public delivery documents, package metadata and two UI string-literal translations; see PREVIEW-PROVENANCE.json",
     "full_afc_update": false,
-    "id": "alpha52-preview.1",
+    "id": "alpha52-preview.2",
     "original_release_archive_verified": false,
-    "public_release_tag": "v2.0.0-alpha.52-preview.1",
+    "program_derivation": {
+      "baseline_public_commit": "8f0c232b2c296bbacd49f64574795140252aac34",
+      "baseline_release_tag": "v2.0.0-alpha.52-preview.1",
+      "changed_program_files": [
+        "AFC2NativeUI.py",
+        "AFC2SubMode.py"
+      ],
+      "flight_control_logic_unchanged": true
+    },
+    "public_release_tag": "v2.0.0-alpha.52-preview.2",
     "public_repository": "https://github.com/styxstar/AFC-Preview",
-    "source_kind": "pinned Git source tree"
+    "source_kind": "pinned Git source tree with documented English UI string-literal translations"
   },
   "protocol": 1,
   "tag": "v2.0.0-alpha.52",

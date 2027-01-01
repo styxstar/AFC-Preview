@@ -149,7 +149,7 @@ class SlotChannel:
         if self.pending:raise ValueError("Wait for previous command")
         if action=="invoke" and ident in ("sub-mode-SRS","sub-mode-VSS"):
             if not self.packet.get("sub_modes") or not fresh(self.packet):
-                raise ValueError("Sub Mode erneut öffnen")
+                raise ValueError("Reopen Sub Mode")
             mode=ident.split("-")[-1]
             return self.s.modes.set(self.slot,mode,not self.s.modes.enabled(self.slot,mode))
         passive=(hasattr(self.s,"srs_slot") and self.s.srs_slot()==self.slot and state_for(self.s,self.slot)=="READY" and not self.s.pending and action=="invoke" and (ident=="use-heat-sinks" or str(ident).startswith("vision-")))

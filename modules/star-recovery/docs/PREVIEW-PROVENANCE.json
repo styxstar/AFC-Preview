@@ -26,7 +26,34 @@
     }
   },
   "original_release_archive_verified": false,
-  "preview": "alpha52-preview.1",
+  "preview": "alpha52-preview.2",
+  "program_derivation": {
+    "baseline_public_commit": "8f0c232b2c296bbacd49f64574795140252aac34",
+    "baseline_release_tag": "v2.0.0-alpha.52-preview.1",
+    "changed_program_files": {
+      "AFC2NativeUI.py": {
+        "after_sha256": "8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813",
+        "after_size": 41800,
+        "before_sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
+        "before_size": 41808,
+        "translated_string_literal_count": 1
+      },
+      "AFC2SubMode.py": {
+        "after_sha256": "bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a",
+        "after_size": 5756,
+        "before_sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
+        "before_size": 5764,
+        "translated_string_literal_count": 21
+      }
+    },
+    "flight_control_logic_unchanged": true,
+    "kind": "English Sub Mode UI, autostart and confirmation string literals only",
+    "non_text_program_changes": 0,
+    "translated_string_literal_count": 22,
+    "verification": "The builder reverses exactly the reviewed string tokens and verifies each complete baseline file SHA-256; see packaging/preview-package-manifest.json."
+  },
+  "public_release_tag": "v2.0.0-alpha.52-preview.2",
+  "public_repository": "https://github.com/styxstar/AFC-Preview",
   "role": "optional SRS / EXPERIMENTAL",
   "source_commit": "ba2bb2f298a2bd688b9cc589dae2be6eff8d814f",
   "source_files": [
@@ -127,13 +154,17 @@
       "source_repository": "styxstar/EDAPGui-AFC-2"
     },
     {
-      "byte_identical_to_source": true,
-      "git_blob_sha_verified": true,
+      "byte_identical_to_source": false,
+      "derivation": "English UI string literals only; flight/control logic unchanged",
+      "git_blob_sha_verified": false,
       "kind": "program",
       "original_git_blob_sha": "e605fec5749fb65196587c557f459a2d796f4202",
+      "original_git_blob_sha_verified": true,
+      "original_sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
+      "original_size": 41808,
       "path": "AFC2NativeUI.py",
-      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
-      "size": 41808,
+      "sha256": "8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813",
+      "size": 41800,
       "source_commit": "ba2bb2f298a2bd688b9cc589dae2be6eff8d814f",
       "source_path": "AFC2NativeUI.py",
       "source_repository": "styxstar/EDAPGui-AFC-2"
@@ -247,13 +278,17 @@
       "source_repository": "styxstar/EDAPGui-AFC-2"
     },
     {
-      "byte_identical_to_source": true,
-      "git_blob_sha_verified": true,
+      "byte_identical_to_source": false,
+      "derivation": "English UI string literals only; flight/control logic unchanged",
+      "git_blob_sha_verified": false,
       "kind": "program",
       "original_git_blob_sha": "38dda52d49a546315ebfedfca1f43ce3d3617c98",
+      "original_git_blob_sha_verified": true,
+      "original_sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
+      "original_size": 5764,
       "path": "AFC2SubMode.py",
-      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
-      "size": 5764,
+      "sha256": "bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a",
+      "size": 5756,
       "source_commit": "ba2bb2f298a2bd688b9cc589dae2be6eff8d814f",
       "source_path": "AFC2SubMode.py",
       "source_repository": "styxstar/EDAPGui-AFC-2"
@@ -2371,5 +2406,18 @@
       "source_repository": "styxstar/EDAPGui-AFC-2"
     }
   ],
-  "source_repository": "styxstar/EDAPGui-AFC-2"
+  "source_files_identity_scope": "All recorded original program and resource bytes remain unchanged except the two explicitly documented UI translation files.",
+  "source_kind": "Pinned original Git source bytes with the documented English UI string-literal derivative",
+  "source_repository": "styxstar/EDAPGui-AFC-2",
+  "translated_program_file_count": 2,
+  "unchanged_program_file_count": 124,
+  "validation": {
+    "UI_string_literal_derivation_verified": true,
+    "flight_control_logic_unchanged": true,
+    "git_blob_identity": false,
+    "live_game_test_performed": false,
+    "original_source_bytes_unchanged_except_documented_UI_literals": true,
+    "program_bytes_unchanged": false,
+    "windows_runtime_test_performed": false
+  }
 }

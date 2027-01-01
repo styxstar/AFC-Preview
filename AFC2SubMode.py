@@ -7,7 +7,7 @@ import time
 from AFC2Control import atomic
 
 KEYS = {"SRS": "star_emergency", "VSS": "vss_enabled"}
-NAMES = {"SRS": "SRS – Star Recovery System", "VSS": "VSS – Automatische Systemerkundung"}
+NAMES = {"SRS": "SRS – Star Recovery System", "VSS": "VSS – Automatic System Exploration"}
 
 
 class Modes:
@@ -19,30 +19,30 @@ class Modes:
         try:
             settings = json.loads(self.path.read_text("utf-8-sig"))
             if not isinstance(settings, dict):
-                raise ValueError("Autostart-Format")
+                raise ValueError("Invalid autostart format")
             self.auto.update({m: settings.get(m) is True for m in KEYS})
         except FileNotFoundError:
             pass
         except (ValueError, OSError) as exc:
-            self.s.log("Autostart aus · " + str(exc))
+            self.s.log("Autostart disabled · " + str(exc))
 
     def configure_start(self, module, value):
         if module not in KEYS or type(value) is not bool:
-            raise ValueError("Ungültige Autostart-Option")
+            raise ValueError("Invalid autostart option")
         updated = {**self.auto, module: value}
         atomic(self.path, updated)
         self.auto = updated
-        return module + (" · Autostart an" if value else " · Autostart aus")
+        return module + (" · Autostart enabled" if value else " · Autostart disabled")
 
     def start_services(self):
         for module, start in self.auto.items():
             if start and module in self.s.slot_ids and module not in self.s.workers:
                 try:
                     if not self.installed(module):
-                        raise ValueError("kein passendes Zusatzmodul")
+                        raise ValueError("No compatible add-on module")
                     self.s.start(module)
                 except Exception as exc:
-                    self.s.event(module + " · Autostart fehlgeschlagen · " + str(exc))
+                    self.s.event(module + " · Autostart failed · " + str(exc))
 
     def installed(self, module):
         if module not in self.s.slot_ids:
@@ -68,13 +68,13 @@ class Modes:
 
     def set(self, slot, module, value):
         if slot in self.s.updating or module not in KEYS or type(value) is not bool:
-            raise ValueError("Ungültige oder gesperrte Sub-Mode-Einstellung")
+            raise ValueError("Invalid or locked Sub Mode setting")
         if slot not in self.s.config.sharing_slots:
-            raise ValueError("Kein Navigationsmodul")
+            raise ValueError("Not a navigation module")
         self.s.config.edit_slot(slot, {KEYS[module]: value}, running=slot in self.s.workers)
         self.s.survey.next_policy = 0.
-        self.s.event("FC-" + slot + " · " + module + (" aktiviert" if value else " deaktiviert")
-                     + " · gilt für den nächsten Einsatz")
+        self.s.event("FC-" + slot + " · " + module + (" enabled" if value else " disabled")
+                     + " · takes effect the next time the module is used")
         return self.s.notice
 
     def ready(self, module):
@@ -108,13 +108,13 @@ class Modes:
             items.append(dict(kind="TCheckbutton", id="sub-mode-" + module, text=NAMES[module],
                               checked=info["enabled"], disabled=key not in self.s.config.desc(slot, True),
                               layout=layout))
-            labels = ("Installiert", "Prozess", "Bereit", "Aktiviert", "Steuerung")
-            text = "    ·    ".join(label + (" ja" if flag else " nein")
+            labels = ("Installed", "Process", "Ready", "Enabled", "Control")
+            text = "    ·    ".join(label + (" yes" if flag else " no")
                                   for label, flag in zip(labels, info.values()))
             items.append(dict(kind="TLabel", id="sub-state-" + module, text=text, layout=layout))
         items.append(dict(kind="TLabel", id="sub-info", layout=layout,
                           text="FC-" + slot + " · " + self.s.config.mode
-                          + " · Änderungen gelten bei der nächsten Übergabe."))
+                          + " · Changes apply at the next handover."))
         def replace(node):
             if self.selected(node):
                 return {**node, "children": [

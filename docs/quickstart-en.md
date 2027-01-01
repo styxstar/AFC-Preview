@@ -38,7 +38,7 @@ Sources: Package scope and installation review; `Install-AFC2-Runtime.ps1` L1–
 
 Start Elite Dangerous, load your commander into the cockpit and use a familiar ship for the first test. Use **default HUD colours**, clearly visible instruments and a fixed resolution/FOV; borderless mode is the documented starting configuration. HUD brightness can be increased in the right-hand ship panel under **SHIP → INTERFACE BRIGHTNESS**. Do not change resolution, window dimensions or FOV during the test.
 
-In the supervisor, choose **Main → Start FC-A**. **ACTIVE** means FC-A owns control authority; **IDLE** means no assist is running yet. FC-B may remain offline for this short test. Under **FC-A → Sub Mode**, leave **SRS – Star Recovery System** and **VSS – Automatische Systemerkundung** disabled.
+In the supervisor, choose **Main → Start FC-A**. **ACTIVE** means FC-A owns control authority; **IDLE** means no assist is running yet. FC-B may remain offline for this short test. Under **FC-A → Sub Mode**, leave **SRS – Star Recovery System** and **VSS – Automatic System Exploration** disabled.
 
 ## Elite bindings and AFC hotkeys are different
 
@@ -121,7 +121,7 @@ Image regions, measurements and logs help investigate faults and improvements; a
 1. Download `AFC-SRS-0.1.21-EXPERIMENTAL.zip` with its matching `.zip.sha256` file from the public preview release. Keep both files in the same folder and do not rename them.
 2. Stop assists, take manual control and shut down **all FC/module processes** normally. Leave the supervisor open.
 3. Locally open **Configuration → Flight Computer Modules → Add module ZIP** and select the SRS ZIP. Review the trust prompt for executable module code and confirm only the intended published package. This installation is a local function, not a web control.
-4. Check the module version. **Installiert** (installed), **Prozess** (process), **Bereit** (ready), **Aktiviert** (enabled) and **Steuerung** (control) describe different states. Installation or a running SRS process alone does not activate a rescue intervention. Plan an SRS trial only after reading its separate explanation in the manual.
+4. Check the module version. **Installed**, **Process**, **Ready**, **Enabled** and **Control** describe different states; Boolean values use **yes/no**. Installation or a running SRS process alone does not activate a rescue intervention. Plan an SRS trial only after reading its separate explanation in the manual.
 
 **Developer Options**, test injections and steering-axis calibration are not required first-installation steps.
 

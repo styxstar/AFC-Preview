@@ -2,13 +2,13 @@
 
 The public repository contains the program/resource tree at its root. This directory contains delivery tooling only. It never fetches the private development repository and does not change flight program files.
 
-## Inputs and immutable program bytes
+## Inputs and reviewed program bytes
 
-`preview-package-manifest.json` selects and hashes the reviewed inputs: 217 navigation entries, 200 separate SRS entries, the 42-file original installer contract plus delivery documents/licenses, and two original protected-flight test helpers. An added repository file is not automatically included in a package. A changed selected source byte fails the build.
+`preview-package-manifest.json` selects and hashes the reviewed inputs: 217 navigation entries, 200 separate SRS entries, the 42-file original installer contract plus delivery documents/licenses, and two original protected-flight test helpers. An added repository file is not automatically included in a package. A selected source byte that differs from its manifest entry fails the build. Preview .2 changes exactly 22 UI string literals in `AFC2SubMode.py` and `AFC2NativeUI.py`; the manifest records both old and new hashes plus each exact string token. Before packaging, the builder reverses only those tokens and must recover both complete Preview .1 file hashes. Flight/control logic and all other program/resource bytes remain unchanged.
 
 The technical navigation and installer READMEs are separate templates, so editing the public repository's landing-page README cannot silently alter a pinned package. The installer provenance input is also a fixed template. The builder writes the actual new navigation archive hash into the resulting `PREVIEW-PROVENANCE.json`; the public root provenance file may be refreshed from this output without creating a circular manifest hash.
 
-`.gitattributes` disables Git text conversion to preserve the original bytes during Windows checkouts. `requirements.txt` retains its original UTF-16 encoding. The production bootstrap and dependency pins are unchanged. Its additional `windows-capture` installation is unpinned in the original script; the Windows receipt records the actual installed version.
+`.gitattributes` disables Git text conversion to preserve the manifest-pinned bytes during Windows checkouts. `requirements.txt` retains its original UTF-16 encoding. The production bootstrap and dependency pins are unchanged. Its additional `windows-capture` installation is unpinned in the original script; the Windows receipt records the actual installed version.
 
 User documentation is published separately in repository `docs/`: readable Markdown guides and four PDF files under `docs/pdf/`. The program builder does not read or package those files. Neither the installation ZIP/EXE nor the release asset list contains manuals or PDFs. Technical installation notices, licenses and machine-readable provenance remain part of the program delivery.
 
@@ -45,14 +45,14 @@ The workflow token has repository-content write permission because the optional 
 
 ## Publication boundary
 
-`publish=false` creates **no GitHub release or tag**. Reports are printed in the workflow log and named in its job summary. Build files remain only on the ephemeral runner, because Actions artifact quota is unavailable.
+`publish=false` creates **no GitHub release or tag**. Reports are printed in the workflow log and named in its job summary. Build files remain only on the ephemeral runner; this workflow does not use Actions artifact uploads. An earlier workflow encountered artifact storage limits; no current account quota is asserted here.
 
-`publish=true` can publish only after every prior step succeeds. `publish_release.py` verifies this workflow context, the exact checkout commit, final asset hashes and any existing tag target. It uses `gh release create/upload/edit` directly for `v2.0.0-alpha.52-preview.1`. Assets are uploaded to a draft first, checked by name/size, then exposed as a prerelease. A failed upload leaves the draft unpublished. A tag pointing elsewhere is never moved, and an already published preview is not overwritten.
+`publish=true` can publish only after every prior step succeeds. `publish_release.py` verifies this workflow context, the exact checkout commit, final asset hashes and any existing tag target. It uses `gh release create/upload/edit` directly for `v2.0.0-alpha.52-preview.2`. Assets are uploaded to a draft first, checked by name/size, then exposed as a prerelease. A failed upload leaves the draft unpublished. A tag pointing elsewhere is never moved, and an already published preview is not overwritten.
 
 The release contains nine assets: the fresh-install ZIP, separate SRS envelope, production EXE, their three adjacent checksums, build/Windows receipts and `SHA256SUMS.txt`. Manuals remain in repository `docs/`; smoke EXEs and runner logs are excluded.
 
-The separate one-time `privacy-refresh.yml` workflow corrects the already published initial release only when explicitly selected. It pins the old 13-asset receipt, prepares the reviewed anonymous history, runs every Windows gate, uploads and verifies the new program assets, removes the four old PDF release assets, then switches the two known Git references atomically with explicit leases. Its read-only `verify` operation checks the nine program/report assets, the separate repository documents and the retained Windows evidence without rebuilding or publishing. The normal publisher's no-overwrite guards remain unchanged.
+Preview .2 uses its own new release tag. The previously published Preview .1 tag, assets and validation receipts are retained unchanged; the publisher refuses to overwrite a published release.
 
 ## Concrete limits
 
-The first hosted run is still required to establish Python-package availability, Windows imports and Inno execution. No fallback dependency versions or altered flight files are introduced if a gate fails. The CI does not start Elite, a native AFC GUI, a capture stream or a flight; successful package/runtime gates do not establish live-flight behavior. Inno compilation is not bit-reproducible, and the EXE is not code-signed. The pinned original automatic update/repair sources remain private and are documented in the user guides.
+Each release requires a fresh hosted run to establish Python-package availability, Windows imports and Inno execution for that exact public commit. No fallback dependency versions or altered flight files are introduced if a gate fails. The CI does not start Elite, a native AFC GUI, a capture stream or a flight; successful package/runtime gates do not establish live-flight behavior. Inno compilation is not bit-reproducible, and the EXE is not code-signed. The pinned original automatic update/repair sources remain private and are documented in the user guides.

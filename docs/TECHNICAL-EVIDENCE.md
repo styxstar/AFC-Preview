@@ -1,6 +1,6 @@
 # Technical evidence · AFC Alpha 52 Preview
 
-**Documentation date: 31 December 2026 · Preview tag: `v2.0.0-alpha.52-preview.1`**
+**Original documentation: 31 December 2026 · Revision: 1 January 2027 · Preview tag: `v2.0.0-alpha.52-preview.2`**
 
 [English](#english) · [Deutsch](#deutsch) · [Documentation](README.md) · [Preview scope](PREVIEW-SCOPE.md) · [Repository overview](../README.md)
 
@@ -10,9 +10,13 @@ This report, the manuals and the quickstarts can be read directly on GitHub. Sep
 
 ## English
 
+### Current preview revision .2
+
+The change from revision .1 to .2 is limited to English Sub Mode labels and messages and the corresponding documentation. The interface now uses **VSS – Automatic System Exploration**, **Installed**, **Process**, **Ready**, **Enabled**, **Control**, **yes/no**, and **Changes apply at the next handover**. Flight decisions, readiness checks, handover conditions and input authority are unchanged. This text correction is not a new game-flight qualification. The historical Alpha 27/51/52 comparisons and field reports below remain historical evidence; current package checks are recorded in the validation report attached to revision .2.
+
 ### 1. Recorded source version and heritage
 
-The included program sources come from Alpha 52 source identifier `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f`. Published program files are copied without content changes. This does not describe the entire former repository tree: public documentation and packaging are new, and research material and personal data are filtered out. The public release is fixed by the preview tag above. [Scope](PREVIEW-SCOPE.md)
+The included program sources come from Alpha 52 source identifier `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f`. Preview revision .2 changes only Sub Mode UI and status-message text; flight and control-authority logic are unchanged from revision .1. This does not describe the entire former repository tree: public documentation and packaging are new, and research material and personal data are filtered out. The public release is fixed by the preview tag above. [Scope](PREVIEW-SCOPE.md)
 
 EDAPGui is the inherited foundation. The development documentation credits Stumpii/EDAPGui and SumZer0-git/EDAPGui, with skai2/EDAutopilot as an earlier basis. FSD Route Assist, other traditional assists, image processing, input and calibration were not invented from scratch for AFC. The current application combines that foundation with AFC additions. No complete line-by-line authorship audit was performed. [Heritage and license](../README.md#heritage-and-collaboration)
 
@@ -94,9 +98,13 @@ The documented current laptop version was identified from the displayed versions
 
 ## Deutsch
 
+### Aktuelle Preview-Revision .2
+
+Der Wechsel von Revision .1 zu .2 beschränkt sich auf englische Sub-Mode-Beschriftungen und Meldungen sowie die zugehörige Dokumentation. Die Oberfläche verwendet nun **VSS – Automatic System Exploration**, **Installed**, **Process**, **Ready**, **Enabled**, **Control**, **yes/no** und **Changes apply at the next handover**. Flugentscheidungen, Bereitschaftsprüfungen, Übergabebedingungen und Eingabehoheit bleiben unverändert. Diese Textkorrektur ist keine neue Flugabnahme. Die nachfolgenden historischen Alpha-27/51/52-Vergleiche und Flugberichte behalten ihre historische Bedeutung; aktuelle Paketprüfungen stehen im Prüfbericht beim Release der Revision .2.
+
 ### 1. Festgehaltener Quellstand und Herkunft
 
-Die enthaltenen Programmquellen stammen aus dem Alpha-52-Entwicklungsstand mit der Quellkennung `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f`. Die veröffentlichten Programmdateien werden ohne inhaltliche Änderungen übernommen. Diese Aussage betrifft nicht den gesamten früheren Repository-Baum: öffentliche Dokumentation und Paketabgrenzung sind neu, Forschungsunterlagen und persönliche Daten sind ausgefiltert. Das öffentliche Release ist über den oben genannten Preview-Tag festgelegt. [Umfang](PREVIEW-SCOPE.md)
+Die enthaltenen Programmquellen stammen aus dem Alpha-52-Entwicklungsstand mit der Quellkennung `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f`. Preview-Revision .2 ändert nur Sub-Mode-Oberflächen- und Statusmeldetexte; Fluglogik und Steuerungsautorität bleiben gegenüber Revision .1 unverändert. Diese Aussage betrifft nicht den gesamten früheren Repository-Baum: öffentliche Dokumentation und Paketabgrenzung sind neu, Forschungsunterlagen und persönliche Daten sind ausgefiltert. Das öffentliche Release ist über den oben genannten Preview-Tag festgelegt. [Umfang](PREVIEW-SCOPE.md)
 
 EDAPGui bildet die übernommene Grundlage. Die Entwicklungsdokumentation nennt Stumpii/EDAPGui und SumZer0-git/EDAPGui sowie skai2/EDAutopilot als frühere Basis. FSD Route Assist, weitere klassische Assists, Bildverarbeitung, Eingaben und Kalibrierung wurden nicht für AFC von Grund auf neu erfunden. Die heutige Anwendung verbindet diese Grundlage mit AFC-Ergänzungen. Eine vollständige zeilenweise Urheberschaftsanalyse wurde nicht durchgeführt. [Herkunft und Lizenz](../README.md#herkunft-und-zusammenarbeit)
 
@@ -193,21 +201,21 @@ EDAPWebMirror.py          AFCRollShadow.py        Overlay.py
 
 ## Public source references
 
-All code links below are fixed to `v2.0.0-alpha.52-preview.1`. They become available with publication of that tag. File-level links are intentional: the explanations often concern several functions or non-contiguous regions. This public summary does not link to private job logs, personal archives, host identities or account data.
+All code links below are fixed to `v2.0.0-alpha.52-preview.2`. They become available with publication of that tag. File-level links are intentional: the explanations often concern several functions or non-contiguous regions. This public summary does not link to private job logs, personal archives, host identities or account data.
 
-[edap]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py
-[staradapter]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPStarRecovery.py
-[srs]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SRS.py
-[srssource]: https://github.com/styxstar/AFC-Preview/tree/v2.0.0-alpha.52-preview.1/modules/star-recovery
-[test51]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/test_afc51_flight.py
-[test52]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/test_afc52_flight.py
-[livevision]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py
-[supervisor]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py
-[control]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Control.py
-[early]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py
-[lighthouse]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py
-[afc]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py
-[arrival]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ArrivalRecovery.py
-[ahc]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAHC.py
-[starref]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPStarReference.py
-[adaptive]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAdaptiveVision.py
+[edap]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py
+[staradapter]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPStarRecovery.py
+[srs]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SRS.py
+[srssource]: https://github.com/styxstar/AFC-Preview/tree/v2.0.0-alpha.52-preview.2/modules/star-recovery
+[test51]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/test_afc51_flight.py
+[test52]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/test_afc52_flight.py
+[livevision]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py
+[supervisor]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py
+[control]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Control.py
+[early]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py
+[lighthouse]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py
+[afc]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py
+[arrival]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ArrivalRecovery.py
+[ahc]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAHC.py
+[starref]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPStarReference.py
+[adaptive]: https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAdaptiveVision.py

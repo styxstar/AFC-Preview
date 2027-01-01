@@ -21,13 +21,13 @@ The manuals explain origins, motivation, architecture, flight flow, menu options
 
 ## Program downloads
 
-The pinned program version is **`v2.0.0-alpha.52-preview.1`**. Downloads are attached to the [release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.1). The installer and program ZIP do not contain the manuals; use the documentation section above.
+The public delivery tag is **`v2.0.0-alpha.52-preview.2`**. Downloads are attached to the [release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.2). The installer and program ZIP do not contain the manuals; use the documentation section above.
 
 | File | Contents |
 | --- | --- |
-| [AFC-Preview-2.0.0-alpha.52-Setup.exe](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.1/AFC-Preview-2.0.0-alpha.52-Setup.exe) | Native Windows installer for a separate fresh installation. |
-| [AFC-Preview-2.0.0-alpha.52-Windows-x64.zip](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.1/AFC-Preview-2.0.0-alpha.52-Windows-x64.zip) | Base navigation and Supervisor package, without separate SRS or VSS runtime modules. |
-| [AFC-SRS-0.1.21-EXPERIMENTAL.zip](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.1/AFC-SRS-0.1.21-EXPERIMENTAL.zip) | Separate optional star-recovery add-on, explicitly experimental. |
+| [AFC-Preview-2.0.0-alpha.52-Setup.exe](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.2/AFC-Preview-2.0.0-alpha.52-Setup.exe) | Native Windows installer for a separate fresh installation. |
+| [AFC-Preview-2.0.0-alpha.52-Windows-x64.zip](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.2/AFC-Preview-2.0.0-alpha.52-Windows-x64.zip) | Base navigation and Supervisor package, without separate SRS or VSS runtime modules. |
+| [AFC-SRS-0.1.21-EXPERIMENTAL.zip](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.2/AFC-SRS-0.1.21-EXPERIMENTAL.zip) | Separate optional star-recovery add-on, explicitly experimental. |
 
 ## Using this preview
 
@@ -37,7 +37,7 @@ Read the [quick-start guide](docs/quickstart-en.md) first. Extract the program Z
 
 **Keep SRS and VSS off for the first short, supervised route flight.** SRS (Star Recovery System) is the separately managed, experimental add-on for recovery after a confirmed star-related emergency; successful practical testing has so far been reported only with the Caspian Explorer. VSS is the automatic system-survey research project; this preview shows its integration point as a placeholder and does not include its runtime module. Visible interfaces or options do not establish installation or permission to control the ship.
 
-Program sources match the reviewed Alpha 52 version. Public documentation and packaging are different; private research documents and personal raw logs are omitted. The built-in update and program-repair paths still use the development source. Obtain future public previews manually as new, separate installations. GitHub's general source-code download is not a prepared installer package.
+Preview .2 translates 22 Sub Mode UI, autostart and confirmation string literals in `AFC2SubMode.py` and `AFC2NativeUI.py` into English. Flight/control logic, Alpha 52 / FC 0.1.81 / SRS 0.1.21 identities and runtime dependency pins are unchanged. The two translated files have new hashes; all other program/resource files retain the reviewed source bytes. Public documentation and packaging are also derived; private research documents and personal raw logs are omitted. The built-in update and program-repair paths still use the development source. Obtain future public previews manually as new, separate installations. GitHub's general source-code download is not a prepared installer package.
 
 ### What does “Vision Lab” mean?
 
@@ -53,9 +53,9 @@ Development and testing take place in my spare time. Between work, family and ch
 
 ## Validation
 
-For each published release, [PREVIEW-WINDOWS-VALIDATION.json](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.1/PREVIEW-WINDOWS-VALIDATION.json) identifies its exact source commit, workflow run, checks and limitations. Publication requires successful Windows package, setup, dependency and model checks. No live flight is performed by that workflow. Documentation can receive editorial updates independently of the program version.
+For each published release, [PREVIEW-WINDOWS-VALIDATION.json](https://github.com/styxstar/AFC-Preview/releases/download/v2.0.0-alpha.52-preview.2/PREVIEW-WINDOWS-VALIDATION.json) identifies its exact source commit, workflow run, checks and limitations. Publication requires successful Windows package, setup, dependency and model checks. No live flight is performed by that workflow. Documentation can receive editorial updates independently of the program version.
 
-The validation report attached to each release is the reference for that release's completed checks and limitations. Later editorial changes do not replace the pinned program or its Windows evidence.
+Preview .1 remains available under its original tag and is not overwritten. The validation report attached to each release is the reference for that release's completed checks and limitations. Later editorial changes do not replace the pinned program or its Windows evidence.
 
 ## Deutsch
 
@@ -69,7 +69,7 @@ Lies zuerst den [Kurzstart](docs/quickstart-de.md). Das ZIP wird in ein **neues,
 
 **Für den ersten kurzen, beaufsichtigten Routenflug bleiben SRS und VSS aus.** SRS (Star Recovery System) ist das separat verwaltete, experimentelle Zusatzmodul zur Rettung nach einem bestätigten Sternnotfall; erfolgreiche praktische Erprobung wurde bisher nur mit der Caspian Explorer berichtet. VSS ist das Forschungsprojekt zur automatischen Systemerkundung; die Vorschau zeigt seinen Anschluss als Platzhalter und enthält kein VSS-Laufzeitmodul. Sichtbare Anschlüsse oder Optionen bedeuten keine Installation oder Steuerungsfreigabe.
 
-Die Programmquellen entsprechen dem geprüften Alpha-52-Stand. Öffentlich ersetzt wurden Dokumentations- und Verpackungsinhalte; private Forschungsunterlagen und persönliche Rohprotokolle sind nicht enthalten. Die eingebauten Update- und Programmreparaturpfade verwenden weiterhin die Entwicklungsquelle. Neue öffentliche Preview-Stände daher manuell als neue separate Installation beziehen. GitHubs allgemeiner Quellcode-Download ist kein vorbereitetes Installationspaket.
+Preview .2 übersetzt 22 Oberflächen-, Autostart- und Bestätigungstexte des Sub Mode in `AFC2SubMode.py` und `AFC2NativeUI.py` ins Englische. Flug-/Steuerungslogik, die Kennungen Alpha 52 / FC 0.1.81 / SRS 0.1.21 und die festgelegten Laufzeitabhängigkeiten bleiben unverändert. Die zwei übersetzten Dateien haben neue Prüfsummen; alle übrigen Programm- und Ressourcendateien behalten ihre geprüften Quellbytes. Auch Dokumentations- und Verpackungsinhalte sind öffentlich abgeleitet; private Forschungsunterlagen und persönliche Rohprotokolle sind nicht enthalten. Die eingebauten Update- und Programmreparaturpfade verwenden weiterhin die Entwicklungsquelle. Neue öffentliche Preview-Stände daher manuell als neue separate Installation beziehen. GitHubs allgemeiner Quellcode-Download ist kein vorbereitetes Installationspaket.
 
 ### Was bedeutet „Vision Lab“?
 

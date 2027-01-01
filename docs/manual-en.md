@@ -56,7 +56,7 @@ Development and testing take place in my spare time. Between work, family and ch
 
 **Source-code findings** describe the documented build. **Technical verification** describes a particular comparison or test setup. **Practical reports** describe observed flights. **Concepts** are ideas whose implementation or broader testing is still outstanding. These levels are explicitly distinguished throughout the document.
 
-Sources: [S1: README.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S2: docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S3: docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S4: Alpha 52 release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.1)
+Sources: [S1: README.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S2: docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S3: docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S4: Alpha 52 release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.2)
 
 Historical and personal basis: H1–H3 in the sources chapter.
 
@@ -68,7 +68,7 @@ The Supervisor manages programs and their states. The flight computers perform n
 
 The **data bus** carries state, interface, configuration and handover messages between processes. In managed operation, names such as mission.json or ready.json also identify message topics in memory; they should not all be interpreted as control files that are constantly rewritten. The bus and the input broker serve different purposes.
 
-Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py) · [S6: AFC2Control.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Control.py)
+Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py) · [S6: AFC2Control.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Control.py)
 
 | Observation / need | Addition | Purpose and actual effect |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blo
 | Multiple computers and optional services need to work together. | Supervisor, data bus and authority management | Separate process operation, readiness, mission and permission to issue input. A service failure must not automatically terminate the navigation FCs as well. |
 | A log does not explain what was actually visible in the image. | Additional measurements and reference images | Provide material for later analysis and optimization. Saving them alone does not change the flight sequence. |
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py) · [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ArrivalRecovery.py) · [S3: docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py) · [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ArrivalRecovery.py) · [S3: docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md)
 
 ## Read the code from the mission down to the individual decision
 
@@ -143,7 +143,7 @@ target?`"}:::decision
 
 The honk runs in an auxiliary worker. The diagram condenses individual internal checks; needing fuel alone is not sufficient for refueling—the scoop and a suitable star must also be present. The absence of another jump target can mean that the route is complete or that Supercruise Assist should follow. No VSS handover occurs in the base configuration being demonstrated.
 
-Sources: [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py) · [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S12: AFC2SurveyFlight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SurveyFlight.py)
+Sources: [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py) · [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S12: AFC2SurveyFlight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SurveyFlight.py)
 
 # 04  Interventions within a jump attempt
 
@@ -198,7 +198,7 @@ Return / error`"):::success
 
 Lighthouse retires the previous Watchdog when it takes over. The optional recovery timeout does not limit the active Lighthouse search. A successful authorization or a visible jump transition is not yet a confirmed arrival. Bounded corrective movements and the more detailed guards are described in the code and the options catalog.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py)
 
 # 05  Errors, resumption and optional services
 
@@ -277,7 +277,7 @@ stopped`"):::failure
 
 Arrival Recovery observes passively during its waiting phase. The existing route mission resumes only after arrival has been checked again. SRS remains experimental and is off in the base configuration shown. Without the appropriate permissions, the flight remains stopped; the presence of a module name does not automatically authorize it to take control.
 
-Sources: [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py) · [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ArrivalRecovery.py) · [S13: AFC2SRS.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SRS.py)
+Sources: [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py) · [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ArrivalRecovery.py) · [S13: AFC2SRS.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SRS.py)
 
 # 06  Why measurements and images are collected
 
@@ -299,7 +299,7 @@ The distinction is therefore: **collecting measurements is not automatically lea
 | Enable training photos / photo_enabled | WGC images during departure/charging for later analysis and training preparation. The storage switch does not change flight recognition. | Off. Separate image-count and MiB limits; 0 means unlimited. Collection stops at the limit, and old files are not deleted. |
 | Save Lighthouse diagnostic images / lighthouse_images | Saved original, candidate and filtered images help explain the active search afterward. | On. Can be disabled independently of Enable Lighthouse. No unsupported general disk-storage limit is claimed here. |
 
-Sources: [S14: docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/AFC-settings-schema.json) · [S15: EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAHC.py) · [S16: EDAPStarReference.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPStarReference.py) · [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPDeparturePhotos.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py) · [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S14: docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/AFC-settings-schema.json) · [S15: EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAHC.py) · [S16: EDAPStarReference.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPStarReference.py) · [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPDeparturePhotos.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py) · [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ## What the astronomy connection means in practice
 
@@ -317,7 +317,7 @@ The collection switches are listed in the developer section. Disabling a collect
 
 Passive means that the collection issues no flight commands of its own. Processing and storage still consume computing time and storage space. Bounded collections and optional additional recording help match the amount of data to the test objective. The catalog documents the build defaults; the actual laptop values must be determined from its configuration.
 
-Sources: [S18: EDAPVisionLab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPVisionLab.py) · [S19: AFCRollShadow.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCRollShadow.py) · [S20: EDAPAdaptiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAdaptiveVision.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S18: EDAPVisionLab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPVisionLab.py) · [S19: AFCRollShadow.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCRollShadow.py) · [S20: EDAPAdaptiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAdaptiveVision.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 
 # 07  Menu structure and everyday operation
@@ -334,7 +334,7 @@ The original FC pages Settings, Debug/Test and Calibration have been organised c
 | **STANDBY / READY** | The process exists and is prepared as a target; there is no second FC controlling the ship simultaneously. Warm handover requires fresh readiness from the compatible target. |
 | **OFFLINE / stopped** | The module process is not running. This is the prerequisite for settings with `apply=offline`. Stopping only a flight task is not sufficient. |
 
-In Sub Mode, **Installiert** (installed), **Prozess** (process), **Bereit** (ready), **Aktiviert** (enabled) and **Steuerung** (control) are displayed separately. Installing or starting SRS does not, by itself, give it control authority. SRS and VSS remain switched off for the initial presentation. Their visible integration points explain how the system can be extended.
+In Sub Mode, **Installed**, **Process**, **Ready**, **Enabled** and **Control** are displayed separately. Boolean status values use **yes/no**. Installing or starting SRS does not, by itself, give it control authority. SRS and VSS remain switched off for the initial presentation. Their visible integration points explain how the system can be extended.
 
 ## Main: module processes
 
@@ -388,7 +388,7 @@ This page displays data already published by the FC. The timer is an observation
 
 The bus view makes connections, message traffic and published states visible. It helps determine whether a module is still supplying current data and whether displayed information is stale. Receiving a READY signal does not replace the other checks required for a control handover.
 
-Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py) · [S22: AFC2NativeUI.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2NativeUI.py) · [S23: AFC2TimerView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2TimerView.py) · [S24: AFC2Mission.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Mission.py) · [S25: AFC2Observation.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Observation.py) · [S6: AFC2Control.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Control.py) · [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SubMode.py)
+Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py) · [S22: AFC2NativeUI.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2NativeUI.py) · [S23: AFC2TimerView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2TimerView.py) · [S24: AFC2Mission.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Mission.py) · [S25: AFC2Observation.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Observation.py) · [S6: AFC2Control.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Control.py) · [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SubMode.py)
 
 
 # 08  Configuration, modules and displays
@@ -418,7 +418,7 @@ Under each FC are its schema-defined groups, together with Live Settings, Live D
 
 Calibration and settings transfers check the source/target module and matching contracts. Calibrations remain specific to each FC. Copying settings does not replace checking whether a calibration matches your own ship and display configuration.
 
-Sources: [S27: AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Config.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ConfigView.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S27: AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Config.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ConfigView.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ## Flight Computer Modules
 
@@ -435,7 +435,7 @@ Module management changes the composition of the installation. Adding, unloading
 | **Add module ZIP** | Installs a locally selected, verified module archive; the dialog points out that it contains executable Python code. Local only. |
 | **SRS installieren** / **VSS installieren** | Obtains the official service package that has been checked for compatibility. Local only. Services already registered or unloaded are not added a second time. |
 
-Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ## Logging
 
@@ -443,7 +443,7 @@ Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blo
 
 **Export Star Learning Data** and **Export Complete Learning Data** create local ZIP exports of the files catalogued for those purposes. They do not delete data or train models, and they do not automatically send data to ChatGPT or the developer. The native export buttons use a Save dialog, cannot be operated through the web interface, and reject totals over 512 MiB in this path.
 
-Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py) · [S29: AFC2Logs.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Logs.py)
+Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py) · [S29: AFC2Logs.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Logs.py)
 
 ## On-Screen Display
 
@@ -465,7 +465,7 @@ The additional compact OSD displays existing UI data. It is separate from the cl
 | **Reload** | – | Loads saved values into the form fields. |
 | **Save OSD settings** | – | Writes `afc2-osd.json`; a compatible active FC reads this display-only preference. No general FC shutdown is required. |
 
-Sources: [S30: AFC2OSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2OSD.py)
+Sources: [S30: AFC2OSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2OSD.py)
 
 ## Arrival Recovery
 
@@ -473,7 +473,7 @@ Sources: [S30: AFC2OSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 
 The switch affects the additional passive waiting window after the designated terminal arrival errors. It does not start an optical search or enable SRS. The duration can be configured in Developer Options. Switching it off retains the original terminal stop.
 
-Sources: [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ArrivalRecovery.py)
+Sources: [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ArrivalRecovery.py)
 
 ## Web Interface
 
@@ -481,7 +481,7 @@ Sources: [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/b
 
 The browser interface presents the same existing controls. Enabled control buttons can trigger real actions. **Live images** is a separate image subscription for this web view; switching it off disables neither flight recognition nor all diagnostic collections. **Interface scale** scales the browser display, and **Reset** resets that scale. Actions reserved for local operation remain marked accordingly.
 
-Sources: [S31: AFC2Web.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Web.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S31: AFC2Web.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Web.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ## Updates
 
@@ -494,7 +494,7 @@ Sources: [S31: AFC2Web.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 
 The individual pages **FC Updates / SRS · Updates / VSS · Updates** are separate. Updates suchen checks the offer, Update installieren updates the individual module, Local ZIP opens a local module archive, and Vorige Modulversion wiederherstellen uses that module's existing rollback backup. As a basic requirement, the affected module must be stopped; pending handovers, reservations or interrupted updates can impose additional restrictions. Local ZIP is reserved for local operation.
 
-Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ConfigView.py) · [S32: EDAPUpdater.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPUpdater.py)
+Sources: [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ConfigView.py) · [S32: EDAPUpdater.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPUpdater.py)
 
 
 # 09  Developer Options: distinguishing collection from intervention
@@ -515,7 +515,7 @@ Reload and Save settings apply to the displayed group. Nine of these FC fields s
 
 Some internal filter IDs are not yet defined as options in the Alpha52 schema. They do not create additional visible functions. Live Debug/Test is a different menu branch; diagnostic headings alone do not tell you whether the test actions present there can issue inputs.
 
-Sources: [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ConfigView.py) · [S14: docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/AFC-settings-schema.json)
+Sources: [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ConfigView.py) · [S14: docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/AFC-settings-schema.json)
 
 ## Transferring legacy resolution calibration
 
@@ -575,7 +575,7 @@ When an observation is invalid, SRS releases inputs, revokes permission for the 
 
 Only within the existing passive Arrival wait: temporarily missing identity/system data, a missing arrival address, an unknown fuel level or applicable read/JSON errors may be observed again. Confirmed danger, a changed ship/Commander, route changes, an unexpected system or an operator stop remain reasons to abort. No flight commands are sent when evidence is missing.
 
-Sources: [S33: AFC2RecoveryPolicy.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2RecoveryPolicy.py) · [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ArrivalRecovery.py) · [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ConfigView.py) · [S34: modules/star-recovery/StarRecoveryCore.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/modules/star-recovery/StarRecoveryCore.py)
+Sources: [S33: AFC2RecoveryPolicy.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2RecoveryPolicy.py) · [S10: AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ArrivalRecovery.py) · [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ConfigView.py) · [S34: modules/star-recovery/StarRecoveryCore.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/modules/star-recovery/StarRecoveryCore.py)
 
 Longer waiting budgets do not replace valid state checks. At the same time, other Developer switches can change the scope of active rescue, such as Enable Lighthouse or an Auto Recovery limit of zero. The entire developer area must therefore not be described as purely passive diagnostics.
 
@@ -589,7 +589,7 @@ This catalogue covers **all 38 options in the Alpha 52 navigation schema**. The 
 
 27 options are declared Idle/shared-capable, and eleven Offline/local. Shared applies only between compatible navigation FCs; Hybrid shares the selected compatible groups. SRS/VSS service schemas and personal calibrations are not automatically included. Older local diagnostic controls sometimes use their own application paths; the central contract must not be applied to every internal setter function.
 
-Sources: [S14: docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/AFC-settings-schema.json) · [S27: AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Config.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ConfigView.py)
+Sources: [S14: docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/AFC-settings-schema.json) · [S27: AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Config.py) · [S28: AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ConfigView.py)
 
 ## Watchdog
 
@@ -605,7 +605,7 @@ Enables additional monitoring when navigation does not progress to the next jump
 
 An active reliability function. It is not a general background restart mechanism or SRS star recovery. At expiry, the optical clearance can be bypassed, so this is more than a warning message.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Watchdog delay (seconds)
 
@@ -619,7 +619,7 @@ Waiting time from the point at which the Watchdog has been armed until its one-t
 
 Distinguish this from the separate progress, capture and recovery time limits. The code rounds to 15-second steps and limits the value to 30–300 seconds.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py)
 
 ## Recovery & Failsafe
 
@@ -635,7 +635,7 @@ Enables the optional time limit for FSD charging forced by the Watchdog that has
 
 Developer option. The schema/program default is OFF. Once Lighthouse takes over optical recovery, this timer is suspended; it is not an overall duration limit for Lighthouse.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Recovery timeout (seconds)
 
@@ -649,7 +649,7 @@ Sets the optional recovery time limit, measured from the start of the forced FSD
 
 Central schema range: 1–86,400 seconds. The older direct AFC setter checks only a minimum of 1 second; this documentation uses the stricter central UI contract.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py)
 
 ### Auto Recovery after timeout
 
@@ -663,7 +663,7 @@ Allows a handoff to Auto Recovery after an eligible recovery timer expires. A co
 
 Developer option. This does not permit blindly toggling an unknown FSD charge. It applies only with the recovery timer enabled and a positive Auto Recovery attempt limit.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Warning / compass realignment
 
@@ -677,7 +677,7 @@ Allows alignment recovery using a confirmed warning triangle or suitable compass
 
 Has an active steering effect. The switch governs both recovery signals, not merely whether a warning symbol is displayed. OFF also blocks the corresponding Lighthouse permission, even if Enable Lighthouse is on.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Enable SRS
 
@@ -691,7 +691,7 @@ Stores whether a confirmed star emergency may be delegated to the integrated, se
 
 EXPERIMENTAL. SRS is integrated and connected as an optional extension; it remains OFF in the documented initial presentation profile. The historical key star_emergency remains, but this switch does not start the old internal star-escape routine. Installed, process running, ready, enabled and actual control ownership are different states. The user has so far reported successful practical testing only with the Caspian Explorer.
 
-Sources: [S13: AFC2SRS.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SRS.py) · [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SubMode.py)
+Sources: [S13: AFC2SRS.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SRS.py) · [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SubMode.py)
 
 ### Auto Recovery attempts (0 = off)
 
@@ -705,11 +705,11 @@ Limits automatic restart attempts after the capture failures or eligible recover
 
 Developer option. It does not retry arbitrary errors indefinitely. Learned curves are not overwritten on this path; the previous configuration is preserved. Auto Recovery is independent of experimental SRS.
 
-Sources: [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## FSD & Navigation
 
-### VSS – Automatische Systemerkundung
+### VSS – Automatic System Exploration
 
 **Default:** Off · **Values:** On / Off · **Application:** Idle · shared-capable
 
@@ -721,7 +721,7 @@ Prepared integration point for the automatic system-survey research project. The
 
 RESEARCH / PLACEHOLDER. Not yet approved for release to the recipient and outside the demonstration scope. Open work concerns reliable perception, source reacquisition and a focused, complete investigation. Internal research approaches are not presented here. The option remains OFF in the base operating profile.
 
-Sources: [S12: AFC2SurveyFlight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SurveyFlight.py) · [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SubMode.py)
+Sources: [S12: AFC2SurveyFlight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SurveyFlight.py) · [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SubMode.py)
 
 ### Smooth steering
 
@@ -735,7 +735,7 @@ Uses a smoothed version of the existing rotation-rate curve when calculating the
 
 Affects calculated control pulses. Smoothing is bypassed in Failsafe mode and when AFC is disabled.
 
-Sources: [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py)
+Sources: [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py)
 
 ### Early FSD
 
@@ -749,7 +749,7 @@ Allows the FSD charge request to begin inside the verified activation angle whil
 
 OFF disables the early charging path, not the whole normal FSD Route Assist and not automatically the Watchdog. A brightness warning alone does not prevent charging on this path.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Activation radius (degrees)
 
@@ -763,7 +763,7 @@ Angular tolerance around the detected route destination for Early FSD; within th
 
 An angular limit, not a pixel radius or a general safe distance from the star. A larger value permits charging earlier with more residual misalignment; the other checks are still required.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Show activation ring
 
@@ -777,7 +777,7 @@ Displays the coloured activation ring in the flight overlay when FSD Route Assis
 
 Display option. Hiding the ring does not disable Early FSD or its underlying recognition.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ## Lighthouse
 
@@ -793,7 +793,7 @@ Allows Lighthouse to act as the final optical recovery layer when normal alignme
 
 Developer option, ON by default. OFF removes this recovery layer. Warning / compass realignment must also be enabled. Lighthouse performs active optical navigation; it is not the experimental separate SRS star-recovery module. Game-state checks and input permissions continue to apply.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Save Lighthouse diagnostic images
 
@@ -807,7 +807,7 @@ Saves diagnostic images of the original frame, detected candidate and active fil
 
 Developer/diagnostic option. These files support later fault analysis. Turning off this image storage does not disable Lighthouse recovery. The schema/program default is ON; an explicitly saved user choice is preserved.
 
-Sources: [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py)
+Sources: [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py)
 
 ### Warning search radius (%)
 
@@ -821,7 +821,7 @@ Enlarges or reduces the warning-triangle search region around normalised screen 
 
 Despite being grouped under Lighthouse, this is the percentage search radius for warning-symbol recognition. It does not change the optical camera field of view (FOV) or the Early FSD activation angle.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ## Vision & Recognition
 
@@ -837,7 +837,7 @@ Manual greyscale threshold above which pixels count as bright in the AFC brightn
 
 Changing this value automatically disables use of the EDAP default threshold, unless a different value for that default switch is explicitly supplied at the same time. It does not classify stars or provide a self-learning FSD permission.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py) · [S27: AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Config.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S9: EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py) · [S27: AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Config.py)
 
 ### Bright area warning (%)
 
@@ -851,7 +851,7 @@ Limit for the proportion of bright pixels in the evaluated star region. Early FS
 
 Distinguish its two roles explicitly: an advisory measurement at normal Early FSD start, but part of movement permission during optical recovery. The percentage is an image-area proportion, not an astronomical stellar diameter.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S8: EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py)
 
 ### Use default star thresholds
 
@@ -865,7 +865,7 @@ Uses the brightness threshold currently set in the EDAP star region instead of t
 
 The frequently displayed shorthand 125 / 25 describes the usual defaults. Outside Failsafe, the normal bright-star threshold may differ through the original SunBrightThreshold configuration; do not describe it as invariably 125.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ### Adaptive Vision
 
@@ -879,7 +879,7 @@ Enables bounded adaptation of confidence thresholds used for steering decisions 
 
 EXPERIMENTAL steering function, OFF by default. It is not simply an image collection. It changes neither the original angle values nor directly the FSD zone/permission classification; it is disabled during Failsafe.
 
-Sources: [S20: EDAPAdaptiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAdaptiveVision.py)
+Sources: [S20: EDAPAdaptiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAdaptiveVision.py)
 
 ### AHC reference collection
 
@@ -893,7 +893,7 @@ Collects passive HUD references from compass/target images already used for reco
 
 Developer/diagnostic option. It does not retrain a model, apply calibration or issue its own flight commands. Candidates are explicitly stored as unverified. Collection does not depend on the native preview being visible.
 
-Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py) · [S15: EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAHC.py)
+Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py) · [S15: EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAHC.py)
 
 ### AHC limit (MiB)
 
@@ -907,7 +907,7 @@ Upper storage limit for the full AHC archive of PNGs and JSON metadata. Before w
 
 Developer/diagnostic option. The unit is MiB (1,048,576 bytes), despite the historical *_mb key. Reaching or lowering the limit does not delete existing AHC images. Additional sample limits apply to each image/ship/position group.
 
-Sources: [S15: EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAHC.py)
+Sources: [S15: EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAHC.py)
 
 ### Enable preview
 
@@ -921,7 +921,7 @@ Turns the native AFC recognition preview on or off. With OFF, preview tiles are 
 
 Display/workload option. AHC collection and separately enabled web live images have their own switches and may remain active. Do not confuse this with Capture method or turning off all image acquisition.
 
-Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 ### Preview size (%)
 
@@ -935,7 +935,7 @@ Limits the size of the native preview to the selected proportion of the input im
 
 Display option. Scaling occurs only when the preview is rendered; it does not change recognition coordinates, screen calibration or the size of the model input region.
 
-Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 ### Preview FPS
 
@@ -949,7 +949,7 @@ Requested upper refresh rate of the recognition preview. Standard uses this valu
 
 This is not a guaranteed achieved FPS or the capture frame rate. Previews reuse existing recognition results. Web live images also require their separate permission.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 ## Star Learning
 
@@ -965,7 +965,7 @@ Writes compact brightness histograms with star class, system, angle, fuel level 
 
 Developer/observation option. Here, Learn means collecting data for later analysis. This path does not automatically change brightness or FSD thresholds. It is not an image-archive switch.
 
-Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py)
+Sources: [S7: EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py)
 
 ### Star reference capture
 
@@ -979,7 +979,7 @@ Takes suitable existing WGC images shortly after a confirmed arrival. Features s
 
 Developer/observation option, OFF by default. It issues no flight commands and learns no FSD thresholds. At most 2,000 measurement rows and 128 reference JPGs are retained; older reference images are rotated out. This differs from the AHC and Departure Photos collections.
 
-Sources: [S16: EDAPStarReference.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPStarReference.py) · [S36: EDAPLearningTab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLearningTab.py)
+Sources: [S16: EDAPStarReference.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPStarReference.py) · [S36: EDAPLearningTab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLearningTab.py)
 
 ## Performance
 
@@ -995,7 +995,7 @@ Standard runs ordinary recognition calls without an additional Hz cap. Manual us
 
 Workload control, not an additional flight mode. The ordinary rate limiter does not delay critical FSD/recovery checks. Adaptive may temporarily fall back to Standard after alignment failures. Hardware-dependent values remain local.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py)
 
 ### Recognition cap
 
@@ -1009,7 +1009,7 @@ Maximum call rate of ordinary paired compass/target recognition in Manual mode. 
 
 It is neither a minimum throughput nor capture FPS. Critical checks bypass this waiting limit; Standard has no additional pair-rate cap, while Adaptive uses its own budget.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py)
 
 ### Preview cap
 
@@ -1023,7 +1023,7 @@ Additional upper preview limit for Manual mode. The effective rate is the lower 
 
 Affects display, not the actual FSD safety check. Relevant only to Manual; Adaptive has its own dynamic preview budget.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py)
 
 ### Skip unused OCR
 
@@ -1037,7 +1037,7 @@ In Manual mode during FSD Route Assist, suppresses the radar/SC-disengage OCR ca
 
 It does not disable OCR globally. According to the code, the separate SCO status/heat/fuel monitoring and SC Assist are unaffected by this particular skipped call.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 ### Automatic Standard fallback
 
@@ -1051,7 +1051,7 @@ Allows Adaptive Performance to fall back to Standard after the configured number
 
 Concerns the Performance mode, not SRS, the Watchdog or an automatic capture-backend switch. Changing mode, or using Resume Adaptive / clear fallback, clears the fallback state.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py) · [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 ### Failed alignments
 
@@ -1065,7 +1065,7 @@ Number of reported failed alignments after which Adaptive changes to Standard wh
 
 Relevant only with Performance mode = Adaptive and Automatic Standard fallback enabled. Counts alignment failures, not lost frames or arbitrary log errors.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py)
 
 ### Stable jumps
 
@@ -1079,7 +1079,7 @@ Number of consecutive confirmed stable jumps required to return to Adaptive afte
 
 A second fallback locks automatic return; reaching this number then does not cause an automatic mode change. This counter is not a general proof of flight reliability.
 
-Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py)
+Sources: [S35: EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py)
 
 ## Capture
 
@@ -1095,7 +1095,7 @@ Selects the image source: MSS captures the monitor region; WGC captures the cali
 
 Schema and current program default: WGC. The choice is machine-/FC-specific. Preview settings alone do not replace this source. Unavailable WGC is recorded as an error; this is not a promise of a silent general backend switch.
 
-Sources: [S37: EDAPCapture.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPCapture.py)
+Sources: [S37: EDAPCapture.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPCapture.py)
 
 ## Training photos
 
@@ -1111,7 +1111,7 @@ Saves passive training photos and metadata during eligible FSD departure/chargin
 
 Developer/data-collection option, OFF by default. WGC only; requires FSD Route Assist and a suitable game state. Saving the images does not automatically train recognition or change flight control.
 
-Sources: [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPDeparturePhotos.py)
+Sources: [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPDeparturePhotos.py)
 
 ### Maximum photos (0 = unlimited)
 
@@ -1125,7 +1125,7 @@ Limits the total number of stored Departure training images. Further collection 
 
 Developer/data-collection option. Existing originals are retained. Even with zero, the timing limits and maximum of 60 images per charge phase still apply.
 
-Sources: [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPDeparturePhotos.py)
+Sources: [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPDeparturePhotos.py)
 
 ### Storage limit (0 = unlimited)
 
@@ -1139,7 +1139,7 @@ Limits storage used by Departure training photos, including PNG/JSON files. The 
 
 Developer/data-collection option. Zero means no global storage limit. The limit stops new captures; it deletes neither older images nor metadata.
 
-Sources: [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPDeparturePhotos.py)
+Sources: [S17: EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPDeparturePhotos.py)
 
 # 11  Classic FC pages and their options
 
@@ -1155,7 +1155,7 @@ The precise origin of an individual field present today cannot be determined fro
 | **Save All Settings** | Reads the form values and saves the AP configuration, ship curves and OCR/region calibration. |
 | **Online HELP** | Opens the external help page for the selected classic tab. The linked help comes from the original EDAPGui project and may not explain every AFC addition. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py)
 
 ## Main · MODE
 
@@ -1168,7 +1168,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **AFK Combat Assist** | Enables or disables the existing AFK combat mode; competing assist modes are disabled in the user interface. Outside the scope of the FSD long-distance test described here. |
 | **DSS Assist** | In the existing routine, triggers the Discovery honk when a new system is reached in Supercruise. The historical name DSS does not mean an automatic Detailed Surface Scanner or surface mapping here. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Main · SHIP
 
@@ -1185,7 +1185,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Edit Pitch Curve** | Opens the corresponding rotation-rate curve for the selected ship/speed profile. Confirmed changes are applied to that profile and must subsequently be saved. |
 | **Edit Yaw Curve** | Opens the corresponding rotation-rate curve for the selected ship/speed profile. Confirmed changes are applied to that profile and must subsequently be saved. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · AUTOPILOT
 
@@ -1199,7 +1199,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Enable Randomness** | Adds random extra delays of 0 to 3 seconds at defined points in the existing star-passage/FSS procedure. Not an additional reliability check or a guaranteed protection against any form of detection. |
 | **Automatic logout** | In the documented FSD-completion branch, logs out after the route destination has been reached and no further destination exists; throttle is first set to zero and the procedure waits. Distinguish this from the Mission Timer or closing the AFC process. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · BUTTONS
 
@@ -1212,7 +1212,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Start Robigo** | Hotkey for starting Robigo Assist. Applies when hotkeys are registered/enabled; these fields are not Elite key-binding files. |
 | **Stop All** | Hotkey for stopping all assists; does not automatically close the program. Applies when hotkeys are registered/enabled; these fields are not Elite key-binding files. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · FUEL
 
@@ -1222,7 +1222,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Scoop Timeout** | Time limit until the first confirmed scoop and against a lack of fuel progress. During refuelling, an actual increase in fuel level resets the progress timer. The older shorthand “time until the tank is full” would be too imprecise: refuelling that continues to make progress may take longer. ScoopProgress uses a minimum of 5 seconds. |
 | **Fuel Threshold Abort** | Stops FSD Assist after a route leg if the reported fuel level is below this limit. The spelling error Threashold is part of the existing configuration key. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py) · [S39: EDAPRefuel.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPRefuel.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py) · [S39: EDAPRefuel.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPRefuel.py)
 
 ## Live Settings · OVERLAY
 
@@ -1233,7 +1233,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Y Offset** | Vertical starting position of the original FC text overlay. |
 | **Font Size** | Font size of the original FC text overlay. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · KEYS
 
@@ -1244,7 +1244,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Default Hold Time** | Default duration of a key press where the specific call does not provide its own duration. |
 | **Repeat Key Delay** | Delay between repeated key presses. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · VOICE
 
@@ -1252,7 +1252,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | --- | --- |
 | **Enable** | Turns the existing voice output on or off. Display/output behaviour; it does not replace an in-flight status check. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · ELW SCANNER
 
@@ -1260,7 +1260,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | --- | --- |
 | **Enable** | In the existing route procedure, opens FSS, checks the signal band for indications in the Earth-like, water-world or ammonia-world region, and reports matching candidates. A diagnostic image is also produced. An active older scanner, not VSS and not a complete system survey. The VSS availability check explicitly excludes this scanner being enabled at the same time: AFC2SurveyFlight.py:221–226. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Live Settings · AFK Combat
 
@@ -1268,7 +1268,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | --- | --- |
 | **Command SLF to Attack At Will** | Sets the existing AFK Combat option for the SLF Attack At Will command. The mapping to the option has been checked; the internal combat/SLF routine was not separately functionally tested for this FSD documentation. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py)
 
 ## Live Debug/Test
 
@@ -1281,7 +1281,7 @@ Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-a
 | **Debug Images - Writes debug images to 'debug-output' folder** | Enables the existing debug-image outputs. Individual specialist routines may have their own image storage; this is not a universal switch for every image file. |
 | **Single Waypoint Assist · System / Station** | Starts or stops a single waypoint task to a system, a station or both; System and Station are the associated destination fields. Active navigation despite its placement under Debug/Test. |
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py)
 
 ## Additional FC tabs
 
@@ -1291,15 +1291,15 @@ FC-A / FC-B → Main
 
 Start/stop the available assist modes, display flight information and logs, and access the original ship controls. Throttle buttons and Align to Target can issue real game inputs. The SunPitchUp time, Auto-tune RPY and curve editors affect ship steering; this is not a purely passive overview page.
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py)
 
 ### Sub Mode
 
 FC-A / FC-B → Sub Mode
 
-Opt-in for the integrated optional SRS service and the VSS research integration point. Installed, Process, Ready, Enabled and Control are shown separately. An installed/offline service is not active; an enabled checkbox does not yet grant input authority. Changes apply at the next eligible handoff. Both checkboxes remain OFF for the initial presentation profile; VSS is not ready for release to the recipient.
+Opt-in for the integrated optional SRS service and the VSS research integration point. Installed, Process, Ready, Enabled and Control are shown separately. An installed/offline service is not active; an enabled checkbox does not yet grant input authority. Changes apply at the next handover. Both checkboxes remain OFF for the initial presentation profile; VSS is not ready for release to the recipient.
 
-Sources: [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SubMode.py)
+Sources: [S26: AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SubMode.py)
 
 ### Settings / Live Settings
 
@@ -1307,7 +1307,7 @@ Configuration → selected FC → Live Settings
 
 The original Settings page of the running FC remains available as a live view. It contains the original autopilot/game/application parameters and is separate from the 38 schema-defined AFC extension options. Central Configuration can also edit schema-defined values while the FC is stopped.
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ### Debug/Test / Live Debug/Test
 
@@ -1315,7 +1315,7 @@ Configuration → selected FC → Live Debug/Test
 
 Log levels, Open Log File, Debug Overlay, OCR file output and Debug Images output. This page also contains Single Waypoint Assist: that is an active assist function, not merely a diagnostic. Diagnostic images in debug-output are separate from AHC, Star References, Departure Photos and Lighthouse image collections.
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ### Calibration / Live Calibration
 
@@ -1323,7 +1323,7 @@ Configuration → selected FC → Live Calibration
 
 Adjust image regions and subregions, save or reset calibration, use Target Calibration and access Lighthouse visibility regions. These settings determine which image regions the existing recognition evaluates. Do not equate this with rotation-rate calibration under AFC Learning.
 
-Sources: [S40: EDAPCalibration.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPCalibration.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S40: EDAPCalibration.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPCalibration.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ### AFC Learning
 
@@ -1331,7 +1331,7 @@ FC-A / FC-B → AFC Learning
 
 Supervised initial steering calibration by profile and axis: Check reference verifies the reference; Calibrate measures the axis; Apply replaces only the corresponding local curve and backs up the previous one; Abort cancels. Throttle buttons control the ship. Below these controls is the passive Star reference collection with its measurement status.
 
-Sources: [S36: EDAPLearningTab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLearningTab.py)
+Sources: [S36: EDAPLearningTab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLearningTab.py)
 
 ### Updates / FC Updates
 
@@ -1339,7 +1339,7 @@ FC Updates tab; managed updates under Configuration → selected FC → FC Updat
 
 Local update tab showing the installed/previous version, update checks and release notes. Under the Alpha Supervisor it explicitly directs the user to Supervisor slot updates; local installation/rollback execution is treated as active/blocked in managed mode. Explain updates through central FC management.
 
-Sources: [S32: EDAPUpdater.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPUpdater.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py)
+Sources: [S32: EDAPUpdater.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPUpdater.py) · [S5: AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py)
 
 ### Waypoints / Colonization / TCE
 
@@ -1347,7 +1347,7 @@ Additional FC tabs
 
 The original pages for waypoint editing, Colonization planning and TCE integration remain as separate tabs. Their visibility alone is not evidence that they were tested in the Cobra laptop trials; this documentation claims no new validation of those functions.
 
-Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py)
+Sources: [S38: EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py)
 
 ### AFC diagnostic views
 
@@ -1363,7 +1363,7 @@ FSD, Performance, Stats, Health, AHC and Logs group status displays and diagnost
 
 The live test is available only while FSD Route Assist is active, Auto Recovery is greater than zero and failsafe is inactive. Its confirmation asks the operator to remain at the controls. These buttons belong to the Health diagnostic page, not to the twelve FC fields under Developer Options.
 
-Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py)
+Sources: [S21: EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py)
 
 
 # 12  Flight protection, evidence and limits
@@ -1385,7 +1385,7 @@ The four changed definitions in ED_AP.py can be identified: engine_loop adds the
 
 The normal functions sun_avoid, mnvr_to_target, jump, refuel, fsd_assist, _afc_route_leg and _afc_post_arrival remained unchanged in this comparison. The comparison concerns the documented sources. A version display on a Windows computer alone does not establish complete file equivalence for that installation.
 
-Sources: [S2: docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py) · [S41: test_afc51_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/test_afc51_flight.py) · [S42: test_afc52_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/test_afc52_flight.py) · [S3: docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S43: docs/ALPHA52-ABNAHME.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S44: Alpha 52 Windows test run](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md)
+Sources: [S2: docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S11: ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py) · [S41: test_afc51_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/test_afc51_flight.py) · [S42: test_afc52_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/test_afc52_flight.py) · [S3: docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S43: docs/ALPHA52-ABNAHME.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S44: Alpha 52 Windows test run](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md)
 
 ## What already works and what remains open
 
@@ -1444,7 +1444,7 @@ Further ideas include more comprehensive automatic ship calibration, smoother ex
 
 VSS remains a research placeholder: reliable perception, source reacquisition and targeted, complete investigation are open issues. Its internal approaches and experimental history are outside this presentation.
 
-Sources: [S2: docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) · [S1: README.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md)
+Sources: [S2: docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) · [S1: README.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md)
 
 Basis: H1–H3. This does not provide blanket approval for all ship/device combinations.
 
@@ -1452,7 +1452,7 @@ Basis: H1–H3. This does not provide blanket approval for all ship/device combi
 
 ## The fixed public demonstration version
 
-Share the [repository home page](https://github.com/styxstar/AFC-Preview) to introduce the project. Manuals and quickstarts are available under [Documentation](https://github.com/styxstar/AFC-Preview/tree/main/docs), directly readable on GitHub and as separate PDFs. **No installation is needed to read them.** The fixed program reference is **v2.0.0-alpha.52-preview.1**; ongoing development remains separate. The repository preserves the published program version, not personal settings, flight logs, learned data or internal research.
+Share the [repository home page](https://github.com/styxstar/AFC-Preview) to introduce the project. Manuals and quickstarts are available under [Documentation](https://github.com/styxstar/AFC-Preview/tree/main/docs), directly readable on GitHub and as separate PDFs. **No installation is needed to read them.** The fixed program reference is **v2.0.0-alpha.52-preview.2**; ongoing development remains separate. The repository preserves the published program version, not personal settings, flight logs, learned data or internal research.
 
 | Component | Recorded scope |
 | --- | --- |
@@ -1467,11 +1467,11 @@ Share the [repository home page](https://github.com/styxstar/AFC-Preview) to int
 
 **Optional add-on:** AFC-SRS-0.1.21-EXPERIMENTAL.zip and its matching .sha256 file. SRS is added separately through local module import. The base package does not install or activate it automatically. Successful SRS field experience has so far been reported with the tested Caspian; this is not a general release qualification for other ships.
 
-This delivery derives from original Alpha 52 commit **ba2bb2f298a2bd688b9cc589dae2be6eff8d814f**. All 141 navigation program files retain their exact original bytes, as do the four model files. Public notes replace internal development documents. Package metadata and archive checksums therefore differ from the original full update. **PREVIEW-PROVENANCE.json** lists provenance and checksums.
+This delivery derives from original Alpha 52 commit **ba2bb2f298a2bd688b9cc589dae2be6eff8d814f**. Preview revision .2 changes only Sub Mode UI and status-message text. Flight and control-authority logic, and the four model files, are unchanged from revision .1. Public notes replace internal development documents. **PREVIEW-PROVENANCE.json** records provenance and checksums.
 
 Screenshots and the information supplied for the practical test identify the visible laptop version. The demonstration packages are not an image of every file or setting on that laptop. At the editorial cutoff, a newly started Cobra Mk V journey is not yet a completed test of this public package.
 
-Sources: [S4: Public preview release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.1) · [Package scope](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/PREVIEW-SCOPE.md) · [File provenance](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/PREVIEW-PROVENANCE.json).
+Sources: [S4: Public preview release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.2) · [Package scope](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/PREVIEW-SCOPE.md) · [File provenance](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/PREVIEW-PROVENANCE.json).
 
 ## First installation and a short first flight
 
@@ -1490,11 +1490,11 @@ Each release identifies the files actually offered, their checksums and the tech
 
 # 15  Sources, terminology and documentation limits
 
-Clickable code links point to the fixed public preview tag. The included program files preserve the exact bytes of the stated Alpha 52 source. S1, S2, S3, S43, S44 and S45 refer to earlier internal documents or validation runs; their links lead to an explicitly identified public evidence summary. That summary is not the complete original archive and does not replace personal runtime data. Fully rerunning the published historical tests may require the older Git baselines identified in those files.
+Clickable code links point to the current public preview tag. Revision .2 changes only Sub Mode UI/message text; flight and control-authority logic are unchanged. S1, S2, S3, S43, S44 and S45 refer to earlier internal documents or validation runs; their links lead to an explicitly identified public evidence summary. This is not the complete original archive or a replacement for personal runtime data. Rerunning historical tests may require the older Git baselines identified in those files.
 
 **Public repository:** styxstar/AFC-Preview
 
-**Public release:** v2.0.0-alpha.52-preview.1
+**Public release:** v2.0.0-alpha.52-preview.2
 
 **Original program commit:** ba2bb2f298a2bd688b9cc589dae2be6eff8d814f
 
@@ -1502,52 +1502,52 @@ Clickable code links point to the fixed public preview tag. The included program
 
 | ID | Recorded source |
 | --- | --- |
-| S1 | [README.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) |
-| S2 | [docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) |
-| S3 | [docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) |
-| S4 | [Alpha 52 release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.1) |
-| S5 | [AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCAlphaSupervisor.py) |
-| S6 | [AFC2Control.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Control.py) |
-| S7 | [EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPEarlyFSD.py) |
-| S8 | [EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLighthouseSearch.py) |
-| S9 | [EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAFC.py) |
-| S10 | [AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ArrivalRecovery.py) |
-| S11 | [ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/ED_AP.py) |
-| S12 | [AFC2SurveyFlight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SurveyFlight.py) |
-| S13 | [AFC2SRS.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SRS.py) |
-| S14 | [docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/AFC-settings-schema.json) |
-| S15 | [EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAHC.py) |
-| S16 | [EDAPStarReference.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPStarReference.py) |
-| S17 | [EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPDeparturePhotos.py) |
-| S18 | [EDAPVisionLab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPVisionLab.py) |
-| S19 | [AFCRollShadow.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFCRollShadow.py) |
-| S20 | [EDAPAdaptiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPAdaptiveVision.py) |
-| S21 | [EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLiveVision.py) |
-| S22 | [AFC2NativeUI.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2NativeUI.py) |
-| S23 | [AFC2TimerView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2TimerView.py) |
-| S24 | [AFC2Mission.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Mission.py) |
-| S25 | [AFC2Observation.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Observation.py) |
-| S26 | [AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2SubMode.py) |
-| S27 | [AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Config.py) |
-| S28 | [AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2ConfigView.py) |
-| S29 | [AFC2Logs.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Logs.py) |
-| S30 | [AFC2OSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2OSD.py) |
-| S31 | [AFC2Web.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Web.py) |
-| S32 | [EDAPUpdater.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPUpdater.py) |
-| S33 | [AFC2RecoveryPolicy.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2RecoveryPolicy.py) |
-| S34 | [modules/star-recovery/StarRecoveryCore.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/modules/star-recovery/StarRecoveryCore.py) |
-| S35 | [EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPPerformance.py) |
-| S36 | [EDAPLearningTab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPLearningTab.py) |
-| S37 | [EDAPCapture.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPCapture.py) |
-| S38 | [EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPGui.py) |
-| S39 | [EDAPRefuel.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPRefuel.py) |
-| S40 | [EDAPCalibration.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/EDAPCalibration.py) |
-| S41 | [test_afc51_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/test_afc51_flight.py) |
-| S42 | [test_afc52_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/test_afc52_flight.py) |
-| S43 | [docs/ALPHA52-ABNAHME.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) |
-| S44 | [Alpha 52 Windows test run](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) |
-| S45 | [build_afc52.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/docs/TECHNICAL-EVIDENCE.md) |
-| S46 | [AFC2Upgrade.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.1/AFC2Upgrade.py) |
+| S1 | [README.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) |
+| S2 | [docs/ALPHA38-FLIGHT-BASELINE.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) |
+| S3 | [docs/ALPHA52-TECHNIK.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) |
+| S4 | [Alpha 52 release](https://github.com/styxstar/AFC-Preview/releases/tag/v2.0.0-alpha.52-preview.2) |
+| S5 | [AFCAlphaSupervisor.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCAlphaSupervisor.py) |
+| S6 | [AFC2Control.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Control.py) |
+| S7 | [EDAPEarlyFSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPEarlyFSD.py) |
+| S8 | [EDAPLighthouseSearch.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLighthouseSearch.py) |
+| S9 | [EDAPAFC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAFC.py) |
+| S10 | [AFC2ArrivalRecovery.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ArrivalRecovery.py) |
+| S11 | [ED_AP.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/ED_AP.py) |
+| S12 | [AFC2SurveyFlight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SurveyFlight.py) |
+| S13 | [AFC2SRS.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SRS.py) |
+| S14 | [docs/AFC-settings-schema.json](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/AFC-settings-schema.json) |
+| S15 | [EDAPAHC.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAHC.py) |
+| S16 | [EDAPStarReference.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPStarReference.py) |
+| S17 | [EDAPDeparturePhotos.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPDeparturePhotos.py) |
+| S18 | [EDAPVisionLab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPVisionLab.py) |
+| S19 | [AFCRollShadow.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFCRollShadow.py) |
+| S20 | [EDAPAdaptiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPAdaptiveVision.py) |
+| S21 | [EDAPLiveVision.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLiveVision.py) |
+| S22 | [AFC2NativeUI.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2NativeUI.py) |
+| S23 | [AFC2TimerView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2TimerView.py) |
+| S24 | [AFC2Mission.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Mission.py) |
+| S25 | [AFC2Observation.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Observation.py) |
+| S26 | [AFC2SubMode.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2SubMode.py) |
+| S27 | [AFC2Config.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Config.py) |
+| S28 | [AFC2ConfigView.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2ConfigView.py) |
+| S29 | [AFC2Logs.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Logs.py) |
+| S30 | [AFC2OSD.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2OSD.py) |
+| S31 | [AFC2Web.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Web.py) |
+| S32 | [EDAPUpdater.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPUpdater.py) |
+| S33 | [AFC2RecoveryPolicy.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2RecoveryPolicy.py) |
+| S34 | [modules/star-recovery/StarRecoveryCore.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/modules/star-recovery/StarRecoveryCore.py) |
+| S35 | [EDAPPerformance.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPPerformance.py) |
+| S36 | [EDAPLearningTab.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPLearningTab.py) |
+| S37 | [EDAPCapture.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPCapture.py) |
+| S38 | [EDAPGui.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPGui.py) |
+| S39 | [EDAPRefuel.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPRefuel.py) |
+| S40 | [EDAPCalibration.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/EDAPCalibration.py) |
+| S41 | [test_afc51_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/test_afc51_flight.py) |
+| S42 | [test_afc52_flight.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/test_afc52_flight.py) |
+| S43 | [docs/ALPHA52-ABNAHME.md](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) |
+| S44 | [Alpha 52 Windows test run](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) |
+| S45 | [build_afc52.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/docs/TECHNICAL-EVIDENCE.md) |
+| S46 | [AFC2Upgrade.py](https://github.com/styxstar/AFC-Preview/blob/v2.0.0-alpha.52-preview.2/AFC2Upgrade.py) |
 
 ## Historical and personal sources
 

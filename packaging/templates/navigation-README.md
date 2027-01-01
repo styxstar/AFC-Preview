@@ -1,10 +1,10 @@
 # AFC Preview · Alpha 52
 
-Supervisor **2.0.0-alpha.52** · FC-A / FC-B **0.1.81** · Preview **alpha52-preview.1**
+Supervisor **2.0.0-alpha.52** · FC-A / FC-B **0.1.81** · Preview **alpha52-preview.2**
 
 ## Deutsch
 
-Dies ist eine festgeschriebene Vorstellungsversion von AFC. Sie enthält die Navigation mit zwei getrennt verwalteten Flight Computers. Die Programmdateien stammen bytegleich aus Commit `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f` von `styxstar/EDAPGui-AFC-2`. Diese Lieferung ist daraus abgeleitet: interne Dokumentation wurde entfernt und durch öffentliche Preview-Hinweise ersetzt. Sie ist kein Original-Gesamtupdate und keine Kopie einer persönlichen Laptop-Installation. `PREVIEW-PROVENANCE.json` dokumentiert Herkunft, Datei-Prüfsummen und Änderungen.
+Dies ist eine festgeschriebene Vorstellungsversion von AFC. Sie enthält die Navigation mit zwei getrennt verwalteten Flight Computers. Die Programmgrundlage stammt aus Commit `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f` von `styxstar/EDAPGui-AFC-2`. Preview .2 übersetzt ausschließlich 22 Sub-Mode-Oberflächen-, Autostart- und Bestätigungstexte in `AFC2SubMode.py` und `AFC2NativeUI.py` ins Englische; die Flug-/Steuerungslogik bleibt unverändert. Alle übrigen Programm- und Ressourcendateien behalten ihre ursprünglichen Bytes. Diese Lieferung ist daraus abgeleitet: interne Dokumentation wurde entfernt und durch öffentliche Preview-Hinweise ersetzt. Sie ist kein Original-Gesamtupdate und keine Kopie einer persönlichen Laptop-Installation. `PREVIEW-PROVENANCE.json` dokumentiert Herkunft, Datei-Prüfsummen und Änderungen.
 
 ### Neu installieren
 
@@ -24,7 +24,7 @@ Die integrierten Update-, Moduldownload- und gegebenenfalls Programmreparatur-Sc
 
 ## English
 
-This is a fixed AFC presentation build with two separately managed navigation flight computers. Program files are byte-identical copies from commit `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f` of `styxstar/EDAPGui-AFC-2`. The delivery is a documented derivation: internal documents were removed and public Preview guidance was added. It is not the original full update and contains no copied personal laptop installation. See `PREVIEW-PROVENANCE.json` for provenance, hashes and the documented changes.
+This is a fixed AFC presentation build with two separately managed navigation flight computers. The program baseline is commit `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f` of `styxstar/EDAPGui-AFC-2`. Preview .2 translates only 22 Sub Mode UI, autostart and confirmation string literals in `AFC2SubMode.py` and `AFC2NativeUI.py` into English; flight/control logic is unchanged. All other program and resource files retain their original bytes. The delivery is a documented derivation: internal documents were removed and public Preview guidance was added. It is not the original full update and contains no copied personal laptop installation. See `PREVIEW-PROVENANCE.json` for provenance, hashes and the documented changes.
 
 ### Fresh installation
 
@@ -48,4 +48,4 @@ AFC builds on EDAPGui work by Stumpii and SumZer0-git, with earlier EDAutopilot 
 
 ## Technischer Lieferumfang / Delivery boundary
 
-The internal path `payload/AFC-update.zip` is a compatibility name for fresh-install preparation. Its metadata identifies a derived **FC** navigation payload. It must not be offered as a full AFC update. No VSS worker, VSS runtime, personal settings, live logs, saved routes or personal research data are bundled. Included model files are the existing navigation recognition resources. Existing AFC integration identifiers remain in the unchanged program source.
+The internal path `payload/AFC-update.zip` is a compatibility name for fresh-install preparation. Its metadata identifies a derived **FC** navigation payload. It must not be offered as a full AFC update. No VSS worker, VSS runtime, personal settings, live logs, saved routes or personal research data are bundled. Included model files are the existing navigation recognition resources. Existing AFC integration identifiers and control behavior are unchanged; the two UI translation files are explicitly recorded as derivatives.

@@ -4,8 +4,8 @@
   "installer": [
     {
       "path": "AFC-2.0-Alpha-README.md",
-      "sha256": "5b01df2b343fd6d158f5cad6db64a1ef5f228d074c70ee86afd36434d5fb796b",
-      "size": 7529,
+      "sha256": "eca76270460f9fbb3795e16be19a2506c6391052bf487ac4ed91c049d97dca9f",
+      "size": 8092,
       "source": "packaging/templates/installer-README.md"
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "path": "AFC2NativeUI.py",
-      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
-      "size": 41808,
+      "sha256": "8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813",
+      "size": 41800,
       "source": "AFC2NativeUI.py"
     },
     {
@@ -112,8 +112,8 @@
     },
     {
       "path": "AFC2SubMode.py",
-      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
-      "size": 5764,
+      "sha256": "bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a",
+      "size": 5756,
       "source": "AFC2SubMode.py"
     },
     {
@@ -250,14 +250,14 @@
     },
     {
       "path": "PREVIEW-PROVENANCE.json",
-      "sha256": "c31bacf76d3834861a3af5803c2d7d2863765487f6cf3a67ca49994e511c999e",
-      "size": 111953,
+      "sha256": "cbe875142288e74714c5cd88a974d7e19cf7286b1eaca0f822fed73e4963ecb1",
+      "size": 114353,
       "source": "packaging/templates/installer-provenance.json"
     },
     {
       "path": "README.md",
-      "sha256": "5b01df2b343fd6d158f5cad6db64a1ef5f228d074c70ee86afd36434d5fb796b",
-      "size": 7529,
+      "sha256": "eca76270460f9fbb3795e16be19a2506c6391052bf487ac4ed91c049d97dca9f",
+      "size": 8092,
       "source": "packaging/templates/installer-README.md"
     },
     {
@@ -288,8 +288,8 @@
   "navigation": [
     {
       "path": "AFC-2.0-Alpha-README.md",
-      "sha256": "4b459eba31d8f65ffccc06915823ab1bd3ecfbd4664e9bd0dd29754282804ab5",
-      "size": 7453,
+      "sha256": "4340b1a19a7a4e741ccbd038f5f42d79c630b0c1cace0d37cb0788b57b18b453",
+      "size": 8016,
       "source": "packaging/templates/navigation-README.md"
     },
     {
@@ -372,8 +372,8 @@
     },
     {
       "path": "AFC2NativeUI.py",
-      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
-      "size": 41808,
+      "sha256": "8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813",
+      "size": 41800,
       "source": "AFC2NativeUI.py"
     },
     {
@@ -432,8 +432,8 @@
     },
     {
       "path": "AFC2SubMode.py",
-      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
-      "size": 5764,
+      "sha256": "bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a",
+      "size": 5756,
       "source": "AFC2SubMode.py"
     },
     {
@@ -1020,8 +1020,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "4b459eba31d8f65ffccc06915823ab1bd3ecfbd4664e9bd0dd29754282804ab5",
-      "size": 7453,
+      "sha256": "4340b1a19a7a4e741ccbd038f5f42d79c630b0c1cace0d37cb0788b57b18b453",
+      "size": 8016,
       "source": "packaging/templates/navigation-README.md"
     },
     {
@@ -1158,8 +1158,8 @@
     },
     {
       "path": "docs/AFC2-release.json",
-      "sha256": "b87df89da3a7f7b482c0389f399ae4564317e9b85252398b633ba4c528781481",
-      "size": 556,
+      "sha256": "51253d029d147ee730733b24514f9d8c0092e1d499791272a5ad56dca27bf622",
+      "size": 960,
       "source": "docs/AFC2-release.json"
     },
     {
@@ -1170,8 +1170,8 @@
     },
     {
       "path": "docs/PREVIEW-PROVENANCE.json",
-      "sha256": "0ded8d2c409e7619f7989c2e8271c2512a8dbcc87f89c36b421c6b79de4524b6",
-      "size": 110619,
+      "sha256": "82b8b72cc2951a3b3987d2381859fa81c269c643dd408b81195be7a2638f9301",
+      "size": 112747,
       "source": "docs/PREVIEW-PROVENANCE.json"
     },
     {
@@ -1590,6 +1590,117 @@
     }
   ],
   "navigation_version": "0.1.81",
+  "program_derivation": {
+    "baseline_public_commit": "8f0c232b2c296bbacd49f64574795140252aac34",
+    "baseline_release_tag": "v2.0.0-alpha.52-preview.1",
+    "files": {
+      "AFC2NativeUI.py": {
+        "after_sha256": "8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813",
+        "after_size": 41800,
+        "before_sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
+        "before_size": 41808,
+        "string_literals": [
+          {
+            "after": "\"Reopen Sub Mode\"",
+            "before": "\"Sub Mode erneut öffnen\""
+          }
+        ]
+      },
+      "AFC2SubMode.py": {
+        "after_sha256": "bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a",
+        "after_size": 5756,
+        "before_sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
+        "before_size": 5764,
+        "string_literals": [
+          {
+            "after": "\"VSS – Automatic System Exploration\"",
+            "before": "\"VSS – Automatische Systemerkundung\""
+          },
+          {
+            "after": "\"Invalid autostart format\"",
+            "before": "\"Autostart-Format\""
+          },
+          {
+            "after": "\"Autostart disabled · \"",
+            "before": "\"Autostart aus · \""
+          },
+          {
+            "after": "\"Invalid autostart option\"",
+            "before": "\"Ungültige Autostart-Option\""
+          },
+          {
+            "after": "\" · Autostart enabled\"",
+            "before": "\" · Autostart an\""
+          },
+          {
+            "after": "\" · Autostart disabled\"",
+            "before": "\" · Autostart aus\""
+          },
+          {
+            "after": "\"No compatible add-on module\"",
+            "before": "\"kein passendes Zusatzmodul\""
+          },
+          {
+            "after": "\" · Autostart failed · \"",
+            "before": "\" · Autostart fehlgeschlagen · \""
+          },
+          {
+            "after": "\"Invalid or locked Sub Mode setting\"",
+            "before": "\"Ungültige oder gesperrte Sub-Mode-Einstellung\""
+          },
+          {
+            "after": "\"Not a navigation module\"",
+            "before": "\"Kein Navigationsmodul\""
+          },
+          {
+            "after": "\" enabled\"",
+            "before": "\" aktiviert\""
+          },
+          {
+            "after": "\" disabled\"",
+            "before": "\" deaktiviert\""
+          },
+          {
+            "after": "\" · takes effect the next time the module is used\"",
+            "before": "\" · gilt für den nächsten Einsatz\""
+          },
+          {
+            "after": "\"Installed\"",
+            "before": "\"Installiert\""
+          },
+          {
+            "after": "\"Process\"",
+            "before": "\"Prozess\""
+          },
+          {
+            "after": "\"Ready\"",
+            "before": "\"Bereit\""
+          },
+          {
+            "after": "\"Enabled\"",
+            "before": "\"Aktiviert\""
+          },
+          {
+            "after": "\"Control\"",
+            "before": "\"Steuerung\""
+          },
+          {
+            "after": "\" yes\"",
+            "before": "\" ja\""
+          },
+          {
+            "after": "\" no\"",
+            "before": "\" nein\""
+          },
+          {
+            "after": "\" · Changes apply at the next handover.\"",
+            "before": "\" · Änderungen gelten bei der nächsten Übergabe.\""
+          }
+        ]
+      }
+    },
+    "kind": "English UI string literals only"
+  },
   "protocol": 1,
   "repository": "styxstar/AFC-Preview",
   "source_commit": "ba2bb2f298a2bd688b9cc589dae2be6eff8d814f",
@@ -1645,8 +1756,8 @@
     },
     {
       "path": "AFC2NativeUI.py",
-      "sha256": "3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a",
-      "size": 41808,
+      "sha256": "8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813",
+      "size": 41800,
       "source": "AFC2NativeUI.py"
     },
     {
@@ -1705,8 +1816,8 @@
     },
     {
       "path": "AFC2SubMode.py",
-      "sha256": "463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903",
-      "size": 5764,
+      "sha256": "bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a",
+      "size": 5756,
       "source": "AFC2SubMode.py"
     },
     {
@@ -2377,14 +2488,14 @@
     },
     {
       "path": "docs/AFC2-release.json",
-      "sha256": "9e2455a2ad716492591dea071a8c60b3df6da6fbe89e5698778a720bc2a39b8a",
-      "size": 557,
+      "sha256": "d3a97f4221700f7cceae434fd4347ecd233e239de79d8c534ece17a44244cd25",
+      "size": 961,
       "source": "modules/star-recovery/docs/AFC2-release.json"
     },
     {
       "path": "docs/PREVIEW-PROVENANCE.json",
-      "sha256": "940e7a140c27ee7b5233fb16e79b6c50c10111efdab9afc2116f9e278b6c3ead",
-      "size": 100069,
+      "sha256": "bf673e277e64f52d6902d99b539da6eaf698f60498e02adf04d941befa0637a8",
+      "size": 102623,
       "source": "modules/star-recovery/docs/PREVIEW-PROVENANCE.json"
     },
     {
@@ -2798,7 +2909,7 @@
   ],
   "srs_version": "0.1.21",
   "supervisor": "2.0.0-alpha.52",
-  "tag": "v2.0.0-alpha.52-preview.1",
+  "tag": "v2.0.0-alpha.52-preview.2",
   "verification_helpers": [
     {
       "path": "test_afc51_flight.py",

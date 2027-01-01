@@ -15,9 +15,10 @@ import json
 from pathlib import Path, PurePosixPath
 import shutil
 import sys
+import tokenize
 import zipfile
 
-TAG = 'v2.0.0-alpha.52-preview.1'
+TAG = 'v2.0.0-alpha.52-preview.2'
 BASE_ZIP = 'AFC-Preview-2.0.0-alpha.52-Windows-x64.zip'
 SRS_ZIP = 'AFC-SRS-0.1.21-EXPERIMENTAL.zip'
 INSTALL_FOLDER = 'AFC-Preview-Alpha52'
@@ -62,6 +63,37 @@ def read_group(root, records):
             compile(data, name, 'exec')
         result[name] = data
     return result
+
+
+def check_program_derivation(root, manifest):
+    """Reverse only reviewed string tokens and recover the exact baseline bytes."""
+    derivation = manifest['program_derivation']
+    records = derivation['files']
+    if (derivation['baseline_release_tag'] != 'v2.0.0-alpha.52-preview.1'
+            or set(records) != {'AFC2SubMode.py', 'AFC2NativeUI.py'}):
+        raise ValueError('Unexpected Preview UI translation scope')
+    count = 0
+    for name, row in records.items():
+        data = path_inside(root, name).read_bytes()
+        if sha(data) != row['after_sha256'] or len(data) != row['after_size']:
+            raise ValueError('Translated program differs from the reviewed input: ' + name)
+        original = data.decode('utf-8')
+        tokens = [token.string for token in tokenize.generate_tokens(io.StringIO(original).readline)
+                  if token.type == tokenize.STRING]
+        for change in reversed(row['string_literals']):
+            before, after = change['before'], change['after']
+            if (not isinstance(ast.literal_eval(before), str)
+                    or not isinstance(ast.literal_eval(after), str)
+                    or tokens.count(after) != 1 or original.count(after) != 1):
+                raise ValueError('UI translation is not one exact string literal: ' + name)
+            original = original.replace(after, before, 1)
+            count += 1
+        restored = original.encode('utf-8')
+        if sha(restored) != row['before_sha256'] or len(restored) != row['before_size']:
+            raise ValueError('Changes extend beyond the reviewed UI literals: ' + name)
+    if count != 22:
+        raise ValueError('Unexpected UI translation literal count')
+    return derivation
 
 
 def archive(files):
@@ -132,6 +164,7 @@ def build(root, out, check_reproducible=True):
     manifest = json.loads(manifest_data)
     if manifest.get('protocol') != 1 or manifest.get('repository') != 'styxstar/AFC-Preview' or manifest.get('tag') != TAG:
         raise ValueError('Unexpected public Preview manifest')
+    derivation = check_program_derivation(root, manifest)
     nav = read_group(root, manifest['navigation'])
     srs = read_group(root, manifest['srs'])
     bundle = read_group(root, manifest['installer'])
@@ -163,7 +196,9 @@ def build(root, out, check_reproducible=True):
         'manifest': ROOT_MANIFEST, 'manifest_sha256': sha(manifest_data),
         'archive_format': manifest['archive_format'],
         'previous_documented_payload': old_payload,
-        'program_bytes_unchanged': True,
+        'program_bytes_unchanged': False,
+        'program_derivation': provenance['program_derivation'],
+        'reviewed_UI_string_literal_derivation_verified': True,
         'source_access': 'This public repository only; no development-repository request',
         'runtime_validation': 'The builder does not run AFC. See the Windows workflow gates.',
         'documentation_delivery': 'Repository docs/ only; manuals and PDFs are not embedded in program packages',
@@ -181,12 +216,21 @@ def build(root, out, check_reproducible=True):
     report = {
         'protocol': 1, 'repository': manifest['repository'], 'release_tag': TAG,
         'original_source_commit': manifest['source_commit'],
+        'program_derivation': {
+            'baseline_release_tag': derivation['baseline_release_tag'],
+            'baseline_public_commit': derivation['baseline_public_commit'],
+            'changed_program_files': sorted(derivation['files']),
+            'translated_string_literals': 22,
+            'verification': 'Reversing the reviewed string tokens recovers both exact baseline file SHA-256 values',
+            'flight_control_logic_unchanged': True,
+        },
         'manifest_sha256': sha(manifest_data), 'archive_format': manifest['archive_format'],
         'navigation_files': len(nav), 'srs_files': len(srs), 'installer_root_files': len(roots),
         'documentation_files': 0, 'navigation_payload_sha256': sha(payload),
         'documentation_delivery': 'https://github.com/styxstar/AFC-Preview/tree/main/docs',
         'checks': {'reviewed_input_hashes': True, 'python_source_compilation': True,
-                   'original_program_bytes': True, 'separate_SRS': True,
+                   'manifest_pinned_program_bytes': True, 'UI_translation_literals_only': True,
+                   'separate_SRS': True,
                    'no_VSS_worker_or_user_data': True, 'no_manuals_or_PDFs_in_program_packages': True,
                    'reproducible_ZIP_bytes': bool(check_reproducible)},
         'assets': {name: {'size': len(data), 'sha256': sha(data)} for name, data in sorted(release.items())},

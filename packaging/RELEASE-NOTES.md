@@ -4,7 +4,7 @@
 
 ## English
 
-A pinned presentation build for a separate **fresh Windows x64 installation**, with FC-A and FC-B navigation. No VSS research module or personal settings, logs or learning stores are included. The separate VSS Vision Lab is a small test and research environment for image recognition; it is not part of AFC and is not supplied or installed. The included AFC/Lighthouse Vision Lab is a distinct diagnostic tool explained in the manual. Program/resource files retain the documented source bytes; public delivery documentation and package metadata are identified as a derivation.
+A pinned presentation build for a separate **fresh Windows x64 installation**, with FC-A and FC-B navigation. No VSS research module or personal settings, logs or learning stores are included. The separate VSS Vision Lab is a small test and research environment for image recognition; it is not part of AFC and is not supplied or installed. The included AFC/Lighthouse Vision Lab is a distinct diagnostic tool explained in the manual. Preview .2 translates exactly 22 Sub Mode UI, autostart and confirmation string literals in two files into English. Flight/control logic and all other program/resource bytes are unchanged. Public delivery documentation, package metadata and the two translated files are identified as a derivation.
 
 ### Read first: documentation on GitHub
 
@@ -28,7 +28,7 @@ Local Preview use **does not require access to the private development repositor
 
 ## Deutsch
 
-Festgeschriebene Vorstellungsversion für eine eigene **Neuinstallation unter Windows x64**. Navigation mit FC-A und FC-B; kein VSS-Forschungsmodul und keine persönlichen Einstellungen, Logs oder Lerndaten. Das separate VSS Vision Lab ist eine kleine Test- und Forschungsumgebung für die Bilderkennung; es ist kein Bestandteil von AFC und wird nicht mitgeliefert oder installiert. Das enthaltene AFC/Lighthouse Vision Lab ist ein anderes Diagnosewerkzeug und wird im Handbuch erklärt. Programm- und Ressourcendateien wurden aus dem dokumentierten Quellstand übernommen; die öffentlichen Lieferdokumente und Paketmetadaten sind eine gekennzeichnete Ableitung.
+Festgeschriebene Vorstellungsversion für eine eigene **Neuinstallation unter Windows x64**. Navigation mit FC-A und FC-B; kein VSS-Forschungsmodul und keine persönlichen Einstellungen, Logs oder Lerndaten. Das separate VSS Vision Lab ist eine kleine Test- und Forschungsumgebung für die Bilderkennung; es ist kein Bestandteil von AFC und wird nicht mitgeliefert oder installiert. Das enthaltene AFC/Lighthouse Vision Lab ist ein anderes Diagnosewerkzeug und wird im Handbuch erklärt. Preview .2 übersetzt genau 22 Oberflächen-, Autostart- und Bestätigungstexte des Sub Mode in zwei Dateien ins Englische. Flug-/Steuerungslogik und alle übrigen Programm-/Ressourcenbytes bleiben unverändert. Öffentliche Lieferdokumente, Paketmetadaten und die zwei übersetzten Dateien sind als Ableitung gekennzeichnet.
 
 ### Zuerst lesen: Dokumentation auf GitHub
 
@@ -52,20 +52,16 @@ Der lokale Preview-Betrieb benötigt **keinen Zugang zum privaten Entwicklungsre
 
 ## Validation and provenance
 
-Publication requires successful manifest/source identity checks, deterministic ZIP reconstruction, original archive/module validators, fresh A/B preparation, the original protected-flight comparison helpers against the pinned source, native installer smoke checks and the unchanged production bootstrap's dependency/import/model checks. Package and native setup checks confirm that no handbook PDFs are installed.
+Publication requires successful manifest/input hash checks, exact reversal of the 22 translated string tokens to both Preview .1 file hashes, deterministic ZIP reconstruction, original archive/module validators, fresh A/B preparation, the original protected-flight comparison helpers against the pinned source, native installer smoke checks and the unchanged production bootstrap's dependency/import/model checks. Package and native setup checks confirm that no handbook PDFs are installed.
 
 The native setup smoke test substitutes the original CI-only bootstrap; the full production bootstrap runs separately without launching AFC. The CI does **not** run Elite Dangerous, native AFC windows, live capture or a real flight. The EXE is unsigned. ZIP timestamps, ordering and storage method are fixed; EXE byte reproducibility is not claimed.
 
 `PREVIEW-BUILD-REPORT.json`, `PREVIEW-WINDOWS-VALIDATION.json` and `SHA256SUMS.txt` identify the nine release files and fresh Windows checks. Adjacent `.sha256` files are provided for both ZIPs and the production EXE. The smoke-test executable is not distributed.
 
-Original source reference: `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f`. Public program tag: `v2.0.0-alpha.52-preview.1`.
+Original source reference: `ba2bb2f298a2bd688b9cc589dae2be6eff8d814f`. Public program tag: `v2.0.0-alpha.52-preview.2`.
 
-## Separate documentation and program / Dokumentation und Programm getrennt · 31.12.2026
+## Preview .2 · English Sub Mode text / Englische Sub-Mode-Texte
 
-The manuals use a personal first-person introduction and neutral technical and historical wording. They are maintained in the repository's documentation section. The program version remains Alpha 52 / FC 0.1.81; the navigation payload and separate SRS package retain their original bytes. The installer ZIP and EXE have been rebuilt and checked without the manuals.
+Only the UI string literals in `AFC2SubMode.py` and the “Reopen Sub Mode” message in `AFC2NativeUI.py` change program bytes. The release tag advances to Preview .2; Supervisor Alpha52, FC 0.1.81 and experimental SRS 0.1.21 identities remain unchanged. The manifest and provenance list the original and translated hashes. Package archives receive fresh hashes and a new Windows receipt for their exact public commit. Preview .1 remains available under its original tag without asset replacement.
 
-The Windows validation reports remain available with the release. Earlier Actions runs with old author metadata were removed after the technical reports were preserved. The successful read-only publication check records the verified program release and the documentation revision checked at that time; later editorial changes do not replace the pinned program or its Windows evidence.
-
-Die Handbücher verwenden einen persönlichen Einstieg in der Ich-Form und neutrale technische und historische Formulierungen. Sie liegen ausschließlich im Dokumentationsbereich des Repositories. Der Programmstand bleibt Alpha 52 / FC 0.1.81; Navigationspayload und separates SRS-Paket behalten ihre ursprünglichen Bytes. Installations-ZIP und EXE wurden ohne die Handbücher neu gepackt und geprüft.
-
-Die Windows-Prüfberichte bleiben beim Release erhalten. Frühere Actions-Ausführungen mit alten Autorenangaben wurden nach Sicherung der technischen Berichte entfernt. Die erfolgreiche lesende Veröffentlichungsprüfung dokumentiert das geprüfte Programmrelease und die damalige Dokumentationsfassung; spätere redaktionelle Änderungen ersetzen weder den festgeschriebenen Programmstand noch dessen Windows-Nachweise.
+Geänderte Programmbytes betreffen ausschließlich die Oberflächentexte in `AFC2SubMode.py` und die Meldung „Reopen Sub Mode“ in `AFC2NativeUI.py`. Der öffentliche Release-Tag wird Preview .2; Supervisor Alpha52, FC 0.1.81 und experimentelles SRS 0.1.21 behalten ihre Kennungen. Manifest und Herkunftsnachweise führen ursprüngliche und übersetzte Prüfsummen auf. Die Paketarchive erhalten neue Prüfsummen und einen frischen Windows-Nachweis für ihren exakten öffentlichen Commit. Preview .1 bleibt unter seinem ursprünglichen Tag erhalten; seine Dateien werden nicht ersetzt.
