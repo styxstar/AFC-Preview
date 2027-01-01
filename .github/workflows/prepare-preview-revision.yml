@@ -1,0 +1,139 @@
+name: Prepare reviewed Sub Mode translation
+
+# Creates a reviewed commit with an explicit public identity; it never moves refs.
+# The Windows publication workflow remains responsible for build/release gates.
+on:
+  workflow_dispatch:
+    inputs:
+      prepared_tree:
+        description: Reviewed Git tree for the Preview 2 translation
+        required: true
+        type: string
+      expected_head:
+        description: Exact main commit used to prepare the reviewed tree
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    if: github.repository == 'styxstar/AFC-Preview' && github.actor == 'styxstar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Verify the bounded translation and prepare its commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PREVIEW_TREE: ${{ inputs.prepared_tree }}
+          PREVIEW_BASE: ${{ inputs.expected_head }}
+        run: |
+          python3 - <<'PY'
+          import base64
+          import hashlib
+          import json
+          import os
+          import re
+          import urllib.request
+
+          repo = 'styxstar/AFC-Preview'
+          endpoint = os.environ['GITHUB_API_URL'].rstrip('/') + '/repos/' + repo
+          prepared = os.environ['PREVIEW_TREE']
+          expected = os.environ['PREVIEW_BASE']
+          for value in (prepared, expected):
+              if not re.fullmatch(r'[0-9a-f]{40}', value):
+                  raise SystemExit('A complete lowercase Git SHA is required.')
+          if expected != os.environ['GITHUB_SHA']:
+              raise SystemExit('The workflow revision differs from the reviewed main commit.')
+
+          def api(method, path, body=None):
+              headers = {
+                  'Accept': 'application/vnd.github+json',
+                  'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                  'X-GitHub-Api-Version': '2022-11-28',
+              }
+              data = None
+              if body is not None:
+                  headers['Content-Type'] = 'application/json'
+                  data = json.dumps(body).encode('utf-8')
+              request = urllib.request.Request(endpoint + path, data=data, headers=headers, method=method)
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return json.load(response)
+
+          def head():
+              return api('GET', '/git/ref/heads/main')['object']['sha']
+
+          def entries(tree):
+              result = api('GET', '/git/trees/' + tree + '?recursive=1')
+              if result.get('truncated'):
+                  raise SystemExit('Refusing an incomplete tree listing.')
+              return {e['path']: (e['mode'], e['type'], e['sha'])
+                      for e in result['tree'] if e['type'] != 'tree'}
+
+          metadata = api('GET', '')
+          if metadata['id'] != 1520583495 or metadata['fork']:
+              raise SystemExit('Unexpected repository identity.')
+          if head() != expected:
+              raise SystemExit('Main changed after review.')
+          before = entries(api('GET', '/git/commits/' + expected)['tree']['sha'])
+          after = entries(prepared)
+          if before.keys() != after.keys():
+              raise SystemExit('This correction may not add or delete files.')
+          changed = sorted(p for p in before if before[p] != after[p])
+          program_hashes = {
+              'AFC2SubMode.py': (
+                  '463d6a15aa11c495d98dbfd425055d718c2293ad013068aa0e7a3ea83d4fe903',
+                  'bb3c76c0574d2b4f18de3ee093b0e4d97d7ee6653d995bd333f88854b155f38a'),
+              'AFC2NativeUI.py': (
+                  '3233d74f321c1fc9e624986ee67c640f529cbb5bdcda1e321ed6ab527a7c0a4a',
+                  '8b6a669899ea1ea18013a52ab822d00f42972f0686e9bbb62cda07577be25813'),
+          }
+          allowed_metadata = {
+              'README.md', 'PREVIEW-PROVENANCE.json', 'packaging/build_preview.py',
+              'packaging/preview-package-manifest.json', 'packaging/README.md',
+              'packaging/RELEASE-NOTES.md', 'packaging/templates/installer-README.md',
+              'packaging/templates/navigation-README.md', 'packaging/templates/installer-provenance.json',
+              'docs/AFC2-release.json', 'docs/PREVIEW-PROVENANCE.json',
+              'modules/star-recovery/docs/AFC2-release.json',
+              'modules/star-recovery/docs/PREVIEW-PROVENANCE.json',
+          }
+          if not program_hashes.keys() <= set(changed):
+              raise SystemExit('Both reviewed UI text corrections are required.')
+          for path in changed:
+              allowed = path in program_hashes or path in allowed_metadata or (
+                  path.startswith('docs/') and path.endswith(('.md', '.pdf')))
+              if not allowed or after[path][:2] != ('100644', 'blob'):
+                  raise SystemExit('Change outside this correction: ' + path)
+          for path, hashes in program_hashes.items():
+              for tree, expected_hash in zip((before, after), hashes):
+                  blob = api('GET', '/git/blobs/' + tree[path][2])
+                  if blob['encoding'] != 'base64':
+                      raise SystemExit('Unexpected blob encoding.')
+                  data = base64.b64decode(blob['content'])
+                  if hashlib.sha256(data).hexdigest() != expected_hash:
+                      raise SystemExit('UI source differs from the reviewed text-only correction: ' + path)
+
+          identity = {'name': 'styxstar', 'email': '356724804+styxstar@users.noreply.github.com'}
+          commit = api('POST', '/git/commits', {
+              'message': 'fix: translate Sub Mode UI and prepare Preview 2 packages',
+              'tree': prepared, 'parents': [expected],
+              'author': identity, 'committer': identity,
+          })
+          if commit['tree']['sha'] != prepared or [p['sha'] for p in commit['parents']] != [expected]:
+              raise SystemExit('Unexpected prepared commit structure.')
+          for role in ('author', 'committer'):
+              if any(commit[role].get(k) != v for k, v in identity.items()):
+                  raise SystemExit('Unexpected commit identity.')
+          print('PREPARED_PREVIEW_COMMIT=' + commit['sha'])
+          print('REVIEWED_TREE=' + prepared)
+          print('No branch, tag or release has been changed by this job.')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+              summary.write('## Reviewed translation commit prepared\n\n')
+              summary.write(f"[Review commit](https://github.com/{repo}/commit/{commit['sha']})\n\n")
+              summary.write('No branch, tag or release was changed. Windows release checks remain required.\n\n')
+              summary.write('\n'.join('- `' + p + '`' for p in changed) + '\n')
+          PY
